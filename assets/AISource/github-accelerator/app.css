@@ -1,0 +1,205 @@
+/**
+ * GitHub 下载加速工具样式
+ * 仅作用于 #ga-app；明暗主题跟随 Chirpy 的 html[mode=dark] 与系统偏好。
+ */
+
+#ga-app {
+  --ga-border: rgba(128, 128, 128, 0.35);
+  --ga-border-strong: rgba(128, 128, 128, 0.55);
+  --ga-bg: rgba(128, 128, 128, 0.07);
+  --ga-bg-hover: rgba(128, 128, 128, 0.14);
+  --ga-muted: rgba(110, 110, 110, 0.95);
+  --ga-accent: #2f6fde;
+  --ga-accent-text: #fff;
+  --ga-warn: #a05c00;
+  --ga-ok-fg: #1a7f37;
+  --ga-ok-bg: #e6f4ea;
+  --ga-bad-fg: #b42318;
+  --ga-bad-bg: #fee4e2;
+  --ga-unk-fg: #575e6b;
+  --ga-unk-bg: #eef0f3;
+  --ga-radius: 8px;
+}
+
+html[mode='dark'] #ga-app {
+  --ga-bg: rgba(255, 255, 255, 0.06);
+  --ga-bg-hover: rgba(255, 255, 255, 0.12);
+  --ga-muted: rgba(190, 190, 190, 0.95);
+  --ga-accent: #5b8ff0;
+  --ga-warn: #e0a94e;
+  --ga-ok-fg: #6ee7a0;
+  --ga-ok-bg: rgba(110, 231, 160, 0.13);
+  --ga-bad-fg: #ffa3a3;
+  --ga-bad-bg: rgba(255, 163, 163, 0.13);
+  --ga-unk-fg: #cbd5e1;
+  --ga-unk-bg: rgba(203, 213, 225, 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([mode='light']) #ga-app {
+    --ga-bg: rgba(255, 255, 255, 0.06);
+    --ga-bg-hover: rgba(255, 255, 255, 0.12);
+    --ga-muted: rgba(190, 190, 190, 0.95);
+    --ga-accent: #5b8ff0;
+    --ga-warn: #e0a94e;
+    --ga-ok-fg: #6ee7a0;
+    --ga-ok-bg: rgba(110, 231, 160, 0.13);
+    --ga-bad-fg: #ffa3a3;
+    --ga-bad-bg: rgba(255, 163, 163, 0.13);
+    --ga-unk-fg: #cbd5e1;
+    --ga-unk-bg: rgba(203, 213, 225, 0.12);
+  }
+}
+
+#ga-app .ga-field { margin-top: 0.9rem; }
+
+#ga-app .ga-label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+#ga-app .ga-input {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--ga-border-strong);
+  border-radius: var(--ga-radius);
+  background: transparent;
+  color: inherit;
+  font-family: 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  transition: border-color 0.15s ease;
+}
+#ga-app .ga-input:focus { outline: none; border-color: var(--ga-accent); }
+
+#ga-app .ga-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+#ga-app .ga-btn {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--ga-border-strong);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  text-decoration: none !important;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+#ga-app .ga-btn:hover:not(:disabled) { background: var(--ga-bg-hover); }
+#ga-app .ga-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+#ga-app .ga-btn-primary {
+  background: var(--ga-accent);
+  border-color: var(--ga-accent);
+  color: var(--ga-accent-text);
+}
+#ga-app .ga-btn-primary:hover:not(:disabled) { opacity: 0.88; background: var(--ga-accent); }
+
+#ga-app .ga-status {
+  margin: 0.9rem 0 0;
+  padding: 0.5rem 0.9rem;
+  border-left: 3px solid var(--ga-accent);
+  border-radius: 4px;
+  background: var(--ga-bg);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+#ga-app .ga-status.ga-warn { border-left-color: var(--ga-warn); }
+
+#ga-app .ga-warning {
+  margin: 0.7rem 0 0;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--ga-warn);
+  border-radius: var(--ga-radius);
+  color: var(--ga-warn);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+#ga-app .ga-warning:empty { display: none; }
+
+#ga-app .ga-result { margin-top: 1.2rem; }
+#ga-app .ga-result[hidden] { display: none; }
+
+#ga-app .ga-meta {
+  margin: 0 0 0.6rem;
+  color: var(--ga-muted);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+#ga-app .ga-rows {
+  border: 1px solid var(--ga-border);
+  border-radius: var(--ga-radius);
+  overflow: hidden;
+}
+
+#ga-app .ga-row {
+  padding: 0.55rem 0.7rem;
+  border-bottom: 1px solid var(--ga-border);
+  font-size: 0.85rem;
+}
+#ga-app .ga-row:last-child { border-bottom: none; }
+
+#ga-app .ga-row-top {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+#ga-app .ga-spacer { flex: 1 1 auto; }
+
+#ga-app .ga-line { font-family: 'SF Mono', Menlo, Consolas, monospace; white-space: nowrap; }
+#ga-app .ga-fast { color: var(--ga-ok-fg); font-family: inherit; font-size: 0.75rem; }
+#ga-app .ga-status-cell { white-space: nowrap; }
+#ga-app .ga-detail { color: var(--ga-muted); white-space: nowrap; }
+
+#ga-app .ga-badge {
+  display: inline-block;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+#ga-app .ga-row[data-state='ok'] .ga-badge { color: var(--ga-ok-fg); background: var(--ga-ok-bg); }
+#ga-app .ga-row[data-state='bad'] .ga-badge { color: var(--ga-bad-fg); background: var(--ga-bad-bg); }
+#ga-app .ga-row[data-state='unknown'] .ga-badge,
+#ga-app .ga-row[data-state='checking'] .ga-badge,
+#ga-app .ga-row[data-state='idle'] .ga-badge { color: var(--ga-unk-fg); background: var(--ga-unk-bg); }
+
+#ga-app .ga-link {
+  width: 100%;
+  margin-top: 0.4rem;
+  padding: 0.32rem 0.45rem;
+  border: 1px solid var(--ga-border);
+  border-radius: 5px;
+  background: transparent;
+  color: inherit;
+  font-family: 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+  text-overflow: ellipsis;
+}
+#ga-app .ga-link:focus { outline: none; border-color: var(--ga-accent); }
+
+#ga-app .ga-row-top .ga-btn { padding: 0.28rem 0.6rem; font-size: 0.8rem; }
+
+#ga-app .ga-notes { margin-top: 1.4rem; }
+#ga-app .ga-notes summary { cursor: pointer; font-weight: 600; font-size: 0.92rem; }
+#ga-app .ga-notes p {
+  margin: 0.6rem 0 0;
+  color: var(--ga-muted);
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+#ga-app .ga-notes p + p { margin-top: 0.5rem; }
