@@ -88,6 +88,13 @@
     warn: $id('warn')
   };
 
+  // 进度条放在状态栏外部：note() 用 textContent 覆写状态文字时不会清掉它
+  var progressWrap = document.createElement('div');
+  progressWrap.className = 'ga-progress';
+  var progressBar = document.createElement('i');
+  progressWrap.appendChild(progressBar);
+  els.status.parentNode.insertBefore(progressWrap, els.status.nextSibling);
+
   // 前缀代理：完整原始 URL 拼在域名后
   var PREFIX_MIRRORS = [
     ['ghfast.top', 'https://ghfast.top/'],
@@ -224,15 +231,38 @@
     return n;
   }
 
+  // 速度条宽度：可用线路按实测耗时归一化（最快满格、最慢仍有底宽），其余给短条
+  function speedWidth(c, min, max) {
+    if (c.state === 'ok') {
+      if (max === min) return 100;
+      return Math.round(38 + 62 * (1 - (c.ms - min) / (max - min)));
+    }
+    if (c.state === 'unknown') return 16;
+    if (c.state === 'bad') return 10;
+    return 0;
+  }
+
   function render() {
     els.rows.textContent = '';
+    var okMs = state.candidates.filter(function (c) { return c.state === 'ok' && c.ms != null; })
+      .map(function (c) { return c.ms; });
+    var min = okMs.length ? Math.min.apply(null, okMs) : 0;
+    var max = okMs.length ? Math.max.apply(null, okMs) : 0;
+    var grow = [];
+
     state.candidates.forEach(function (c, i) {
       var row = el('div', 'ga-row');
       row.dataset.index = String(i);
+      row.dataset.key = c.url;           // FLIP 稳定身份：排序后靠它找回同一行
       row.dataset.state = c.state || 'idle';
+      row.dataset.rank = i < 3 ? String(i + 1) : '0';
+      row.style.setProperty('--ga-i', String(i));
 
       var top = el('div', 'ga-row-top');
-      top.appendChild(el('span', 'ga-line', c.name));
+      top.appendChild(el('span', 'ga-rank', i < 3 ? String(i + 1) : '·'));
+      var line = el('span', 'ga-line');
+      line.appendChild(document.createTextNode(c.name));
+      top.appendChild(line);
       var st = el('span', 'ga-status-cell');
       st.appendChild(el('span', 'ga-badge', t('st-' + (c.state || 'checking'))));
       top.appendChild(st);
@@ -243,11 +273,23 @@
       a.href = c.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
       a.setAttribute('aria-label', c.name + ' ' + t('download'));
       top.appendChild(a);
-      var cp = el('button', 'ga-btn', t('copy'));
+      var cp = el('button', 'ga-btn ga-btn-copy', t('copy'));
       cp.type = 'button';
       cp.addEventListener('click', function () { copyText(c.url, t('copy-row')); });
       top.appendChild(cp);
       row.appendChild(top);
+
+      var speed = el('div', 'ga-speed');
+      var track = el('span', 'ga-speed-track');
+      var fill = el('i');
+      track.appendChild(fill);
+      speed.appendChild(track);
+      var num = el('span', 'ga-speed-num', c.state === 'ok' && c.ms != null
+        ? c.ms + t('ms').replace('{ms}', '') : '—');
+      speed.appendChild(num);
+      speed.setAttribute('aria-hidden', 'true');
+      row.appendChild(speed);
+      grow.push([fill, speedWidth(c, min, max)]);
 
       var input = el('input', 'ga-link');
       input.type = 'text'; input.readOnly = true; input.value = c.url;
@@ -256,6 +298,17 @@
       row.appendChild(input);
       els.rows.appendChild(row);
     });
+
+    // 下一帧再设宽度，让 CSS transition 从 0 生长出来（与 FLIP 落位同步）
+    if (grow.length && !REDUCE) {
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () {
+          grow.forEach(function (g) { g[0].style.width = g[1] + '%'; });
+        });
+      });
+    } else {
+      grow.forEach(function (g) { g[0].style.width = g[1] + '%'; });
+    }
   }
 
   function updateRow(i) {
@@ -347,6 +400,39 @@
     });
   }
 
+  var REDUCE = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // FLIP：先记旧位置，按新顺序重建，再把每行从旧位置推回新位置并放开过渡
+  function reorderWithFlip() {
+    var old = {};
+    Array.prototype.forEach.call(els.rows.children, function (row) {
+      old[row.dataset.key] = row.getBoundingClientRect().top;
+    });
+    els.rows.classList.remove('ga-enter'); // 重排时不再播入场动画
+    render();
+    if (REDUCE) return;
+    var moved = [];
+    Array.prototype.forEach.call(els.rows.children, function (row) {
+      var prev = old[row.dataset.key];
+      if (prev == null) return;
+      var dy = prev - row.getBoundingClientRect().top;
+      if (!dy) return;
+      row.style.transition = 'none';
+      row.style.transform = 'translateY(' + dy + 'px)';
+      moved.push(row);
+    });
+    if (!moved.length) return;
+    void els.rows.offsetHeight; // 强制 reflow，让起始位移生效
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        moved.forEach(function (row) {
+          row.style.transition = 'transform 520ms cubic-bezier(.22,1,.36,1)';
+          row.style.transform = '';
+        });
+      });
+    });
+  }
+
   function checkAll() {
     if (state.checking || !state.candidates.length) return;
     state.checking = true;
@@ -354,12 +440,20 @@
     var gen = state.gen;
     els.check.disabled = true;
     els.check.textContent = t('recheck') + '…';
+    progressBar.style.width = '0%';
     state.candidates.forEach(function (c, i) {
       c.state = 'checking'; c.detail = ''; updateRow(i);
     });
     note(t('rechecking'));
 
-    runPool(state.candidates, 6, probe).then(function (results) {
+    var done = 0, total = state.candidates.length;
+    runPool(state.candidates, 6, function (c) {
+      return probe(c).then(function (r) {
+        done++;
+        progressBar.style.width = Math.round(done / total * 100) + '%';
+        return r;
+      });
+    }).then(function (results) {
       if (gen !== state.gen) return;
       results.forEach(function (r, i) {
         var c = state.candidates[i];
@@ -381,14 +475,29 @@
         var rb = rank[b.state] != null ? rank[b.state] : 3;
         return ra !== rb ? ra - rb : (a.ms || 0) - (b.ms || 0);
       });
-      render();
+      reorderWithFlip();
       var ok = results.filter(function (r) { return r.ok; });
       var bad = results.filter(function (r) { return !r.ok && !r.unknown; }).length;
       var unknown = results.filter(function (r) { return !r.ok && r.unknown; }).length;
       if (ok.length) {
         var best = state.candidates[0]; // 排序后第一位即实测最快
-        var bestLine = els.rows.querySelector('.ga-row[data-index="0"] .ga-line');
-        if (bestLine) bestLine.appendChild(el('span', 'ga-fast', ' ' + t('fastest')));
+        var firstRow = els.rows.querySelector('.ga-row[data-index="0"]');
+        if (firstRow) {
+          firstRow.classList.add('ga-champion');
+          var bestLine = firstRow.querySelector('.ga-line');
+          if (bestLine) {
+            var crown = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+            crown.setAttribute('class', 'ga-crown');
+            crown.setAttribute('viewBox', '0 0 24 24');
+            crown.setAttribute('fill', 'currentColor');
+            crown.setAttribute('aria-hidden', 'true');
+            var path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+            path.setAttribute('d', 'M3 7l4.5 4L12 4l4.5 7L21 7l-1.7 11H4.7L3 7zm2.9 13h12.2v2H5.9v-2z');
+            crown.appendChild(path);
+            bestLine.insertBefore(crown, bestLine.firstChild);
+            bestLine.appendChild(el('span', 'ga-fast', ' ' + t('fastest')));
+          }
+        }
         note(t('checked', {
           n: results.length, ok: ok.length, bad: bad, unknown: unknown,
           best: best.name, ms: best.ms
@@ -435,6 +544,7 @@
       els.warn.textContent = t('release-page');
     }
     updateMeta();
+    els.rows.classList.add('ga-enter'); // 入场错峰动画（重排时会被移除）
     render();
     note(t('generated', { n: state.candidates.length }));
     checkAll();
@@ -446,8 +556,10 @@
     state.candidates = [];
     els.url.value = '';
     els.rows.textContent = '';
+    els.rows.classList.remove('ga-enter');
     els.result.hidden = true;
     els.warn.textContent = '';
+    progressBar.style.width = '0%';
     els.check.disabled = false;
     els.check.textContent = t('recheck');
     note(t('cleared'));

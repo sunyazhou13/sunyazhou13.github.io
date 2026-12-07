@@ -4,7 +4,7 @@ title: GitHub Download Accelerator
 icon: fas fa-download
 lang: en
 permalink: /tools/github-accelerator/
-tool_css: /assets/AISource/github-accelerator/app.css?v=202612064
+tool_css: /assets/AISource/github-accelerator/app.css?v=202612075
 ---
 
 <p class="hint">Paste a GitHub Release, raw file, source archive or signed URL — get every domestic accelerator line, check which ones actually download, and grab the file in one click. The URL rewrite rules come from the local ghdl tool's mirror pool. Your browser connects to the mirror directly; nothing is proxied or logged by this site.</p>
@@ -40,4 +40,4 @@ tool_css: /assets/AISource/github-accelerator/app.css?v=202612064
 
 </div>
 
-<script src="/assets/AISource/github-accelerator/app.js?v=202612064" defer></script>
+<script src="/assets/AISource/github-accelerator/app.js?v=202612075" defer></script>

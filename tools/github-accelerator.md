@@ -2,7 +2,7 @@
 layout: page
 title: GitHub 下载加速
 icon: fas fa-download
-tool_css: /assets/AISource/github-accelerator/app.css?v=202612064
+tool_css: /assets/AISource/github-accelerator/app.css?v=202612075
 ---
 
 <p class="hint">粘贴 GitHub Release、raw 文件、源码包或签名直链，一键列出全部国内加速线路并实测「能不能下载」，点一下就下载。地址替换规则取自本地 ghdl 工具的镜像池，浏览器直连镜像，本站不做中转、不记录流量。</p>
@@ -38,4 +38,4 @@ tool_css: /assets/AISource/github-accelerator/app.css?v=202612064
 
 </div>
 
-<script src="/assets/AISource/github-accelerator/app.js?v=202612064" defer></script>
+<script src="/assets/AISource/github-accelerator/app.js?v=202612075" defer></script>
