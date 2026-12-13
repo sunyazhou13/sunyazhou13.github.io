@@ -40,7 +40,7 @@ _tableView.contentInset = UIEdgeInsetsMake(SCREEN_HEIGHT, 0, SCREEN_HEIGHT * 3, 
 
 Let me draw a diagram to demonstrate.
 
-![Aweme Demo](/assets/images/20181106AwemeTopBottomScrollDemo/AwemeDemo2.avif)
+![Diagram of the TableView content range and visible range](/assets/images/20181106AwemeTopBottomScrollDemo/AwemeDemo2.avif)
 
 
 

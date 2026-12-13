@@ -682,7 +682,7 @@ objc_object::setHasAssociatedObjects()
 
 它会将`isa`结构体中的标记位`has_assoc`标记为`true`，也就是表示当前对象有关联对象，如下图`isa`中的各个标记位都是干什么的.
 
-![isa](/assets/images/20200808iOSinterviewAnswers/isa.avif)
+![Objective-C isa_t 联合体的位域结构图](/assets/images/20200808iOSinterviewAnswers/isa.avif)
 
 ##### `objc_getAssociatedObject()`
 
@@ -912,9 +912,7 @@ void *context = objc_autoreleasePoolPush();
 
 `AutoreleasePoolPage`是个C++的类
 
-![autoreleasepoolpage](/assets/images/20200808iOSinterviewAnswers/autoreleasepoolpage.avif)
-
-* **AutoreleasePool**并没有单独的结构,而是由若干个`AutoreleasePoolPage`以`双向链表`的形式组合成的,根据上图可以看出,这个双向链表有`前驱parent `和`后继child `.
+![autoreleasepoolpage](/assets/images/20200808iOSinterviewAnswers/autoreleasepoolpage.avif)*AutoreleasePool**并没有单独的结构,而是由若干个`AutoreleasePoolPage`以`双向链表`的形式组合成的,根据上图可以看出,这个双向链表有`前驱parent `和`后继child `.
 *  **AutoreleasePool**是按`线程`一一对应的(thread 成员变量)
 *  **AutoreleasePoolPage**就是自动释放池存储对象的数据结构每个Page占用`4KB`内存，本身的成员变量占用`56`字节，剩下的空间用来存放调用了`autorelease`方法的对象地址,同时将一个哨兵插入到Page中，这个哨兵其实就是一个空地址
 *  当一个page被占满以后会新建一个新的`AutoreleasePoolPage`对象,并插入哨兵标记. 

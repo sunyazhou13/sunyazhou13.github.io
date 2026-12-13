@@ -11,7 +11,7 @@ mermaid: false
 
 ---
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm site logo: Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # Preface
 
@@ -20,7 +20,7 @@ This article carries a strong personal tone. If you find it uncomfortable to rea
 # The Problem
 
 Given the head node `head` of a singly linked list, reverse the linked list and return the reversed list.  
-![image](/assets/images/20220701ReverseList/1.avif)
+![Linked list reversal diagram: 1→2→3→4→5 reversed to 5→4→3→2→1](/assets/images/20220701ReverseList/1.avif)
 
 ``` sh
 输入：head = [1,2,3,4,5]

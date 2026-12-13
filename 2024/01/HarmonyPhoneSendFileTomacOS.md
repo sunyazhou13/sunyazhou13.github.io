@@ -123,7 +123,7 @@ hdc file recv /storage/media/100/local/files/Photo/4/VID_1705287805_004.mp4 ~/Do
 FileTransfer finish, Size:1823388, File count = 1, time:140ms rate:13024.20kB/s
 ```
 
-![file](/assets/images/20240116HarmonyPhoneSendFileTomacOS/file.avif)
+![macOS 访达中的 VLC 媒体文件列表](/assets/images/20240116HarmonyPhoneSendFileTomacOS/file.avif)
 
 通过上述操作我们就从华为的鸿蒙手机中把相应的文件传到了我们的macOS上了
 

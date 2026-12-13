@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cover](/assets/images/20260822Jekyllcomposecompleteguide/cover.avif)
+![Jekyll compose 指南配图：文档、日历与折线图流程](/assets/images/20260822Jekyllcomposecompleteguide/cover.avif)
 
 # 前言
 

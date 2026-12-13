@@ -872,7 +872,7 @@ typedef NS_ENUM(NSInteger, ARTrackingStateReason) {
 
 #### ARKit捕捉平地
 
-![Plane Detective](/assets/images/20170830ARKit/PlaneDetective.avif)
+![印有 Git 标志的马克杯放在纸上](/assets/images/20170830ARKit/PlaneDetective.avif)
 
 [探测平地demo](https://github.com/sunyazhou13/ARDemos/blob/master/ARDemoPlaneDetective.zip)
 

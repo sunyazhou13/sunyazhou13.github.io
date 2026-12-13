@@ -12,7 +12,7 @@ mermaid: false
 ---
 
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm site logo: Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # Preface
 
@@ -25,7 +25,7 @@ Given the root node `root` of a binary tree, return its `level order traversal` 
 
 #### Example 1
 
-![image](/assets/images/20220704BinaryTreeLevelOrder/1.avif)
+![Binary tree level-order traversal diagram with nodes 3, 9, 20, 15, 7](/assets/images/20220704BinaryTreeLevelOrder/1.avif)
 
 ``` sh 
 输入：root = [3,9,20,null,null,15,7]

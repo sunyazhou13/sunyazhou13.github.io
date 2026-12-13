@@ -42,7 +42,7 @@ iOS 10 introduced a new way to generate haptic feedback, helping users recognize
 
 > The image below shows enabling Sound & Haptics
 > Phone -- Settings -- Sounds & Haptics -- System Haptics (on)
-> ![setting](/assets/images/20180813TapticEngineFeedback/setting.avif)
+> ![iOS Settings Sounds & Haptics page with several toggles on](/assets/images/20180813TapticEngineFeedback/setting.avif)
 
 
 ### Calling the relevant vibration code to implement vibration

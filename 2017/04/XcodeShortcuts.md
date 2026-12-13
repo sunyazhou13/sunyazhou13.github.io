@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![shortcuts](/assets/images/20170406XcodeShortcuts/cover.avif)
+![白色苹果 Magic Keyboard 无线键盘](/assets/images/20170406XcodeShortcuts/cover.avif)
 
 
 前言
@@ -20,7 +20,7 @@ mermaid: false
 隐藏左侧面板
 --
 
-![Command](/assets/images/20170406XcodeShortcuts/Command0.avif)
+![Xcode 导航器与终端中的编译报错](/assets/images/20170406XcodeShortcuts/Command0.avif)
 
 > **command+0**=显示/隐藏左侧面板
 
@@ -34,7 +34,7 @@ mermaid: false
 隐藏debug区域
 --
 
-![Command Shift Y](/assets/images/20170406XcodeShortcuts/CommandShiftY.avif)
+![终端中的 Swift 编译错误信息](/assets/images/20170406XcodeShortcuts/CommandShiftY.avif)
 
 > **command+shift+y**=显示/隐藏底部控制等调试区域
 

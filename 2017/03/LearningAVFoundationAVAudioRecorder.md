@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cover](/assets/images/20170328LearningAVFoundationAVAudioRecorder/cover.avif)
+![录音室电容麦克风特写](/assets/images/20170328LearningAVFoundationAVAudioRecorder/cover.avif)
 
 前言
 --
@@ -178,15 +178,13 @@ CF_ENUM(AudioFormatID)
 __音频队列服务分为3个部分:__
 > * 3个缓冲器
 > * 1个缓冲队列
-> * 1个回调
-
-**1. 下面是录音的音频队列服务的工作原理:**
+> * 1个回调1. 下面是录音的音频队列服务的工作原理:**
 
 ![Queue Service Record](/assets/images/20170328LearningAVFoundationAVAudioRecorder/QueueServiceRecord.avif)
 
 **2. 下面是播放音频的音频队列服务的工作原理;**
 
-![Queue Service Play](/assets/images/20170328LearningAVFoundationAVAudioRecorder/QueueServicePlay.avif)
+![音频队列服务（Audio Queue Services）架构图](/assets/images/20170328LearningAVFoundationAVAudioRecorder/QueueServicePlay.avif)
 
 当然处理这些不需要我们自己去写C语言函数实现 有个开源库[FreeStreamer](https://github.com/sunyazhou13/FreeStreamer)
 
@@ -256,10 +254,10 @@ FreeStreamer使用
 
 下一步 配置 plist文件访问权限信息 可以参考[Access privacy-sensitive data](https://www.sunyazhou.com/2017/03/AccessPrivacySensitive/)这篇文章把访问权限需要的 信息填充上.
 
-![plist1](/assets/images/20170328LearningAVFoundationAVAudioRecorder/FillInfo.avif)
+![Xcode 中添加自定义 Build Setting](/assets/images/20170328LearningAVFoundationAVAudioRecorder/FillInfo.avif)
 
 然后选择SourceCode 
-![plist2](/assets/images/20170328LearningAVFoundationAVAudioRecorder/SourceCode.avif)
+![代码中设置音频文件路径的代码片段](/assets/images/20170328LearningAVFoundationAVAudioRecorder/SourceCode.avif)
 
 填写上
 

@@ -12,7 +12,7 @@ mermaid: false
 ---
 
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm site logo: Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # Preface
 
@@ -30,7 +30,7 @@ Return `true` if there is a cycle in the linked list. Otherwise, return `false`.
 
 #### Example 1
 
-![image](/assets/images/20220704CycleLinkTable/1.avif)
+![Circular linked list diagram: 3→2→0→-4 pointing back to 2](/assets/images/20220704CycleLinkTable/1.avif)
 
 ``` sh 
 输入：head = [3,2,0,-4], pos = 1
@@ -40,7 +40,7 @@ Return `true` if there is a cycle in the linked list. Otherwise, return `false`.
 
 #### Example 2
 
-![image](/assets/images/20220704CycleLinkTable/2.avif)
+![Two-node circular linked list diagram: 1→2 pointing back to 1](/assets/images/20220704CycleLinkTable/2.avif)
 
 ``` sh 
 输入：head = [1,2], pos = 0
@@ -50,7 +50,7 @@ Return `true` if there is a cycle in the linked list. Otherwise, return `false`.
 
 #### Example 3
 
-![image](/assets/images/20220704CycleLinkTable/3.avif)
+![Single-node self-looping linked list diagram: node 1 pointing to itself](/assets/images/20220704CycleLinkTable/3.avif)
 
 ``` sh 
 输入：head = [1], pos = -1

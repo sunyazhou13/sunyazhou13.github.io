@@ -11,7 +11,7 @@ mermaid: false
 
 ---
 
-![banner](/assets/images/20250222UnsafeSwift/banner.avif)
+![Cover of the Unsafe Swift article: Using Pointers and Interacting With C](/assets/images/20250222UnsafeSwift/banner.avif)
 
 # Preface
 

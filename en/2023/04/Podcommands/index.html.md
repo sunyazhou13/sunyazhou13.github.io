@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cocoapods](/assets/images/20201010PodSpec/cocoapods.avif)
+![CocoaPods official red logo](/assets/images/20201010PodSpec/cocoapods.avif)
 
 # Preface
 

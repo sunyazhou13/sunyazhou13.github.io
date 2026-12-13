@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![2021F](/assets/images/20211231FinalSummary/2021F1.avif)
+![Rear view of a black Volkswagen Magotan with TSI badge and red taillight](/assets/images/20211231FinalSummary/2021F1.avif)
 
 <button type="button" class="btn btn-info" data-toggle="popover" title="Magotan1990" data-content="2021-7-7 The state after being rear-ended on the way to Zhalong Nature Reserve in Qiqihar and then repaired">The Darkest Moment of a New Generation Migrant Worker</button>
 
@@ -54,7 +54,7 @@ Since the last term of `Golden Hair Trump`, the US pandemic has been out of cont
 The elegy of the post-pandemic era continued to ferment endlessly. My life fluctuated with the pandemic, never stable. After returning home, I became reticent, but my passion for technology never waned despite the change in environment.
 
 
-![2021F](/assets/images/20211231FinalSummary/2021F2.avif)
+![Sinovac COVID-19 inactivated vaccine package and syringe](/assets/images/20211231FinalSummary/2021F2.avif)
 
 To respond to the pandemic, the country provided free vaccines. As of the time of writing this article, I have completed all 3 doses of vaccination, protecting the safety of myself and my family.
 
@@ -62,33 +62,33 @@ To respond to the pandemic, the country provided free vaccines. As of the time o
 
 The happiest thing this year was getting the property deed for my new home.
 
-![2021F](/assets/images/20211231FinalSummary/2021F3.avif)
+![Red cover of the PRC real property ownership certificate with gold national emblem](/assets/images/20211231FinalSummary/2021F3.avif)
 
 
 
 After work, throwing my coat on the sofa and starting to make dinner — I never expected the kitchen to be where I spent the most time.
 
-![2021F](/assets/images/20211231FinalSummary/2021F5.avif)
+![Gray leather sofa and coffee table in the living room with floor-to-ceiling window at night](/assets/images/20211231FinalSummary/2021F5.avif)
 
 I was like an alchemist, adding oil and vinegar, managing oil temperature and cooking.
 
-![2021F](/assets/images/20211231FinalSummary/2021F4.avif)
+![Kitchen spice rack with squeeze bottles of oil and sauces and jars of sugar, salt and starch](/assets/images/20211231FinalSummary/2021F4.avif)
 
 After dinner, I'd go for a walk at the Haxi Station square near my home and reflect on life.
 
-![2021F](/assets/images/20211231FinalSummary/2021F9.avif)
+![Night view of Chengdu East Railway Station with illuminated orange-red facade](/assets/images/20211231FinalSummary/2021F9.avif)
 
 As for cooking, I really admire my college teacher Li Yuehui. No matter how I try, I still can't master food plating. Every time I see the teacher cooking during holidays and sharing on WeChat Moments — top-tier skills. I'll ask for advice in person when I get the chance.
 
 In July, I took a trip to Qiqihar's Zhalong Nature Reserve to see my girlfriend's relatives' villa.
 
-![2021F](/assets/images/20211231FinalSummary/2021F6.avif)
+![Community garden below the apartment with tomatoes, greens and scallions](/assets/images/20211231FinalSummary/2021F6.avif)
 
 The villa is nice — the vegetable garden became the perfect accent for the villa.
 
 The key is to see the red-crowned cranes!
 
-![2021F](/assets/images/20211231FinalSummary/2021F10.avif)
+![Grassland lake scenery with a flock of white birds flying over the slope reflected in water](/assets/images/20211231FinalSummary/2021F10.avif)
 
 Let me share the approximate route and journey for those who want to drive there.
 
@@ -125,7 +125,7 @@ Even though life has been so rough, my body and mind have achieved an unpreceden
 
 To experience what everyone often discusses about civil service exams, I gave it a try. The result was as expected — it requires constant practice, not something achievable overnight. But I gained a lot. For example: in the essay section, describing social phenomena and providing reasonable, publicly acceptable, and practical solutions. Although sometimes we can be unbridled when thinking from an ordinary citizen's perspective, thinking from a civil servant's perspective requires following the first principle of `always serving the people`, articulating and writing feasible measures and optimal solutions. And it requires great challenges in writing ability and logical organization for civil servants. It can almost be said to be `one in a thousand`. The official notices or similar text messages we see in our daily lives — these all need to go through professional training and language organization skills, reviewed N times, before being sent out immediately. That's why when we see them, we can't find any problems. But have you ever thought about who writes these? It's civil service staff. You might think it's just a matter of speaking, but you don't know how much effort goes into being able to just speak. For training to write a single statement draft, I practiced 10+ times, and still couldn't write it perfectly! (Maybe I'm just not good at clerical work.) Honestly, from my high school graduation exam to writing the civil service essay, I hadn't written a 1200+ word essay in over a decade. As for structure, writing skills, and techniques — they've long been handed over to Baidu with the development of the internet. But after the exam, I was quite satisfied with my essay overall. Although it was a Category 3 essay, I scored 57 points, which exceeded my own expectations.
 
-![2021F](/assets/images/20211231FinalSummary/2021F7.avif)
+![Handwritten note about taking root: everyone has a silent period of growth](/assets/images/20211231FinalSummary/2021F7.avif)
 
 
 ## About Work
@@ -134,7 +134,7 @@ To experience what everyone often discusses about civil service exams, I gave it
 
 The patents I applied for while working at Kuaishou were finally published in 2021.
 
-![2021F](/assets/images/20211231FinalSummary/2021F8.avif)
+![Kuaishou invention patent certificate naming Sun Yazhou as inventor](/assets/images/20211231FinalSummary/2021F8.avif)
 
 #### Returning to Beijing to Continue the Fight
 
@@ -174,7 +174,7 @@ Back to work.
 
 This year, overall, I need to change and improve in terms of work content and direction. The most important thing is that actions speak louder than words. I can't just talk about improvement every year and then have the second year's year-end summary still say "needs improvement." I need to actually do it — take real action. Be `truth-seeking and pragmatic, seek truth from facts`. No slacking off.
 
-![Ban Touch Fish](/assets/images/20211231FinalSummary/BanTouchFish.avif)
+![A masked man standing in front of golden decorative doors](/assets/images/20211231FinalSummary/BanTouchFish.avif)
 
 
 
@@ -444,7 +444,7 @@ That's the complete list of parts I replaced after buying this used car. Seeing 
 
 ## Summary
 
-![final](/assets/images/20211231FinalSummary/final.avif)
+![Sunset by the lake with the sun nearing the hills and golden light on the water](/assets/images/20211231FinalSummary/final.avif)
 
 This year-end summary is scattered and not very technical. This year was quite numb, with less learning content. Actually, I also privately learned Java but still couldn't form a learning system and use it at work. I'll try to build something after learning other frameworks. The experience of returning home changed my perspective and educated me that I should continue to put down roots in Beijing and be a `new generation migrant worker`. Only by working hard from 0 to 1 can I live well.
 

@@ -532,7 +532,7 @@ struct LearnDetail {
 ### The @Prop Decorator: One-Way Parent-Child Synchronization
 
 Initialization rules diagram  
-![rules](/assets/images/20240119ArkTSBasic/rules.avif)
+![ArkTS component hierarchy and data flow diagram](/assets/images/20240119ArkTSBasic/rules.avif)
 
 Below is sample code for one-way passing.
 
@@ -602,7 +602,7 @@ struct LearnDetailProp1 {
 }
 ```
 
-![prop](/assets/images/20240119ArkTSBasic/prop.avif)
+![ArkTS page demonstrating one-way @Prop data flow](/assets/images/20240119ArkTSBasic/prop.avif)
 
 [@Prop reference documentation](https://developer.harmonyos.com/cn/docs/documentation/doc-guides-V2/arkts-prop-0000001580185150-V2)
 
@@ -629,7 +629,7 @@ struct  LearnDetailLink1 {
 
 Effect demonstration
 
-![link](/assets/images/20240119ArkTSBasic/link.avif)
+![ArkTS one-way data flow example: tap to pass value to child](/assets/images/20240119ArkTSBasic/link.avif)
 
 A complete demonstration based on the @Prop code above.
 
@@ -821,7 +821,7 @@ didMessageChanged () {  //此方法被触发,代表其它地方修改了 @Watch 
 	console.log("监听到消息发生变化:" + this.num1)
 }
 ```
-![watch](/assets/images/20240119ArkTSBasic/watch.avif)
+![DevEco Studio code and simulator showing test value 0](/assets/images/20240119ArkTSBasic/watch.avif)
 
 Complete sample code:
 

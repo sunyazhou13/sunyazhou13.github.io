@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cast](/assets/images/20230306SafeCast/cast.avif)
+![Swift 幻灯片：Objective-C Compatibility 桥接与类型转换](/assets/images/20230306SafeCast/cast.avif)
 
 # 前言
 

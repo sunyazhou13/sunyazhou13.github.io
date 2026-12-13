@@ -13,7 +13,7 @@ mermaid: false
 
 ## Development Summary
 
-![macOS icon](/assets/images/20170113LearningmacOSdevelopmentShortcut/CocoaProgrammingForOSX.avif)
+![Book cover of Cocoa Programming for OSX, The Big Nerd Ranch Guide](/assets/images/20170113LearningmacOSdevelopmentShortcut/CocoaProgrammingForOSX.avif)
 
 1. Complete all __[raywenderlich](https://www.raywenderlich.com/category/macos)__ macOS development tutorials
 2. __[Cocoa Programming for OS X (5th Edition)](https://pan.baidu.com/s/1nuMnePj)__ is a must-read (English edition only, no Chinese translation)

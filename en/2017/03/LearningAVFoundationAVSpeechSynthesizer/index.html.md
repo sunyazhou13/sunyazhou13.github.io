@@ -11,7 +11,7 @@ mermaid: false
 ---
 
 
-![AVSpeechSynthesizer](/assets/images/20170311LearningAVFoundationAVSpeechSynthesizer/Cover.avif)
+![Book cover of Learning AV Foundation](/assets/images/20170311LearningAVFoundationAVSpeechSynthesizer/Cover.avif)
 
 Preface
 
@@ -28,10 +28,10 @@ AVFoundation Overall Architecture
 
 Before diving into this feature, let me introduce the overall architecture of `AV Foundation`.
 
-![iOS](/assets/images/20170311LearningAVFoundationAVSpeechSynthesizer/frameworksBlockDiagram.avif)
+![Layered architecture diagram of iOS audio/video frameworks](/assets/images/20170311LearningAVFoundationAVSpeechSynthesizer/frameworksBlockDiagram.avif)
 This is the architecture design on iOS (above).
 
-![iOS](/assets/images/20170311LearningAVFoundationAVSpeechSynthesizer/frameworksBlockDiagramOSX.avif)
+![Layered architecture diagram of macOS audio/video frameworks](/assets/images/20170311LearningAVFoundationAVSpeechSynthesizer/frameworksBlockDiagramOSX.avif)
 This is the architecture design on macOS (above).
 
 

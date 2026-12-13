@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![UIView渲染](/assets/images/20171016UIViewRendering/UIViewRendering.avif)
+![iPhone 相机取景界面](/assets/images/20171016UIViewRendering/UIViewRendering.avif)
 
 # 前言
 
@@ -55,7 +55,7 @@ mermaid: false
 
 上面提到的从`CPU`到`GPU`的过程可用下图表示:
 
-![CPU To GPU](/assets/images/20171016UIViewRendering/CPUToGPU.avif)
+![Core Animation 等图形框架分层图](/assets/images/20171016UIViewRendering/CPUToGPU.avif)
 
 
 下面具体来讨论下这个过程
@@ -78,7 +78,7 @@ label.text = @"test";
 
 类似这个样子:
 
-![Draw Rect](/assets/images/20171016UIViewRendering/DrawRect.avif)
+![UIView 与 CALayer 的层次结构图](/assets/images/20171016UIViewRendering/DrawRect.avif)
 
 
 
@@ -100,7 +100,7 @@ label.text = @"test";
 在`begin`和`commit`之间做的事情是将`view`增加到`view hierarchy`中，这个时候也不会发生任何绘制的操作。
 当`[CATransaction commit]`执行完后，`CPU`开始绘制这个`view`:
 
-![CPU绘制图](/assets/images/20171016UIViewRendering/CATransactionCommit.avif)
+![UIView 与 CALayer 绘制层次结构图](/assets/images/20171016UIViewRendering/CATransactionCommit.avif)
 
 
 首先`CPU`会为`layer`分配一块内存用来绘制`bitmap`，叫做__`backing store`__  
@@ -231,7 +231,7 @@ label.layer.rasterizationScale = label.layer.contentsScale;
 简单的说，这是一种`cache`机制。  
 同样`GPU`的性能也可以通过`instrument`去衡量：
 
-![Rendering Result](/assets/images/20171016UIViewRendering/RenderingResult.avif)
+![绿色界面中带红色对勾的渲染结果](/assets/images/20171016UIViewRendering/RenderingResult.avif)
 
 红色代表`GPU`需要做额外的工作来渲染`View`，绿色代表`GPU`无需做额外的工作来处理`bitmap`。
 

@@ -683,7 +683,7 @@ objc_object::setHasAssociatedObjects()
 
 It marks the `has_assoc` flag in the `isa` struct as `true`, indicating that the current object has associated objects. The diagram below shows what each flag bit in `isa` does.
 
-![isa](/assets/images/20200808iOSinterviewAnswers/isa.avif)
+![Bit-field structure diagram of the Objective-C isa_t union](/assets/images/20200808iOSinterviewAnswers/isa.avif)
 
 ##### `objc_getAssociatedObject()`
 
@@ -913,9 +913,7 @@ Both functions are wrappers for `AutoreleasePoolPage`. The core of the autorelea
 
 `AutoreleasePoolPage` is a C++ class:
 
-![autoreleasepoolpage](/assets/images/20200808iOSinterviewAnswers/autoreleasepoolpage.avif)
-
-* **AutoreleasePool** doesn't have a separate structure. Instead, it's composed of several `AutoreleasePoolPage` objects in a `doubly linked list` form. As shown in the diagram above, this doubly linked list has `parent predecessor` and `child successor`.
+![autoreleasepoolpage](/assets/images/20200808iOSinterviewAnswers/autoreleasepoolpage.avif)*AutoreleasePool** doesn't have a separate structure. Instead, it's composed of several `AutoreleasePoolPage` objects in a `doubly linked list` form. As shown in the diagram above, this doubly linked list has `parent predecessor` and `child successor`.
 *  **AutoreleasePool** corresponds one-to-one by `thread` (thread member variable)
 *  **AutoreleasePoolPage** is the data structure for the autorelease pool to store objects. Each page occupies `4KB` of memory. Its own member variables occupy `56` bytes. The remaining space is used to store the addresses of objects that called the `autorelease` method. A sentinel is also inserted into the page — this sentinel is actually a nil address.
 *  When a page is full, a new `AutoreleasePoolPage` object is created and a sentinel is inserted.

@@ -532,7 +532,7 @@ struct LearnDetail {
 ### @Prop装饰器:父子单向同步
 
 初始化规则图示  
-![rules](/assets/images/20240119ArkTSBasic/rules.avif)
+![ArkTS 组件层级与数据流结构图](/assets/images/20240119ArkTSBasic/rules.avif)
 
 下面是单向传递示例代码
 
@@ -602,7 +602,7 @@ struct LearnDetailProp1 {
 }
 ```
 
-![prop](/assets/images/20240119ArkTSBasic/prop.avif)
+![ArkTS @Prop 单向传递示例页面](/assets/images/20240119ArkTSBasic/prop.avif)
 
 [@Prop参考文档](https://developer.harmonyos.com/cn/docs/documentation/doc-guides-V2/arkts-prop-0000001580185150-V2)
 
@@ -629,7 +629,7 @@ struct  LearnDetailLink1 {
 
 效果展示
 
-![link](/assets/images/20240119ArkTSBasic/link.avif)
+![ArkTS 单向传递示例：点击修改传透到子组件](/assets/images/20240119ArkTSBasic/link.avif)
 
 基于上述@Prop代码完整展示
 
@@ -821,7 +821,7 @@ didMessageChanged () {  //此方法被触发,代表其它地方修改了 @Watch 
 	console.log("监听到消息发生变化:" + this.num1)
 }
 ```
-![watch](/assets/images/20240119ArkTSBasic/watch.avif)
+![DevEco Studio 代码与模拟器显示测试值0](/assets/images/20240119ArkTSBasic/watch.avif)
 
 完整示例代码
 

@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![static](/assets/images/20170620EnableStaticAnalyer/static.avif)
+![音频频谱分析图（Spectrum Analyzer）](/assets/images/20170620EnableStaticAnalyer/static.avif)
 
 
 

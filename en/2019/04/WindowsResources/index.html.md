@@ -34,7 +34,7 @@ First, download a tool for creating the boot drive:
 
 Download address: link: [http://www.usbrun.com/](http://www.usbrun.com/)
 
-![image](/assets/images/20190424WindowsResources/1.avif)
+![USB Magic official download page, with the "lite version" download button highlighted](/assets/images/20190424WindowsResources/1.avif)
 
 After downloading the lite version, turn off your antivirus software first!! Double-click to install it on your computer. Once installed, open it. If the software prompts for an update, you can ignore it — no update needed!
 
@@ -43,7 +43,7 @@ Plug in the USB drive
 
 If you can't see the device, unplug and replug the USB drive.
 
-![image](/assets/images/20190424WindowsResources/2.avif)
+![USB Magic one-click bootable USB creation screen, with device and boot mode options](/assets/images/20190424WindowsResources/2.avif)
 
 Click 一键制作 and wait for it to finish. After it's done, click 模拟启动 to check whether the USB drive can boot. If it can, you're good. Close it.
 
@@ -54,9 +54,9 @@ Below, choose one system version to download. (If your USB drive is big enough, 
 WIN7 64-bit (B360/B450 Ryzen 2nd gen CPU motherboards not supported)
 System download link: Link (Technician Clean Edition)
 
-![image](/assets/images/20190424WindowsResources/3.avif)
+![Technician Ghost Win7 SP1 x64 clean-edition system image download page](/assets/images/20190424WindowsResources/3.avif)
 
-![image](/assets/images/20190424WindowsResources/4.avif)
+![System image download links, with the Xunlei download entry highlighted](/assets/images/20190424WindowsResources/4.avif)
 
 ## WIN7~10 64-bit
 
@@ -68,11 +68,11 @@ ed2k://|file|cn_windows_10_business_edition_version_1803_updated_sep_2018_x64_dv
 
 Download reference:
 
-![image](/assets/images/20190424WindowsResources/5.avif)
+![MSDN, I Tell You site showing the ed2k download link for Windows 10 Enterprise 1803 x64](/assets/images/20190424WindowsResources/5.avif)
 
 Copy the downloaded system directly to the USB drive you just made — any location is fine.
 
-![image](/assets/images/20190424WindowsResources/6.avif)
+![File Explorer showing the downloaded Windows 10 ISO image on the USB drive](/assets/images/20190424WindowsResources/6.avif)
 
 ## Setting Up USB Boot
 
@@ -85,11 +85,11 @@ Below is a reference image of the ASUS motherboard quick boot menu for entering 
 
 > (Note: choose the option without UEFI.)
 
-![image](/assets/images/20190424WindowsResources/7.avif)
+![ASUS motherboard BIOS boot device menu, with the non-UEFI USB option highlighted](/assets/images/20190424WindowsResources/7.avif)
 
 When the USB boot screen appears, choose 启动WIN10 PE X 64 as shown below. Don't select anything else.
 
-![image](/assets/images/20190424WindowsResources/8.avif)
+![USB Magic PE boot menu, with "Boot WIN10 PE x64" highlighted](/assets/images/20190424WindowsResources/8.avif)
 
 ## Partitioning and Installing the System
 
@@ -103,17 +103,17 @@ AHCI mode is built into the motherboard; all new motherboards support it. If som
 
 First, open the DG partition toolbox to partition, as shown below:
 
-![image](/assets/images/20190424WindowsResources/9.avif)
+![PE desktop, with the DiskGenius partition tool icon circled](/assets/images/20190424WindowsResources/9.avif)
 
 After clicking the partition tool, you'll see your hard drive. Select the new hard drive and click 快速分区 at the top, as shown below:
 
-![image](/assets/images/20190424WindowsResources/10.avif)
+![DiskGenius with the Samsung 120GB SSD selected and the "Quick Partition" button highlighted](/assets/images/20190424WindowsResources/10.avif)
 
 On the new page, you can choose how many partitions to create and how much capacity each one gets — fill in whatever you like. Don't change anything else. In the bottom-right corner is the 4K alignment; just check it, as shown below:
 
 > Note: SSDs need 4K alignment; mechanical hard drives don't need it for now. Choosing it for an HDD will prevent the system from booting.
 
-![image](/assets/images/20190424WindowsResources/11.avif)
+![DiskGenius Quick Partition dialog showing partition count and 4K alignment settings](/assets/images/20190424WindowsResources/11.avif)
 
 After partitioning, close the partition window and proceed to the next step.
 
@@ -125,11 +125,11 @@ Open 电脑店一键还原 on the desktop, as shown below:
 * ② Select the partition where the system will be installed. [You can identify the partition by its capacity and format info.]
 * ③ Click the execute button, wait for the installation to complete, then restart and unplug the USB drive.
 
-![image](/assets/images/20190424WindowsResources/12.avif)
-![image](/assets/images/20190424WindowsResources/13.avif)
-![image](/assets/images/20190424WindowsResources/15.avif)
-![image](/assets/images/20190424WindowsResources/16.avif)
-![image](/assets/images/20190424WindowsResources/17.avif)
+![PE desktop, with an arrow pointing to the "Image President" system-install tool icon](/assets/images/20190424WindowsResources/12.avif)
+![Image President system-install screen auto-detecting the Windows 10 ISO image on the USB drive](/assets/images/20190424WindowsResources/13.avif)
+![Image President image-edition list with "Windows 10 Pro" selected](/assets/images/20190424WindowsResources/15.avif)
+![Image President selecting drive C: as the install target, with the partitioned C: and E: drives behind](/assets/images/20190424WindowsResources/16.avif)
+![Image President installing Windows, progress bar showing 8% complete](/assets/images/20190424WindowsResources/17.avif)
 
 > PS: When the progress bar finishes and it prompts you to restart, be sure to unplug the USB drive before restarting! Then you can proceed into the system installation process normally. Wait about 5-10 minutes for it to finish, restart, and it will work normally.
 

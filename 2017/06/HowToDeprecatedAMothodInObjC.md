@@ -38,7 +38,7 @@ __attribute__((deprecated("此方法已弃用,请使用xxxxx:方法")));
 
 这样调用的时候就直接显示警告了 告诉当前方法传入URL被弃用
 
-![code](/assets/images/20170616HowToDeprecatedAMothodInObjC/code.avif)
+![Objective-C 中标记方法废弃的代码片段](/assets/images/20170616HowToDeprecatedAMothodInObjC/code.avif)
 
 
 

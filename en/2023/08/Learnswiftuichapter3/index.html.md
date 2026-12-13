@@ -143,11 +143,11 @@ func maxWidth() -> some View {
 
 Have you noticed? Comments support Markdown out of the box.
 
-![note](/assets/images/20230805LearnSwiftUIChapter3/note1.avif)
+![SwiftUI code in Xcode with alignment settings highlighted](/assets/images/20230805LearnSwiftUIChapter3/note1.avif)
 
 The blue jump-intercepted function declaration is `/// - Tag:push`. The `Tag` must be written with exact casing and no spaces; it uses the `x-source-tag` scheme to jump to `push`.
 
-![note](/assets/images/20230805LearnSwiftUIChapter3/note2.avif)
+![SwiftUI code with frame and alignment parameters](/assets/images/20230805LearnSwiftUIChapter3/note2.avif)
 
 ### How to Write extensions
 

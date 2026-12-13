@@ -18,7 +18,7 @@ This article is strongly personal in tone. If you find it uncomfortable to read,
 
 Let's show the final result first.
 
-![final](/assets/images/20221207RadialGradientlayer/final.avif)
+![Light purple radial gradient rectangle](/assets/images/20221207RadialGradientlayer/final.avif)
 
 # Deep Dive into CAGradientLayer
 
@@ -143,7 +143,7 @@ gradientLayer.colors =
 ```
 
 The diagram below demonstrates the key gradient location settings.
-![locations](/assets/images/20221207RadialGradientlayer/locations.avif)  
+![Rainbow gradient color band](/assets/images/20221207RadialGradientlayer/locations.avif)  
 
 Here's the location setting code:
 
@@ -215,7 +215,7 @@ gradientLayer.endPoint = CGPoint(x: 0, y: 0.75)
 
 > The conic gradient is only supported on `@available(iOS 12.0, *)`
 
-![conic](/assets/images/20221207RadialGradientlayer/conic.avif)
+![Conic gradient color wheel with start and end points labeled](/assets/images/20221207RadialGradientlayer/conic.avif)
 
 Note the start point and end point positions.
 
@@ -358,7 +358,7 @@ Here I used an iOS 11+ API, `maskedCorners`, which can round corners in differen
 
 Below is the finished effect.
 
-![final](/assets/images/20221207RadialGradientlayer/final.avif)
+![Light purple radial gradient rectangle](/assets/images/20221207RadialGradientlayer/final.avif)
 
 ## Summary
 

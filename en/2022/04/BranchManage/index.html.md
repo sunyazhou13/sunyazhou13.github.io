@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![git](/assets/images/20220414BranchManage/git.avif)
+![Git logo with orange icon and the word git](/assets/images/20220414BranchManage/git.avif)
 
 # Preface
 

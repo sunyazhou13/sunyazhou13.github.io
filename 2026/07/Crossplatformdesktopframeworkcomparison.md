@@ -9,7 +9,7 @@ math: false
 mermaid: false
 ---
 
-![banner](/assets/images/20260703CrossPlatformDesktopFrameworkComparison/banner.avif)
+![跨桌面框架对比文章封面：三台显示器与大脑神经网络](/assets/images/20260703CrossPlatformDesktopFrameworkComparison/banner.avif)
 
 # 前言
 

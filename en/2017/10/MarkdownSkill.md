@@ -22,7 +22,7 @@ While carefully reading OneV's Den's blog, I discovered that `markdown` supports
 
 For example:
 
-![In OneV's Den's article](/assets/images/20171025MarkdownSkill/MarkdownSkill.avif)
+![Markdown error log showing Figure 4 Logic failure](/assets/images/20171025MarkdownSkill/MarkdownSkill.avif)
 
 
 At first glance I was amazed — so many fun things can be embedded in markdown. So I asked OneV's Den about this.

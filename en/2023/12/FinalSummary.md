@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![banner](/assets/images/20231231FinalSummary/banner.avif)  
+![Night view of a city expressway with streams of headlights and street lamps](/assets/images/20231231FinalSummary/banner.avif)  
 <button type="button" class="btn btn-info" data-toggle="popover" title="Magotan1990" data-content="on the way to play billiards">Night view of the bustling Dongsi Shitiao overpass on Beijing's Second Ring Road</button>
 
 # Preface
@@ -50,7 +50,7 @@ I've always considered myself a shallow person. If you, dear reader, are generou
 
 ### Peace in the world
 
-![peace](/assets/images/20231231FinalSummary/peace.avif)
+![White carved stone column under blue sky with a bird sculpture and a white dove flying by](/assets/images/20231231FinalSummary/peace.avif)
 
 This year was truly unbearable to look back on. The three-year pandemic finally came to an end, everyone dared to take off their masks, and everyone had antibodies (until now, December 2023, when I'm writing this, everyone has put their masks back on — forced to take precautions against influenza A, influenza B, mycoplasma, and other infections). While the Russia-Ukraine war shows no sign of stopping, the Israel-Palestine conflict has repeated the same mistakes as Russia and Ukraine. Even we, who live in a peaceful country, are not necessarily happy. Perhaps peace truly only exists within the range of cannons, and truth truly only lies between the edges of swords! Peace will ultimately only be achieved through the rise of China.
 
@@ -135,7 +135,7 @@ Going through this shared-ownership housing purchase made me deeply realize one 
 
 ### Hard work
 
-![work](/assets/images/20231231FinalSummary/work.avif)  
+![Author posing in front of the Tencent Music Entertainment logo wall holding a TMEDAY sign](/assets/images/20231231FinalSummary/work.avif)  
 
 Over this past year and a half, I've spent almost all of my time working for and surviving at Tencent Music Entertainment's Kuwo Music team. The company used to be in the National Convention Center; this July it moved to Dongsi Shitiao, from outside the 4th Ring Road to inside the 2nd Ring Road. The most direct pain point is that my commute went from a 30-minute motorcycle ride to a 1-hour subway ride. The worst part is I can't ride my motorcycle anymore. Quite sad. But there's a silver lining: with more time on the subway, I now have a lot of time to study. I get about 2 hours of study time each day commuting to and from work, though conditions are tough — it's crowded, and I stand almost the whole way.
 
@@ -166,7 +166,7 @@ Courses I studied in 2023:
 
 At the beginning of the year, to save Bodian Music, the app whose growth was about to slow down, I was seconded to support Flutter development. The main work was migrating the live-streaming SDK provided by the group and interacting with Flutter. If there was no infrastructure, build infrastructure; no CI/CD, build CI/CD; no routing library, develop and integrate a hybrid navigation stack. Seizing this time, I spent my spare weekends learning Flutter — it took about 6 weekends to finish the whole tutorial and understand what it's all about. The remaining work was doing Flutter work for Bodian.
 
-![flutter](/assets/images/20231231FinalSummary/flutter.avif)   
+![Screenshot of the coderwhy Flutter tutorial video cover](/assets/images/20231231FinalSummary/flutter.avif)   
 Sharing a Flutter tutorial from Bilibili — [The latest Dart and Flutter tutorial — take you into the world of Flutter](https://www.bilibili.com/video/BV1KE41117XV?p=1)
 
 After studying for a while, I found its framework is too good — it basically does all the work for you.
@@ -201,7 +201,7 @@ Let me explain what `preemptive scheduling` means: originally I planned to read 
 If you're like me, then congratulations — so far I haven't found an optimal solution to solve how time gets preempted. I can only say that maybe I'll have one when I achieve financial freedom.
 
 A pile of books I have no time to read — stacked up almost as tall as a PS5!
-![books](/assets/images/20231231FinalSummary/books.avif)  
+![Collage of e-book covers including iOS architecture and C++ Primer titles](/assets/images/20231231FinalSummary/books.avif)  
 
 This year felt very tiring. There's more and more to learn — from Flutter to SwiftUI, from SwiftUI to HarmonyOS, and then a pile of unfinished iBooks. And the drone development direction I like hasn't even started its study plan. Working in the computer industry might just inherently require this much exhaustion. There's always an endless pile of courses, books, articles, and tutorials to learn.
 
@@ -253,13 +253,13 @@ This year I bought fewer frivolous things. With consumption downgrading, I rarel
 
 #### QNAP NAS 464C-8G
 
-![nas](/assets/images/20231231FinalSummary/nas1.avif)  
-![nas](/assets/images/20231231FinalSummary/nas2.avif)  
+![Front view of a four-bay QNAP NAS network storage device](/assets/images/20231231FinalSummary/nas1.avif)  
+![Four Seagate IronWolf NAS hard drives mounted in drive trays](/assets/images/20231231FinalSummary/nas2.avif)  
 This gear is enough to store a lifetime of materials, right? It was on JD.com's special promotion before Double 11 — bought at the member price of 1823. After getting it, I added four 4TB Seagate IronWolf NAS-specific hard drives, mainly to store materials and study content. You can set up a git server on it, run a personal blog site as cloud storage, and more — maybe only developers truly understand its value. No more worrying about changing computers: upload local materials from the cloud to the NAS, and other computers can access them easily.
 
 #### Billiards cue
 
-![cue](/assets/images/20231231FinalSummary/cue.avif) 
+![Product spec sheet of a Baisha Dianjiang billiard cue with ebony butt and ash shaft](/assets/images/20231231FinalSummary/cue.avif) 
 
 This cue can be said to give double the joy at half the price. I chose a handmade cue costing a few hundred yuan — not a famous brand, but from a very old handmade cue brand in Taishan, Guangdong: Baisha. The feel and playing experience are excellent. I really love this cue. It has accompanied me through many games with plenty of luck on its side.
 
@@ -283,7 +283,7 @@ For Apple devices, the trackpad is still the easiest to use. For studying, worki
 
 #### PS5 game discs
 
-![games](/assets/images/20231231FinalSummary/games.avif)
+![Five PS5 game cases standing in a row including GT7, KOF XV, Hogwarts Legacy, Street Fighter 6 and Elden Ring](/assets/images/20231231FinalSummary/games.avif)
 
 As an amateur indulgence, I bought a few DVD-style physical game discs. Consider it a collection!
 
@@ -295,13 +295,13 @@ Riding a motorcycle is relatively unsafe, so I bought a better helmet. Safety ma
 
 #### Messenger bag
 
-![bags](/assets/images/20231231FinalSummary/bags.avif)
+![Black Champion waist bag with the brand C logo patch on the front](/assets/images/20231231FinalSummary/bags.avif)
 
 To fix my pockets — which looked terrible, bulging and anything but elegant from all the stuff I carried every time I went out — and since I'm getting older and gradually caring more about my appearance and image, I bought myself a messenger bag. Actually, I bought three — the other two went to a classmate and a friend. When my father passed away, I borrowed my buddy's car for several days and he wouldn't take a single cent. To express my gratitude, I gave each of them a bag.
 
 #### Monitor retrofit
 
-![lcd](/assets/images/20231231FinalSummary/lcd.avif)
+![Portable monitor with stand displaying an orange-blue abstract ripple wallpaper](/assets/images/20231231FinalSummary/lcd.avif)
 I had an old Apple computer that was too old and laggy. After taking it apart, I found the screen was still good. I searched online and found you can buy an MVDS driver board to turn it into a monitor. So I spent a bit over 200 yuan on a driver board, installed it, and sure enough it worked great. Turning waste into treasure — putting household electronics to good use.
 
 #### Vegetable grater

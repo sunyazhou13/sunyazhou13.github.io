@@ -16,7 +16,7 @@ mermaid: false
 
 ---
 
-![动图演示](/assets/images/20261110KeepFloatingViewInsideScreen/dragdemo.avif)
+![macOS 桌面壁纸：黄昏时的桥梁与城市](/assets/images/20261110KeepFloatingViewInsideScreen/dragdemo.avif)
 
 前阵子写了个 macOS 的悬浮工具条：无边框 `NSPanel`，贴着屏幕底部一排画笔按钮，随时能拖到顺手的位置。真机跑了一圈，收到第一条缺陷：
 

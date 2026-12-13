@@ -93,11 +93,11 @@ The search here uses depth-first traversal.
 
 ## How to Use
 
-![retain Cycle](/assets/images/20220916FBMemoryCheckTool/retainCycle1.avif)
+![List of Facebook open-source projects](/assets/images/20220916FBMemoryCheckTool/retainCycle1.avif)
 
 Example scenario analysis
 
-![retain Cycle](/assets/images/20220916FBMemoryCheckTool/retainCycle2.avif)
+![LLDB debugging view of the target-to-timer reference chain](/assets/images/20220916FBMemoryCheckTool/retainCycle2.avif)
 
 Example code
 

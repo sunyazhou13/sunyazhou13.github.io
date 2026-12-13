@@ -54,7 +54,7 @@ mermaid: false
 
 下面是[WWDC2018 High Performance Auto Layout](https://developer.apple.com/videos/play/wwdc2018/220/)中对比的iOS12和iOS11下分别使用自动布局的性能对比现场.
 
-![High Performance Auto Layouti OS11i OS12Compare](/assets/images/20200920UIViewGraphic/HighPerformanceAutoLayoutiOS11iOS12Compare.avif)
+![巴黎圣母院火灾夜景](/assets/images/20200920UIViewGraphic/HighPerformanceAutoLayoutiOS11iOS12Compare.avif)
 
 经过实验得出如下图标结论:
 

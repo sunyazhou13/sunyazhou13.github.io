@@ -11,7 +11,7 @@ mermaid: false
 
 # 前言
 
-![table](/assets/images/20170929MarkdownTable/table.avif)
+![Markdown 表格语法与对齐示例对照](/assets/images/20170929MarkdownTable/table.avif)
 
 以前总用 markdown 插入表格不成功 这篇分享一下 markdown 如何插入表格
 

@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![home Page Log](/assets/images/20180308WhatIsThedSYM/homePageLog.avif)
+![Intro to iOS symbolication tools: atos, lbmacho, bitcode and demangle](/assets/images/20180308WhatIsThedSYM/homePageLog.avif)
 
 # Preface
 
@@ -34,7 +34,7 @@ To quickly and accurately locate the code `position` where a user's app `Crashes
 
 Here's an example:
 
-![stack Symbol](/assets/images/20180308WhatIsThedSYM/stackSymbol.avif)
+![Comparison of crash stacks before and after symbolication](/assets/images/20180308WhatIsThedSYM/stackSymbol.avif)
 
 The image above shows the crash stack calls we resolved using the symbol table.
 
@@ -42,7 +42,7 @@ The image above shows the crash stack calls we resolved using the symbol table.
 
 On the iOS platform, a `dSYM` file is a target file containing debug information, and the file name is usually `com.companyname.dSYM`. As shown below:
 
-![testd SYM](/assets/images/20180308WhatIsThedSYM/testdSYM.avif)
+![The Test.app.dSYM file inside a folder with a red arrow](/assets/images/20180308WhatIsThedSYM/testdSYM.avif)
 
 Generally it has the same name as the target of the Xcode project.
 
@@ -52,9 +52,9 @@ Generally it has the same name as the target of the Xcode project.
 
 In general, after the project is compiled, the `dSYM` file is in the same directory as the `app` file. Below I'll explain in detail how to locate the `dSYM` file using `XCode` as the IDE.
 
-![d SYM](/assets/images/20180308WhatIsThedSYM/dSYM1.avif)
+![Xcode navigator right-click menu with Show in Finder highlighted](/assets/images/20180308WhatIsThedSYM/dSYM1.avif)
 
-![d SYM](/assets/images/20180308WhatIsThedSYM/dSYM2.avif)
+![The .dSYM file in the Release-iphoneos folder shown in Finder](/assets/images/20180308WhatIsThedSYM/dSYM2.avif)
 
 > The test here was done in Release mode.
 
@@ -69,21 +69,21 @@ If you want it in `Debug`, configure Xcode like this:
 `XCode -> Build Settings -> Code Generation -> Generate Debug Symbols -> Yes`  
 `XCode -> Build Settings -> Build Option -> Debug Information Format -> DWARF with dSYM File`
 
-![d SYM](/assets/images/20180308WhatIsThedSYM/dSYM3.avif)  
-![d SYM](/assets/images/20180308WhatIsThedSYM/dSYM4.avif)
+![Debug Information Format set to DWARF with dSYM File in Xcode Build Settings](/assets/images/20180308WhatIsThedSYM/dSYM3.avif)  
+![Generate Debug Symbols set to Yes in Xcode Build Settings](/assets/images/20180308WhatIsThedSYM/dSYM4.avif)
 
 #### What to Watch Out For After Enabling Bitcode?
 
 * When uploading to the `App Store` server via `Upload to App Store`, you need to declare the generation of the symbol file (`dSYM` file):
 
-![d SYM](/assets/images/20180308WhatIsThedSYM/dSYM5.avif)
+![Xcode export screen with Include app symbols checked for symbolicated crash logs](/assets/images/20180308WhatIsThedSYM/dSYM5.avif)
 
 * Before configuring the symbol table file, you need to download the dSYM file for that version from the App Store to your local machine, and then use a symbol table tool to generate and upload the symbol table file.
 
 There are two ways to retrieve the dSYM file for an `ipa` version:
 
 1. Retrieve the dSYM through Xcode's archived files. Open `Xcode` top menu bar -> `Window` -> `Organizer`, as shown below:
-	![Bitcoded SYM](/assets/images/20180308WhatIsThedSYM/BitcodedSYM2.avif)  
+	![The Xcode Window menu with Organizer selected](/assets/images/20180308WhatIsThedSYM/BitcodedSYM2.avif)  
 	Open the `Xcode` top menu bar and select the `Archive` tab:   
 	![Bitcoded SYM](/assets/images/20180308WhatIsThedSYM/BitcodedSYM3.avif)  
 	Find the released archive, right-click it and choose `Show in Finder`:  
@@ -95,7 +95,7 @@ There are two ways to retrieve the dSYM file for an `ipa` version:
 	
 2. Retrieve it through [iTunes Connect](https://itunesconnect.apple.com/)
 	
-	![itunes Connect](/assets/images/20180308WhatIsThedSYM/itunesConnect.avif)
+	![iTunes Connect build page with the build number highlighted](/assets/images/20180308WhatIsThedSYM/itunesConnect.avif)
 	
 	In "All Builds", select a version and click "Download dSYM" to download the dSYM file.
 	

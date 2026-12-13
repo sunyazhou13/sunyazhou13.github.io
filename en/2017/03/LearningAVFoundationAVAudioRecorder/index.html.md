@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cover](/assets/images/20170328LearningAVFoundationAVAudioRecorder/cover.avif)
+![Close-up of a studio condenser microphone](/assets/images/20170328LearningAVFoundationAVAudioRecorder/cover.avif)
 
 Preface
 --
@@ -173,15 +173,13 @@ The `AVAudioPlayer` audio player can only play local files and loads all audio d
 __The audio queue service consists of 3 parts:__
 > * 3 buffers
 > * 1 buffer queue
-> * 1 callback
-
-**1. Below is how the audio queue service works for recording:**
+> * 1 callback1. Below is how the audio queue service works for recording:**
 
 ![Queue Service Record](/assets/images/20170328LearningAVFoundationAVAudioRecorder/QueueServiceRecord.avif)
 
 **2. Below is how the audio queue service works for playback:**
 
-![Queue Service Play](/assets/images/20170328LearningAVFoundationAVAudioRecorder/QueueServicePlay.avif)
+![Audio Queue Services architecture diagram](/assets/images/20170328LearningAVFoundationAVAudioRecorder/QueueServicePlay.avif)
 
 Of course, we don't need to implement this ourselves in C functions. There's an open-source library [FreeStreamer](https://github.com/sunyazhou13/FreeStreamer).
 
@@ -247,10 +245,10 @@ This `AVAudioSessionCategoryPlayAndRecord` is one of those categories described 
 
 Next, configure the permission information in the plist file. You can refer to the article [Access privacy-sensitive data](https://www.sunyazhou.com/2017/03/AccessPrivacySensitive/) and fill in the required access permission information.
 
-![plist1](/assets/images/20170328LearningAVFoundationAVAudioRecorder/FillInfo.avif)
+![Adding a user-defined build setting in Xcode](/assets/images/20170328LearningAVFoundationAVAudioRecorder/FillInfo.avif)
 
 Then choose SourceCode
-![plist2](/assets/images/20170328LearningAVFoundationAVAudioRecorder/SourceCode.avif)
+![Code snippet setting the audio file path](/assets/images/20170328LearningAVFoundationAVAudioRecorder/SourceCode.avif)
 
 And fill in:
 

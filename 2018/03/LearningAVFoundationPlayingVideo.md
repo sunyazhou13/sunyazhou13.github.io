@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![5k Airplay](/assets/images/20180304LearningAVFoundationPlayingVideo/5kAirplay.avif)
+![iTunes 中将视频投屏到 Apple TV 的界面](/assets/images/20180304LearningAVFoundationPlayingVideo/5kAirplay.avif)
 
 # 前言
 
@@ -56,15 +56,15 @@ mermaid: false
 如下图:
 
 __AVLayerVideoGravityResizeAspect__保持缩放比例
-![AV Layer Video Gravity Resize Aspect](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResizeAspect.avif)
+![视频填充模式 ResizeAspect：保持比例留黑边示意](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResizeAspect.avif)
 
 __AVLayerVideoGravityResizeAspectFill__填充
-![AV Layer Video Gravity Resize Aspect Fill](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResizeAspectFill.avif)
+![视频填充模式 ResizeAspectFill：保持比例裁剪填充示意](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResizeAspectFill.avif)
 
 
 __AVLayerVideoGravityResize__拉伸
 
-![AV Layer Video Gravity Resize](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResize.avif)
+![视频填充模式 Resize：铺满屏幕示意](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResize.avif)
 
 
 

@@ -16,7 +16,7 @@ This post reflects strong personal opinions. If you feel uncomfortable while rea
 
 ---
 
-![AnimateDemo](/assets/images/20261110KeepFloatingViewInsideScreen/dragdemo.avif)
+![macOS desktop wallpaper showing a bridge and city at dusk](/assets/images/20261110KeepFloatingViewInsideScreen/dragdemo.avif)
 
 
 A while ago I built a floating toolbar for macOS: a borderless `NSPanel` sitting at the bottom of the screen with a row of drawing tools, draggable to wherever it feels comfortable. The first bug report from a real run was:

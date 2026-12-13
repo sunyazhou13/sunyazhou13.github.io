@@ -29,7 +29,7 @@ mermaid: false
 * 添加新window 并在window上覆盖了 Blur模糊和容器,以及封装的仪表盘菜单视图
 * 滑动过程中改动菜单视图(仪表盘菜单)的m34动画属性实现 倾斜滑动.
 
-![内部变量](/assets/images/20220413YZ3DMenu/3DMenuDemo3.avif) 
+![3D 菜单「热门搜索」红色圆形界面](/assets/images/20220413YZ3DMenu/3DMenuDemo3.avif) 
 
 下面是框架的代码结构设计
 

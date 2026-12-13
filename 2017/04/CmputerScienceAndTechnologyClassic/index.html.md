@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![album](/assets/images/20170429CmputerScienceAndTechnologyClassic/album.avif)
+![青海西海镇草原上的蒸汽火车](/assets/images/20170429CmputerScienceAndTechnologyClassic/album.avif)
 
 # 前言
 > 无论是何时毕业,何时参加工作,我的这篇文章将是大家迈进大学校门之前或者过程中荐举之章. __学习好一定要坚持下去,学习不好并不代表以后没有机会__, 如果你大学想学的是计算机相关专业,我可以把我之所学和必备的一些学习装备合盘托出毫无保留的告诉你, 并切能节省大部分学习开支.
@@ -18,7 +18,7 @@ mermaid: false
 # 计算机专业学习路线
 
 [计算机专业学习路线](https://hackway.org/docs/cs/intro)  
-![learn CS Line](/assets/images/20170429CmputerScienceAndTechnologyClassic/learnCSLine.avif)
+![蓝桥云课的计算机专业学习路线网页](/assets/images/20170429CmputerScienceAndTechnologyClassic/learnCSLine.avif)
 
 据说站长是北大学生，参考美国名校的计算机培养方案，整理的计算机专业学习路线。
 
@@ -40,7 +40,7 @@ mermaid: false
 ![Data Structure](/assets/images/20170429CmputerScienceAndTechnologyClassic/DataStructure.avif)
 
 * [鸟哥的Linux私房菜 （基础学习篇 第三版）](https://item.jd.com/10064429.html) __必学__  
-![linux](/assets/images/20170429CmputerScienceAndTechnologyClassic/linux.avif) 
+![《鸟哥的 Linux 私房菜 基础学习篇》书封](/assets/images/20170429CmputerScienceAndTechnologyClassic/linux.avif) 
 
 *[Linux Torvalds博客](https://github.com/torvalds)*
 
@@ -48,7 +48,7 @@ mermaid: false
 ![Cplusplus](/assets/images/20170429CmputerScienceAndTechnologyClassic/Cplusplus.avif)
 
 * Git   
-![git](/assets/images/20170429CmputerScienceAndTechnologyClassic/git.avif)
+![《Git 版本控制管理》O'Reilly 中文版书封](/assets/images/20170429CmputerScienceAndTechnologyClassic/git.avif)
 
 * 数据库  
 ![sqlite](/assets/images/20170429CmputerScienceAndTechnologyClassic/sqlite.avif)  
@@ -74,7 +74,7 @@ mermaid: false
 * [唐巧博客](http://blog.devtang.com/2014/07/27/ios-levelup-tips/)
 
 下图是我的reeder  
-![Reeder Detail](/assets/images/20170429CmputerScienceAndTechnologyClassic/ReederDetail.avif)
+![备忘录中的 iOS 开发知识点积累笔记](/assets/images/20170429CmputerScienceAndTechnologyClassic/ReederDetail.avif)
 
  
 ### 装备

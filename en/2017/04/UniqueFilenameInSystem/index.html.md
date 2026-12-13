@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![Stock Photo](/assets/images/20170420UniqueFilenameInSystem/StockPhoto.avif)
+![Three colorful floppy disks on a wooden table](/assets/images/20170420UniqueFilenameInSystem/StockPhoto.avif)
 
 ## Preface
 
@@ -39,10 +39,10 @@ Before use
 ![before](/assets/images/20170420UniqueFilenameInSystem/before.avif)
 
 During the process
-![after](/assets/images/20170420UniqueFilenameInSystem/after.avif)
+![Objective-C code creating and configuring AVAudioRecorder](/assets/images/20170420UniqueFilenameInSystem/after.avif)
 
 After completion
-![done](/assets/images/20170420UniqueFilenameInSystem/done.avif)
+![Objective-C code with audioRecorder initialization settings](/assets/images/20170420UniqueFilenameInSystem/done.avif)
 
 *__Remember that the file suffix needs to include `XXXXXX`__* — each `X` represents one character of `digits + letters`
 *Note*: It's best to use 6 X's or more. [See Linux reference](http://man7.org/linux/man-pages/man3/mkstemp.3.html)

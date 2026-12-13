@@ -16,7 +16,7 @@ mermaid: false
 
 # 揭秘 AI 编码代理：用 Swift 构建你自己的代理
 
-![Hero Image](/assets/images/20251117SwiftAIAgent/hero.avif)
+![Swift 机器人吉祥物手举 Swift agentic 标牌](/assets/images/20251117SwiftAIAgent/hero.avif)
 
 ## 并非魔法的魔术
 

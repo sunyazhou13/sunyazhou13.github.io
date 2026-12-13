@@ -11,7 +11,7 @@ mermaid: false
 
 ---
 
-![mos](/assets/images/20220425Mos/mos.avif)
+![Mos 应用图标：黑色圆形中的鼠标图案](/assets/images/20220425Mos/mos.avif)
 
 # 前言
 

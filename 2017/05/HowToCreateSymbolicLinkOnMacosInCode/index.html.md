@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![symboliclink](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/symboliclink.avif)
+![蓝光下的服务器机房](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/symboliclink.avif)
 
 ### 前言
 
@@ -36,11 +36,11 @@ mermaid: false
 
 
 如下图:
-![step](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step1.avif)
+![Xcode 中创建符号链接的代码，红框标注路径参数](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step1.avif)
 
 本想把它直接copy过去, 但可能存在以后升级问题,后续判断各种版本 删除旧的版本逻辑处理比较麻烦,于是想到用替身的方式实现
 
-![step](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step2.avif)
+![终端中执行 swift 命令创建符号链接](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step2.avif)
 
 使用这种方式创建替身:
 
@@ -59,7 +59,7 @@ mermaid: false
 *注意:`createSymbolicLinkAtPath:withDestinationPath:error:`方法 第一个参数`LinkAtPath`是`desc`,它是放替身文件的位置. 第二个参数`DestinationPath`是`homePath`代表本地文件的原始路径,这里用工程目录的文件是为了方便,切记不要和 copyItem方法搞混*
 
 
-![step](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step3.avif)
+![Finder 中显示的 sin-1.0.0.pkg 安装包](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step3.avif)
 
 
 ### 总结

@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![Math Graphic](/assets/images/20191204MathGraphicTool/MathGraphic.avif)
+![Metal math graphics demo: 3D cone projection and function curves](/assets/images/20191204MathGraphicTool/MathGraphic.avif)
 
 # Preface
 
@@ -28,4 +28,4 @@ Recently I found a website dedicated to drawing math graphics.
 
 The math tools here can be used directly — for example, drawing a coordinate system to illustrate an animation's motion trajectory, etc.
 
-![Math Graphic Over View](/assets/images/20191204MathGraphicTool/MathGraphicOverView.avif)
+![Grafica graphing calculator app interface](/assets/images/20191204MathGraphicTool/MathGraphicOverView.avif)

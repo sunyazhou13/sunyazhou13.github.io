@@ -27,7 +27,7 @@ Our approach is to find the base address of the dynamic library and start from t
 
 * Enable the symbol table (dSYM) in build settings.
 
-![enable Dysm](/assets/images/20180817CPUThreadDebug/enableDysm.avif)
+![Project settings for enabling dSYM](/assets/images/20180817CPUThreadDebug/enableDysm.avif)
 
 
 
@@ -71,20 +71,20 @@ Then run your program.
 
 Then check the console and filter our log entries by `ASLR`.
 
-![consolo Debug](/assets/images/20180817CPUThreadDebug/consoloDebug.avif)
+![Debug error log in the terminal with key lines highlighted](/assets/images/20180817CPUThreadDebug/consoloDebug.avif)
 
 
 Then click Product in the Xcode project.
 
-![products](/assets/images/20180817CPUThreadDebug/products.avif)
+![Products folder in Finder with com_kwai_gif.app selected](/assets/images/20180817CPUThreadDebug/products.avif)
 
 Right-click and choose "Show in Finder".
 
-![product Dir](/assets/images/20180817CPUThreadDebug/productDir.avif)
+![Debug symbols file list in Finder](/assets/images/20180817CPUThreadDebug/productDir.avif)
 
 Next, open Terminal, `cd` to that directory (you can open Terminal, type `cd` + space, then drag the folder in).
 
-![dir Final](/assets/images/20180817CPUThreadDebug/dirFinal.avif)
+![A list of tool directories in the Mac terminal](/assets/images/20180817CPUThreadDebug/dirFinal.avif)
 
 Then run `pwd` to check.
 
@@ -93,7 +93,7 @@ Then run `pwd` to check.
 
 Find the first base address.
 
-![importent](/assets/images/20180817CPUThreadDebug/importent.avif)
+![Important notes shown in the terminal](/assets/images/20180817CPUThreadDebug/importent.avif)
 
 > Note: __this step is very important. If it doesn't work, try again a few times.__
 
@@ -109,32 +109,32 @@ Let's test whether it works.
 
 First, click the button at the top of the console panel.
 
-![breakpoint](/assets/images/20180817CPUThreadDebug/breakpoint1.avif)
+![Xcode debug toolbar with the pause button highlighted](/assets/images/20180817CPUThreadDebug/breakpoint1.avif)
 
 
 Then type `bt` in the console.
 
-![main](/assets/images/20180817CPUThreadDebug/main.avif)
+![LLDB debugging command output in the terminal](/assets/images/20180817CPUThreadDebug/main.avif)
 
 
 
 If you see the following, it means you've succeeded.
 
-![main Result](/assets/images/20180817CPUThreadDebug/mainResult.avif)
+![Assembly code of the main function](/assets/images/20180817CPUThreadDebug/mainResult.avif)
 
 ## 4. Run on a Real Device and Find the Unknown Threads
 
 First, click Profile in the Xcode project to run `instruments`. In my case, after running the project, Xcode 9.4 can seamlessly switch to `instruments`.
 
-![instruments](/assets/images/20180817CPUThreadDebug/instruments0.avif)
+![CPU gauge at 17 percent in the Instruments profiler](/assets/images/20180817CPUThreadDebug/instruments0.avif)
 
 We find a relevant thread — no name, we don't even know what the object is, just a hex address.
 
-![instruments](/assets/images/20180817CPUThreadDebug/instruments2.avif)
+![List of symbol addresses in Instruments](/assets/images/20180817CPUThreadDebug/instruments2.avif)
 
 Pick an arbitrary address and type it in the terminal.
 
-![instruments](/assets/images/20180817CPUThreadDebug/instruments3.avif)
+![MGF_shutdown address info in a crash log](/assets/images/20180817CPUThreadDebug/instruments3.avif)
 
 
 OK. If you run into problems, delete the product and the symbol table and recompile.

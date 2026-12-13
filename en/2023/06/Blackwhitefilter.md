@@ -55,7 +55,7 @@ After searching around without finding an optimal solution, I thought of ChatGPT
 
 Through the above operations, we easily added a black-and-white filter to a UIImage to make it appear grayscale.
 
-![Black White Filter](/assets/images/20230614BlackWhiteFilter/BlackWhiteFilter.avif)
+![Two gray hexagonal icons](/assets/images/20230614BlackWhiteFilter/BlackWhiteFilter.avif)
 
 
 

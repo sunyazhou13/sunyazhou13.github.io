@@ -33,7 +33,7 @@ PE工具箱制作
 
 下载地址:链接：[http://www.usbrun.com/](http://www.usbrun.com/)
 
-![image](/assets/images/20190424WindowsResources/1.avif)
+![U盘魔术师官网下载页，红框标出「下载精简版」按钮](/assets/images/20190424WindowsResources/1.avif)
 
 下载精简版本好后 先把杀毒软件关掉 ！！  双击安装一下此软件到电脑上 ，安装好软件后打开  ，如果软件提示更新，可以忽略，不需要更新！！
  
@@ -43,7 +43,7 @@ PE工具箱制作
 
 要是看不到设备的话， 把U盘重新插一下
 
-![image](/assets/images/20190424WindowsResources/2.avif)
+![U盘魔术师一键制作启动U盘界面，标注设备与启动模式](/assets/images/20190424WindowsResources/2.avif)
 
 点一键制作然后等制作完成就OK！！ 制作完成之后 点一下模拟启动看下U盘能不能启动，能的话就OK。关掉即可
 
@@ -54,9 +54,9 @@ PE工具箱制作
 WIN7 64位（B360B450锐龙二代CPU主板不支持）
 系统下载连接：链接(技术员纯净版)
 
-![image](/assets/images/20190424WindowsResources/3.avif)
+![技术员 Ghost Win7 SP1 x64 纯净版系统镜像下载页](/assets/images/20190424WindowsResources/3.avif)
 
-![image](/assets/images/20190424WindowsResources/4.avif)
+![系统镜像下载地址列表，红框标出迅雷下载入口](/assets/images/20190424WindowsResources/4.avif)
 
 ## WIN7~10 64位
 
@@ -68,11 +68,11 @@ ed2k://|file|cn_windows_10_business_edition_version_1803_updated_sep_2018_x64_dv
 
 下载参考：
 
-![image](/assets/images/20190424WindowsResources/5.avif)
+![MSDN 我告诉你网站，Windows 10 企业版 1803 x64 的 ed2k 下载链接](/assets/images/20190424WindowsResources/5.avif)
 
 下载好的系统直接拷贝到您刚刚制作好的的U盘里，随便放什么位置都可以。
 
-![image](/assets/images/20190424WindowsResources/6.avif)
+![文件资源管理器中U盘里下载好的 Windows 10 ISO 镜像文件](/assets/images/20190424WindowsResources/6.avif)
 
 ## 设置U盘启动步骤
 
@@ -85,11 +85,11 @@ ed2k://|file|cn_windows_10_business_edition_version_1803_updated_sep_2018_x64_dv
 
 >（注意：选择不带UEFI的选项）
 
-![image](/assets/images/20190424WindowsResources/7.avif)
+![华硕主板 BIOS 启动设备菜单，红框标出不带 UEFI 的U盘选项](/assets/images/20190424WindowsResources/7.avif)
 
 出现U盘启动界面 如下图选择  启动WIN10 PE X 64 ，别的不用去选择。 
 
-![image](/assets/images/20190424WindowsResources/8.avif)
+![U盘魔术师 PE 启动菜单，红框标出「启动 WIN10 PE X64」](/assets/images/20190424WindowsResources/8.avif)
 
 ## 分区安装系统步骤
 
@@ -103,17 +103,17 @@ AHCI模式是主板自带的 新主板都支持 ，如果有的老的主板是ID
 
  就要首先打开DG分区工具箱进行分区处理 ，如下图
  
-![image](/assets/images/20190424WindowsResources/9.avif)
+![PE 桌面，红圈标出 DiskGenius 分区工具图标](/assets/images/20190424WindowsResources/9.avif)
  
 点击分区工具 之后 会看到您的硬盘  这时候 可以选择您的新硬盘之后 点击上面的快速分区 如下图 
  
-![image](/assets/images/20190424WindowsResources/10.avif)
+![DiskGenius 选中三星 120GB 固态硬盘，红框标出「快速分区」按钮](/assets/images/20190424WindowsResources/10.avif)
 
 在新的页面中 你可以选择分几个区  多少容量 都可以自行填写 别的不需要去改变 ，另外右下角 就是4K对齐，只许勾选即可，如下图
 
 > 注：固态硬盘需要选择4K，机械硬盘不用现在 ，选择了会导致进不了系统
 
-![image](/assets/images/20190424WindowsResources/11.avif)
+![DiskGenius 快速分区对话框，设置分区数量与 4K 对齐](/assets/images/20190424WindowsResources/11.avif)
 
 分区好后关闭分区接口窗口看下一步操作
 
@@ -125,11 +125,11 @@ AHCI模式是主板自带的 新主板都支持 ，如果有的老的主板是ID
 * ②选择需要安装系统的分区。[可以根据分区容量格式信息来判断分区]
 * ③点击执行按钮等待系统安装完成后重启拔掉U盘。
 
-![image](/assets/images/20190424WindowsResources/12.avif)
-![image](/assets/images/20190424WindowsResources/13.avif)
-![image](/assets/images/20190424WindowsResources/15.avif)
-![image](/assets/images/20190424WindowsResources/16.avif)
-![image](/assets/images/20190424WindowsResources/17.avif)
+![PE 桌面，红箭头指向「映像总裁」装系统工具图标](/assets/images/20190424WindowsResources/12.avif)
+![映像总裁系统安装界面，自动识别U盘中的 Windows 10 ISO 镜像](/assets/images/20190424WindowsResources/13.avif)
+![映像总裁镜像版本列表，勾选「Windows 10 专业版」（红框标注）](/assets/images/20190424WindowsResources/15.avif)
+![映像总裁选择安装盘符 C:，背景可见已分好的 C 盘与 E 盘](/assets/images/20190424WindowsResources/16.avif)
+![映像总裁正在安装 Windows，进度条显示完成 8%](/assets/images/20190424WindowsResources/17.avif)
 
 > PS：等进度条走完了  提示重启的时候一定要拔掉U盘   再重启哦！！之后就可以正常进入安装系统过程了，等待大概5-10分钟左右装好重启即可正常使用了  
 

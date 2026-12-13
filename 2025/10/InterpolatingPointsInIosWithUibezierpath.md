@@ -41,7 +41,7 @@ UIBezierPath* bezierPath = [UIBezierPath bezierPath];
 ```
 
 在上面的代码中，UIBezierPath 从 (77.5, 36.5) 开始，并使用 <code>addCurveToPoint:controlPoint1:controlPoint2</code> 添加了两条三次贝塞尔曲线。这两条曲线的样子如下：
-![贝塞尔曲线示例](/assets/images/20251020InterpolatingPointsIniOSwithUIBezierPath/BezierExample.avif)
+![Boids 粒子群轨迹演示](/assets/images/20251020InterpolatingPointsIniOSwithUIBezierPath/BezierExample.avif)
 
 我已经用红色标记了第一条曲线 (C1) 的四个控制点，用蓝色标记了第二条曲线 (C2) 的四个控制点。两条曲线共享一个控制点（C1 P3 和 C2 P0）。C1 的第一个控制点对应于 UIBezierPath 的起点 P0=(77.5, 36.5)，其第一个控制点 (67.78, 56.83) 对应于 P1，依此类推。
 

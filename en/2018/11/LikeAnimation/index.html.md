@@ -57,7 +57,7 @@ After all that explanation, it's actually just combining a `CABasicAnimation` wi
 
 When it ends, it roughly looks like this
 
-![like Animation](/assets/images/20181127LikeAnimation/likeAnimation5.avif)
+![Diagram of coordinate calculations for points on a Bezier curve](/assets/images/20181127LikeAnimation/likeAnimation5.avif)
 
 Actually, at the end, it's a transition from the path where the previous animation finished to a path of three points on a line, until it finally fades away.
 
@@ -169,7 +169,7 @@ The meaning of these lines of code is to transition from the path of our previou
 
 The image below shows the transition animation from start to end.
 
-![like Animation](/assets/images/20181127LikeAnimation/likeAnimation5.avif)
+![Diagram of coordinate calculations for points on a Bezier curve](/assets/images/20181127LikeAnimation/likeAnimation5.avif)
 
 The remaining work is just to do an ordinary animation, nothing much else.
 

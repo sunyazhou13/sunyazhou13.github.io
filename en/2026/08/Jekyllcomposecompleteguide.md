@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cover](/assets/images/20260822Jekyllcomposecompleteguide/cover.avif)
+![Illustration for the Jekyll compose guide: document, calendar and growth chart](/assets/images/20260822Jekyllcomposecompleteguide/cover.avif)
 
 # Preface
 

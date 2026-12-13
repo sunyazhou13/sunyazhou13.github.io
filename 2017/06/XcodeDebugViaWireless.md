@@ -15,18 +15,18 @@ mermaid: false
 今天小伙伴(王可成)发现Xcode有个很方便的功能 可以真机无线调试运行
 
 看一张图  
-![debug](/assets/images/20170616XcodeDebugViaWireless/debug.avif)
+![Xcode 无线调试设备界面，手机放在键盘上](/assets/images/20170616XcodeDebugViaWireless/debug.avif)
 
 
 ### 配置
 
 第一步 选择设备选项
 
-![setting](/assets/images/20170616XcodeDebugViaWireless/setting1.avif)
+![Xcode scheme 的 Build 菜单，显示 Build Succeeded](/assets/images/20170616XcodeDebugViaWireless/setting1.avif)
 
 第二步 点勾选 via network
 
-![setting](/assets/images/20170616XcodeDebugViaWireless/setting2.avif)
+![iPhone 模拟器的应用安装确认对话框](/assets/images/20170616XcodeDebugViaWireless/setting2.avif)
 
 剩下的工作就是拔掉那个我们非常讨厌而且有不得不用还死贵且总折头处的白色数据线了
 

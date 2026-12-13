@@ -332,7 +332,7 @@ int CFRunLoopRunSpecific(runloop, modeName, seconds, stopAfterHandle) {
 
 从上面代码可以看到，`RunLoop` 的核心是基于 `mach port` 的，其进入休眠时调用的函数是 `mach_msg()`。为了解释这个逻辑，下面稍微介绍一下 `OSX/iOS` 的系统架构。
 
-![Run Loop](/assets/images/20180402RunLoop/RunLoop3.avif)
+![iOS 系统分层图：应用层、应用框架层、核心框架层与 Darwin](/assets/images/20180402RunLoop/RunLoop3.avif)
 
 苹果官方将整个系统大致划分为上述4个层次：
 应用层包括用户能接触到的图形应用，例如 `Spotlight`、`Aqua`、`SpringBoard` 等。
@@ -342,7 +342,7 @@ int CFRunLoopRunSpecific(runloop, modeName, seconds, stopAfterHandle) {
 
 __我们在深入看一下 Darwin 这个核心的架构：__
 
-![Run Loop](/assets/images/20180402RunLoop/RunLoop4.avif)
+![Darwin 架构图：libSystem、内核态、BSD、Mach 与硬件](/assets/images/20180402RunLoop/RunLoop4.avif)
 
 其中，在硬件层上面的三个组成部分：`Mach`、`BSD`、`IOKit` (还包括一些上面没标注的内容)，共同组成了 `XNU` 内核。
 `XNU` 内核的内环被称作 `Mach`，其作为一个微内核，仅提供了诸如处理器调度、`IPC` (进程间通信)等非常少量的基础服务。  
@@ -384,7 +384,7 @@ mach_msg_return_t mach_msg(
 
 为了实现消息的发送和接收，`mach_msg()` 函数实际上是调用了一个 `Mach` 陷阱 `(trap)`，即函数`mach_msg_trap()`，陷阱这个概念在 `Mach` 中等同于系统调用。当你在用户态调用`mach_msg_trap()` 时会触发陷阱机制，切换到内核态；内核态中内核实现的 `mach_msg()` 函数会完成实际的工作，如下图：
 
-![Run Loop](/assets/images/20180402RunLoop/RunLoop5.avif)
+![用户态与内核态的系统调用流程图](/assets/images/20180402RunLoop/RunLoop5.avif)
 
 这些概念可以参考维基百科: [System_call](http://en.wikipedia.org/wiki/System_call)、[Trap_(computing)](http://en.wikipedia.org/wiki/Trap_(computing))。
 

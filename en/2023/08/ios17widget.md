@@ -42,7 +42,7 @@ Taking the watchOS safe area as an example:
 
 ![widget](/assets/images/20230804iOS17Widget/widget1.avif)
 
-![widget](/assets/images/20230804iOS17Widget/widget2.avif)
+![Apple Watch face diagram labeling content area and safe area](/assets/images/20230804iOS17Widget/widget2.avif)
 ![widget](/assets/images/20230804iOS17Widget/widget3.avif)
 
 ### Add a removable background

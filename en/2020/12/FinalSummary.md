@@ -99,7 +99,7 @@ At the mobilization meeting before taking on the Spring Festival Gala project, I
 
 During the actual work:
 
-![New Years Day](/assets/images/20201231FinalSummary/NewYearsDay.avif)
+![Pour-over coffee being made in a cafe](/assets/images/20201231FinalSummary/NewYearsDay.avif)
 
 In the end, New Year's Day was quite successful:
 
@@ -110,8 +110,8 @@ I hope these photos will withstand the test of time. Even if they're of no use, 
 ### Selling My Motorcycle
 
 After working in Beijing for so many years, I went through N electric bikes — either they kept breaking down or charging was too troublesome. That eventually led me to decide to buy a good motorcycle for commuting, to ease the feeling of repression from Beijing life.  
-![motor](/assets/images/20201231FinalSummary/motor1.avif)  
-![motor](/assets/images/20201231FinalSummary/motor2.avif)  
+![White Honda scooter parked under a tree](/assets/images/20201231FinalSummary/motor1.avif)  
+![White and blue Honda scooter parked by the road](/assets/images/20201231FinalSummary/motor2.avif)  
 This motorcycle was the best one I ever bought, bar none. Unfortunately, I only rode it for a bit over 3000 km before selling it, because my hometown doesn't allow motorcycles on the road. I had no way to bring it back. But at least the final selling price didn't lose much money. I can consider it properly taken care of.
 
 ### Leaving My Job and Ending My Beijing Years
@@ -136,7 +136,7 @@ I had never been as happy as when I left Beijing. That joy was unprecedented.
 
 Along the Beijing-Harbin Expressway, driving my war chariot, heading northeast.
 
-![route](/assets/images/20201231FinalSummary/route1.avif)
+![Map of a green cycling route along a lake](/assets/images/20201231FinalSummary/route1.avif)
 
 The first leg of the journey home was to a classmate's home near Beidayaying in Tiexi District, Shenyang, Liaoning Province. After a year of pandemic prevention, residential compounds across the country were strictly controlled, prohibiting outsiders from entering. Before setting off, I confirmed that the compound allowed entry and exit, then started my journey. Liaoning Province truly has beautiful scenery. Passing through service areas like Suizhong, Xingcheng, and Tashan, I recorded the beautiful memories of this journey. Finally, at the Panjin Service Area, I took the photo below. Passing the Tashan Service Area, that twin-tower building spanning the Beijing-Harbin Expressway is perhaps the only landmark on this route!
 
@@ -144,7 +144,7 @@ The first leg of the journey home was to a classmate's home near Beidayaying in 
 
 The second leg of the journey home required a detour from the Jilin direction, taking the Jilin-Heilongjiang Expressway, through Shulan and Wuchang, then back to the Ice City of Harbin. Along the way, I passed through Kaiyuan and Tieling service areas — both very nice and modern. If anyone drives through, definitely check out these two service areas.
 
-![route](/assets/images/20201231FinalSummary/route2.avif)
+![Map of a green cycling route between cities](/assets/images/20201231FinalSummary/route2.avif)
 
 Along the way, you'll pass by the beautiful **Rime Island** at the foot of Changbai Mountain. The scenery is great. If I get the chance, I'll definitely drive there for a closer look.
 
@@ -219,7 +219,7 @@ Since I bought a cheap car last year, the headlights were terrible at night on t
 
 ![autobulb](/assets/images/20201231FinalSummary/autobulb.avif)
 
-![magotan](/assets/images/20201231FinalSummary/magotan1990.avif)
+![Front of a black Magotan parked before snowy woods with leaves on the hood](/assets/images/20201231FinalSummary/magotan1990.avif)
 
 Upgrading the headlights was absolutely a necessary operation. Although this war chariot is a bit old, it accompanied me on two round trips between home and Beijing. Over 6000+ km of zero-accident safe driving — it never left me stranded on the road, which I'm quite gratified by. This May Day, I replaced all 4 Continental tires and got an MIB 682E head unit. I hope it will take good care of this war chariot's owner in the future.
 

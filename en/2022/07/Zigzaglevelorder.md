@@ -12,7 +12,7 @@ mermaid: false
 ---
 
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm site logo: Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # Preface
 
@@ -25,7 +25,7 @@ Given the root of a binary tree `root`, return the `zigzag level order traversal
 
 #### Example 1
 
-![image](/assets/images/20220704ZigzagLeveOrder/1.avif)
+![Zigzag level-order traversal diagram of a binary tree with nodes 3, 9, 20, 15, 7](/assets/images/20220704ZigzagLeveOrder/1.avif)
 
 ``` sh 
 输入：root = [3,9,20,null,null,15,7]

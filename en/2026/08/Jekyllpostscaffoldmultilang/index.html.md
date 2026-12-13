@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cover](/assets/images/20260822Jekyllpostscaffoldmultilang/cover.avif)
+![Illustration for the multilingual blog scaffold: documents and a globe](/assets/images/20260822Jekyllpostscaffoldmultilang/cover.avif)
 
 # Preface
 

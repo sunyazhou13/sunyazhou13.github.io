@@ -15,7 +15,7 @@ mermaid: false
 
 写了一个简单的利用 透明度和 缩放 实现的 数字倍数动画 
 
-![demo](/assets/images/20181029LabelDanceAnimation/danceLabel.avif)
+![白色背景上的字符与蓝色方块的 Label 动画](/assets/images/20181029LabelDanceAnimation/danceLabel.avif)
 
 
 # 实现思路

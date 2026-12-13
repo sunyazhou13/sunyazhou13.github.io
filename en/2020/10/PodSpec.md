@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cocoapods](/assets/images/20201010PodSpec/cocoapods.avif)
+![CocoaPods official red logo](/assets/images/20201010PodSpec/cocoapods.avif)
 
 # Preface
 
@@ -72,7 +72,7 @@ Then run pod install.
 
 Finally the project becomes exactly what we want.
 
-![cocoapods](/assets/images/20201010PodSpec/cocoapods1.avif)
+![Podspec configuration code in Xcode](/assets/images/20201010PodSpec/cocoapods1.avif)
 
 
 # Summary

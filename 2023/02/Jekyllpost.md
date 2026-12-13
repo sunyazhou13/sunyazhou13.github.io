@@ -33,7 +33,7 @@ hexo new "202300202XXXPaper"
 
 经过和喵神邮件请教
 
-![email](/assets/images/20230202JekyllPost/email.avif)
+![GitHub Issues 中关于 Jekyll 配置的讨论](/assets/images/20230202JekyllPost/email.avif)
 
 喵神不但回复了我并表示 他不是很经常写文章,这种操作他都是复制一下原来的也不麻烦.邮件末尾喵神给出来一个非常实用的 stackoverflow的答案.
 
@@ -81,7 +81,7 @@ $ bundle exec jekyll post "My New Post"
 bundle exec jekyll post "jekyllpost"
 ```
 
-![post](/assets/images/20230202JekyllPost/post.avif)
+![macOS 邮件应用的今日邮件列表](/assets/images/20230202JekyllPost/post.avif)
 
 ### 疑问
 

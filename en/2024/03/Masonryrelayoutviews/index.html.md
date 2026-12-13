@@ -19,7 +19,7 @@ This article carries strong personal feelings. If you feel uncomfortable reading
 ## Background
 
 
-![Masonry Relayout](/assets/images/20240322MasonryRelayoutViews/MasonryRelayout.avif)
+![Dynamic Island style black capsule with a cyan area](/assets/images/20240322MasonryRelayoutViews/MasonryRelayout.avif)
 
 During development, we often encounter situations where certain entries appear or disappear not in a specified time order. For example, for the three entries above, the appearance timings don't follow a particular sequence, but the order of appearance is fixed. This creates some difficult problems, such as view A's appearance depending on view B's position; if B isn't there, the dependency continues upward or downward.
 

@@ -12,7 +12,7 @@ mermaid: false
 ---
 
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -25,7 +25,7 @@ mermaid: false
 
 #### 示例1
 
-![image](/assets/images/20220704BinaryTreeOrder/1.avif)
+![三个节点 1-2-3 连成的链状二叉树示意图](/assets/images/20220704BinaryTreeOrder/1.avif)
 
 ``` sh 
 输入：root = [1,null,2,3]

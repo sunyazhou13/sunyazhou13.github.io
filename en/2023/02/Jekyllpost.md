@@ -33,7 +33,7 @@ However, in OneV's Den's simplified version of the new [https://github.com/cotes
 
 After emailing OneV's Den to ask,
 
-![email](/assets/images/20230202JekyllPost/email.avif)
+![GitHub issue discussion about Jekyll configuration](/assets/images/20230202JekyllPost/email.avif)
 
 he not only replied, but also said he doesn't write posts very often — he just copies an old one, which isn't much trouble. At the end of the email, he gave a very practical Stack Overflow answer.
 
@@ -81,7 +81,7 @@ After generation, it automatically formats the year-month structure.
 bundle exec jekyll post "jekyllpost"
 ```
 
-![post](/assets/images/20230202JekyllPost/post.avif)
+![Today's mail list in the macOS Mail app](/assets/images/20230202JekyllPost/post.avif)
 
 ### A Question
 

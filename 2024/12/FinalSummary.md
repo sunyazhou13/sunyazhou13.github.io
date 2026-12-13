@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![banner](/assets/images/20241231FinalSummary/banner.avif)
+![黑红配色AJ1高帮球鞋穿在脚上的实拍](/assets/images/20241231FinalSummary/banner.avif)
 <button type="button" class="btn btn-info" data-toggle="popover" title="Magotan1990" data-content="去打台球的路上">将一切困难踩在脚下</button>
 
 # 前言
@@ -95,8 +95,8 @@ mermaid: false
 
 今年Q1拿了一个 卓越个人逐光奖勉勉强强能在年终总结提一提
 
-![award](/assets/images/20241231FinalSummary/award1.avif)  
-![award](/assets/images/20241231FinalSummary/award2.avif)
+![腾讯音乐逐光奖获奖名单发布海报](/assets/images/20241231FinalSummary/award1.avif)  
+![作者孙亚洲的获奖介绍卡片，含头像与事迹](/assets/images/20241231FinalSummary/award2.avif)
 
 给的经费也就2k 请大家吃了顿饭胡乱的报销了,啥用没有. 哦 还给一捆鲜花 仅此而已.
 
@@ -109,7 +109,7 @@ mermaid: false
 
 几年前在得物上买了 一双AJ1 球鞋,因为常年的穿着,导致前头皮质材料老化, 问了各种修鞋店都弄不了,无奈拼多多找个专业维修aj1球鞋的师傅,花了150元左右修好了,效果不错
 
-![aj](/assets/images/20241231FinalSummary/aj1.avif)
+![黑红配色Air Jordan 1球鞋后跟与鞋头特写](/assets/images/20241231FinalSummary/aj1.avif)
 
 还有一个AirPod Pro耳机还是快手2019年春晚直播活动时 配发的,这么多年过去,内部扬声器喇叭好像脱落开胶了一样,在地铁学习时总响,于是拼多多找了个专业维修师傅 50元搞定,找苹果官方答复是要么直接换新,否则无法维修.
 
@@ -129,14 +129,14 @@ mermaid: false
 
 当完成了上一本,紧接着就开始下一本《Metal.by.Tutorials.4th.2023.12》Apple平台的图形图像.
 
-![Metal](/assets/images/20241231FinalSummary/Metal.avif)    
+![阅读器中打开Metal by Tutorials第四版PDF，读到56%](/assets/images/20241231FinalSummary/Metal.avif)    
 
 当我读到这本《Metal》计算机图形学书籍的一半时，我深刻地意识到，我在大学时期所学的计算机知识不过是浅尝辄止、浮皮潦草，对于图形学这一领域更是未曾深入探究，这让我感到自己浪费了宝贵的时光。现在，我才明白，这才是真正的计算机技术精髓。如果在我的职业生涯早期，能有一位导师为我指引方向，或许我就不会像现在这样，时刻担心着被裁员的命运。
 
 为了弄清楚Metal提供的API,我尝试写了几篇纸,弄清楚 queu、command buffer、 command encoder、pipeline buffer object... 
 
-![Metal](/assets/images/20241231FinalSummary/Metal01.avif)   
-![Metal](/assets/images/20241231FinalSummary/Metal02.avif) 
+![手写的Metal矩阵向量运算学习笔记](/assets/images/20241231FinalSummary/Metal01.avif)   
+![另一页手写的Metal学习笔记](/assets/images/20241231FinalSummary/Metal02.avif) 
 > 画的过于潦草献丑了.
 
 正如牛顿所说，他之所以能看得更远，是因为他站在了巨人的肩膀上。我渴望努力成为那个巨人，让更多的牛顿看的更远。
@@ -219,7 +219,7 @@ mermaid: false
 
 这种方式我认为可以给国家提提意见,这种方式对失业群体非常不友好,谁能保证自己工作很稳定,在当下没有人能敢保证自己稳定, 这种状态下去买房谁会去买那不有病吗? 工作收入不稳定有几个人愿意冒险一试找刺激.
 
-![gjj](/assets/images/20241231FinalSummary/gjj.avif)  
+![住房公积金贷款发放通知短信截图](/assets/images/20241231FinalSummary/gjj.avif)  
 
 经过此次买房让我觉得好险好险,没钱的穷人在北京买房真的是一项巨大的挑战. 真的不知道失业和明天哪个先来!没有父母为自己生活兜底,这个国家又一次性拿走年轻人的全部收入甚至掏空父母的钱包,就这样还能有什么消费,经济岂能向好，经济只能停滞不前.
 
@@ -235,6 +235,6 @@ mermaid: false
 
 最后放上我在《盐铁论》读到最有用的两句话吧!
 
-![yantielun](/assets/images/20241231FinalSummary/yantielun.avif)  
+![书法作品：富在术数不在劳身，利在势居不在力耕](/assets/images/20241231FinalSummary/yantielun.avif)  
 
 2024再见.

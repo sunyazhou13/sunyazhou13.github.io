@@ -11,14 +11,14 @@ mermaid: false
 ---
 
 
-![CA Gradient Cover](/assets/images/20190321UIScrollTextDemo/CAGradientCover.avif)
+![Gradient coordinate diagram with start and end points labeled](/assets/images/20190321UIScrollTextDemo/CAGradientCover.avif)
 
 # Preface
 
 It's been a long time since I last updated my blog (too many family matters, tight time, and limited working hours). Today I bring you Douyin's scrolling caption — the album name of a music album. Enough talk, here's the picture.
 
 Douyin's version:
-![scrolltextdemo](/assets/images/20190321UIScrollTextDemo/scrolltextdemo0.avif)
+![Short video app screen captioned with a line about the wind](/assets/images/20190321UIScrollTextDemo/scrolltextdemo0.avif)
 
 The system's scrolling caption:
 

@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![UT Is](/assets/images/20210221UTIsOfficalFileExtensionName/UTIs.avif)
+![macOS 系统设置中 public.unix-executable 的 UTI 配置](/assets/images/20210221UTIsOfficalFileExtensionName/UTIs.avif)
 
 # 前言
 

@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![banner](/assets/images/20230912iOS17WidgetURL/banner.avif)
+![iOS 17 Interactive Widgets promo with a finger tapping a widget](/assets/images/20230912iOS17WidgetURL/banner.avif)
 
 # Preface
 

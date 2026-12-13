@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![banner](/assets/images/20251231FinalSummary/banner.avif)
+![现代小区住宅楼入口，玻璃门与门禁](/assets/images/20251231FinalSummary/banner.avif)
 
 
 # 前言
@@ -86,9 +86,9 @@ mermaid: false
 今年学习小有所成,使用AI辅助的形式完成了一本英文技术书的全文阅读,我翻译一遍然后找AI翻译一遍,而且地铁上的80%的时间都在学习, 这种习惯已经成为了我生活中的一部分, 英语能力也有了一层质的提升.并且在学习完这本英文书后又学习了两篇技术论文.
 
 * 《设计模式之美》
-	* ![Design Pattern](/assets/images/20251231FinalSummary/DesignPattern.avif)
+	* ![极客时间「设计模式之美」课程页](/assets/images/20251231FinalSummary/DesignPattern.avif)
 * 《快手 · 移动端音视频开发实战》
-	* ![AV Dev](/assets/images/20251231FinalSummary/AVDev.avif)
+	* ![极客时间「快手·移动端音视频开发实战」课程页](/assets/images/20251231FinalSummary/AVDev.avif)
 * 《线性代数》2025年学习 9%
 	* ![Linear Algebra](/assets/images/20251231FinalSummary/LinearAlgebra.avif)
 * 《Metal.by.Tutorials.4th.2023.12》
@@ -201,7 +201,7 @@ B站上找的学习课程,因为要学习写着色器.需要控制骨骼动画�
 
 就在年末这几天 乔氏发布了 乔氏紫罗兰球台-乔氏Q5. 18800¥. 距离我开球房的梦想又近了一步.
 
-![joyq](/assets/images/20251231FinalSummary/joyq5.avif)
+![JOY台球厅内紫色装饰的台球桌](/assets/images/20251231FinalSummary/joyq5.avif)
 
 以前乔氏银腿都是 28800起步,现在如果买了这个球台成本瞬间减少 35%.这一年看了很多台球比赛,身边缺少一起玩球的伙伴, 我还依然坚持着爱好,爱好嘛必然也要转成消费.
 
@@ -228,8 +228,8 @@ B站上找的学习课程,因为要学习写着色器.需要控制骨骼动画�
 到了这个环节必须上硬菜
 
 * 标致姜戈 4gen 带仪表导航 踏板150摩托车
-	![django](/assets/images/20251231FinalSummary/django1.avif)  
-	![django](/assets/images/20251231FinalSummary/django2.avif)  
+	![白蓝配色本田踏板摩托车停在路边](/assets/images/20251231FinalSummary/django1.avif)  
+	![白蓝配色本田踏板摩托车的另一角度](/assets/images/20251231FinalSummary/django2.avif)  
 > 摩托车上班必备,第4代姜戈150采用无钥匙进入,液晶仪表,摩托车投屏也是不错的,外观和实用性是我强烈推荐的  
 * Mac  mini  M4
 	![macminim](/assets/images/20251231FinalSummary/macminim4.avif)
@@ -237,7 +237,7 @@ B站上找的学习课程,因为要学习写着色器.需要控制骨骼动画�
 * DGX spark 
 	![dgxspark](/assets/images/20251231FinalSummary/dgxspark0.avif)
 	![dgxspark](/assets/images/20251231FinalSummary/dgxspark1.avif)
-	![dgxspark](/assets/images/20251231FinalSummary/dgxspark2.avif)
+	![拆开的 NVIDIA DGX Spark 主板与芯片](/assets/images/20251231FinalSummary/dgxspark2.avif)
 > 这个是AI超级计算机,2025年AI最火爆, 未来AI电脑 一定会走向千家万户进入寻常百姓家,就是它的价格现在得到3w. 一个就能满血版deepseek直接运行.
 * Jetson AGX Thor
 	![Jetson Thor](/assets/images/20251231FinalSummary/JetsonThor.avif)

@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cocoapods](/assets/images/20201010PodSpec/cocoapods.avif)
+![CocoaPods 官方红色 logo](/assets/images/20201010PodSpec/cocoapods.avif)
 
 # 前言
 

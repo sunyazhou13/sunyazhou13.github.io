@@ -10,7 +10,7 @@ math: false
 mermaid: false
 ---
 
-![effect demo](/assets/images/20261031M34PerspectiveAndAppleTvFocusEffect/m34.avif)
+![Typing www.sunyazhou.com in the Chrome address bar, 26 characters](/assets/images/20261031M34PerspectiveAndAppleTvFocusEffect/m34.avif)
 
 # Preface
 

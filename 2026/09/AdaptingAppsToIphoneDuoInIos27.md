@@ -34,8 +34,6 @@ mermaid: false
 
 ![iPhoneDuo](/assets/images/20260918AdaptingAppsToiPhoneDUOIniOS27/cover.avif)
 
-*图中 1–6 即下文逐项整理的六个 API：蓝色为布局类接口，橙色为硬件类接口。*
-
 
 一句话概括：**一块能折的屏、一个能读角度的铰链、两颗前置摄像头，外加 iOS 第一次允许同一个 App 开两个窗口。**
 

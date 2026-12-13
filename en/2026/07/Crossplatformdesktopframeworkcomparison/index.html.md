@@ -9,7 +9,7 @@ math: false
 mermaid: false
 ---
 
-![banner](/assets/images/20260703CrossPlatformDesktopFrameworkComparison/banner.avif)
+![Cover of the cross-platform desktop framework comparison with monitors and a neural brain](/assets/images/20260703CrossPlatformDesktopFrameworkComparison/banner.avif)
 
 # Preface
 

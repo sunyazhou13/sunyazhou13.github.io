@@ -29,7 +29,7 @@ This menu is a 3D menu; it appeared in an app called cosmos. I'd been looking fo
 * Add a new window, overlay a blur effect and a container on it, along with the dashboard menu view we wrapped up.
 * During the swipe, modify the `m34` animation property of the menu view (dashboard menu) to achieve the tilted sliding effect.
 
-![Internal variables](/assets/images/20220413YZ3DMenu/3DMenuDemo3.avif) 
+![Red circular 3D menu showing Popular Searches](/assets/images/20220413YZ3DMenu/3DMenuDemo3.avif) 
 
 Below is the code structure design of the framework.
 

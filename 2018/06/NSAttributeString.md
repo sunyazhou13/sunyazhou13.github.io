@@ -10,12 +10,12 @@ mermaid: false
 
 ---
 
-![richtext](/assets/images/20180615NSAttributeString/richtext.avif)
+![字体排版术语标注图：ascender、cap height、baseline、descender](/assets/images/20180615NSAttributeString/richtext.avif)
 # 前言
 
 最近开发需求遇到一个比较简单但又棘手的问题.先看需求
 
-![NS Attribute String](/assets/images/20180615NSAttributeString/NSAttributeString1.avif)
+![NSAttributedString 演示：红色文字「2分12秒」](/assets/images/20180615NSAttributeString/NSAttributeString1.avif)
 
 一个`UILabel`显示不同大小颜色的字符串,当然我们首先的想到属性字符串,但是注意: 我们这里要处理国际化完成的字符串也就是说：
 
@@ -102,7 +102,7 @@ mermaid: false
 
 看下显示结果
 
-![arrtributestring](/assets/images/20180615NSAttributeString/arrtributestring1.avif)
+![iPhone 屏幕上红色文字「2秒13秒」](/assets/images/20180615NSAttributeString/arrtributestring1.avif)
 
 > 是不是看上去很好
 
@@ -121,7 +121,7 @@ if (@available(iOS 9.0, *)) {
 
 但是这么实现有个Bug 当遇到同样字符串的时候就会匹配错位, 如图
 
-![NS Attribute String Bug](/assets/images/20180615NSAttributeString/NSAttributeStringBug1.avif)
+![界面显示「0分0秒」的 NSAttributedString 演示](/assets/images/20180615NSAttributeString/NSAttributeStringBug1.avif)
 
 错误的原因显然大家都了解
 
@@ -180,7 +180,7 @@ if (@available(iOS 9.0, *)) {
 
 看下显示结果
 
-![attributestring](/assets/images/20180615NSAttributeString/attributestring2.avif)
+![iPhone 屏幕上红色文字「2秒13秒」的另一处演示](/assets/images/20180615NSAttributeString/attributestring2.avif)
 
 完美实现
 

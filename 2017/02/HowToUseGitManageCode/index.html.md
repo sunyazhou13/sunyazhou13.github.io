@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![guide](/assets/images/20170209HowToUseGitManageCode/guide.avif)
+![Git 常用命令速查表（彩色分类表格）](/assets/images/20170209HowToUseGitManageCode/guide.avif)
 
 
 # 全局配置git

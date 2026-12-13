@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![banner](/assets/images/20241231FinalSummary/banner.avif)
+![Black-red AJ1 high-top sneaker worn on foot](/assets/images/20241231FinalSummary/banner.avif)
 <button type="button" class="btn btn-info" data-toggle="popover" title="Magotan1990" data-content="on the way to play billiards">Trample Every Difficulty Underfoot</button>
 
 # Preface
@@ -95,8 +95,8 @@ Work right now is a sorry state: old age meets poor treatment.
 
 In Q1 this year I won an "Excellence Individual Chasing-the-Light Award" — just barely worth a mention in the year-end summary.
 
-![award](/assets/images/20241231FinalSummary/award1.avif)  
-![award](/assets/images/20241231FinalSummary/award2.avif)
+![Tencent Music Zhuguang Award winners announcement poster](/assets/images/20241231FinalSummary/award1.avif)  
+![Award profile card of the author Yazhou Sun with photo and citation](/assets/images/20241231FinalSummary/award2.avif)
 
 The funding given was about 2k; I treated everyone to a meal and got it reimbursed haphazardly. Not much use. Oh, and they gave a bouquet of flowers too. That's it.
 
@@ -108,7 +108,7 @@ I won this award mainly for publishing an article, "Kuwo Music iOS Widget Adapta
 
 A few years ago I bought a pair of AJ1 sneakers on Dewu. Years of wear had caused the leather material on the toe to age. I asked all kinds of shoe repair shops and none of them could fix it. In desperation I found a craftsman specializing in AJ1 sneaker repair on Pinduoduo, and had them fixed for about 150 RMB — the result was great.
 
-![aj](/assets/images/20241231FinalSummary/aj1.avif)
+![Close-up of the heel and toe of a black-red Air Jordan 1 sneaker](/assets/images/20241231FinalSummary/aj1.avif)
 
 There's also my AirPods Pro, issued during the Kuaishou 2019 Spring Festival Gala live event. After all these years, the internal speaker seemed to have come unglued and detached, and it kept rattling while I studied on the subway. So I found a professional repair craftsman on Pinduoduo who fixed it for 50 RMB. Apple's official answer was either replace it outright, or it can't be repaired.
 
@@ -128,14 +128,14 @@ In fragments of time on the subway, I somehow unexpectedly managed to finish an 
 
 As soon as I finished the previous book, I moved straight on to the next one: Metal by Tutorials 4th 2023.12 — graphics on the Apple platform.
 
-![Metal](/assets/images/20241231FinalSummary/Metal.avif)    
+![Reader showing Metal by Tutorials 4th edition PDF at 56 percent](/assets/images/20241231FinalSummary/Metal.avif)    
 
 When I reached the halfway point of this Metal computer graphics book, I deeply realized that the computer knowledge I learned in university was merely superficial and slapdash — I had never gone deep into the field of graphics at all — which made me feel I had wasted precious time. Only now do I understand: this is the true essence of computer technology. If, in the early days of my career, a mentor had been there to point me in the right direction, perhaps I wouldn't be living with the constant fear of being laid off the way I am now.
 
 To get a clear picture of the APIs Metal provides, I tried writing several pages of notes, working out queue, command buffer, command encoder, pipeline buffer object... 
 
-![Metal](/assets/images/20241231FinalSummary/Metal01.avif)   
-![Metal](/assets/images/20241231FinalSummary/Metal02.avif) 
+![Handwritten Metal study notes on matrix and vector operations](/assets/images/20241231FinalSummary/Metal01.avif)   
+![Another page of handwritten Metal study notes](/assets/images/20241231FinalSummary/Metal02.avif) 
 > The drawings are far too scribbly — excuse the embarrassment.
 
 As Newton said, the reason he could see further was that he stood on the shoulders of giants. I long to work hard and become one of those giants, so that more Newtons can see further.
@@ -218,7 +218,7 @@ If you buy a home in Beijing with a provident fund loan, you must ensure you don
 
 This system, I think, is something the country should hear feedback on — it is extremely unfriendly to the unemployed. Who can guarantee their job is stable? Nowadays nobody dares to guarantee stability. Who would buy a home in that state — wouldn't that be crazy? With unstable work income, how many people are willing to take the risk for the thrill of it?
 
-![gjj](/assets/images/20241231FinalSummary/gjj.avif)  
+![Screenshot of a housing provident fund loan disbursement notice](/assets/images/20241231FinalSummary/gjj.avif)  
 
 Going through this home purchase left me feeling how close a call it was. For penniless poor people, buying a home in Beijing is truly an enormous challenge. You really don't know whether unemployment or tomorrow comes first! Without parents to catch you in life, and with the state taking away young people's entire income in one go — even emptying parents' wallets — how can there be any consumption left? How could the economy possibly improve? The economy can only stagnate.
 
@@ -234,6 +234,6 @@ That's about it! For 2025, there must be something to look forward to. My hope i
 
 Finally, let me put down the two most useful lines I read in the "Discourses on Salt and Iron"!
 
-![yantielun](/assets/images/20241231FinalSummary/yantielun.avif)  
+![Calligraphy work: wealth comes from strategy, not labor](/assets/images/20241231FinalSummary/yantielun.avif)  
 
 Goodbye, 2024.

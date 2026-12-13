@@ -31,7 +31,7 @@ Transitions are already very familiar in iOS today, but finding a reliable one w
 Either this issue or that issue would make it unsuitable.
 
 
-![demo](/assets/images/20171031ElegantPresentTransition/demo1.avif)
+![Green square transition animation demo on a blue background](/assets/images/20171031ElegantPresentTransition/demo1.avif)
 
 
 Based on the `Raywenderlich` tutorial, I translated it into an Objective-C version with some minor modifications.

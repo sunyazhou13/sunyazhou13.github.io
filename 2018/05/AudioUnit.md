@@ -28,7 +28,7 @@ mermaid: false
 声音变声一般都是发生在 一端采集录制另一端播放音频, 忽略中间的转码过程,在输入输出的中间过程中进行相应的音频参数就实现了变声. 
 
 下图是AVAudioSession的工作流
-![ASPG Intro](/assets/images/20180507AudioUnit/ASPGIntro.avif)
+![Audio Session 架构图：输入设备、App 与输出](/assets/images/20180507AudioUnit/ASPGIntro.avif)
 
 大家常用的变声方案有很多:
 
@@ -49,7 +49,7 @@ mermaid: false
 
 下图是KX 驱动连线图 windows平台 
 
-![kx](/assets/images/20180507AudioUnit/kx.avif)
+![Audio Unit 组件连接图（Complex Graph）](/assets/images/20180507AudioUnit/kx.avif)
 
 ## AudioUnit介绍
 

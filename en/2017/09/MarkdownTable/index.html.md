@@ -11,7 +11,7 @@ mermaid: false
 
 # Preface
 
-![table](/assets/images/20170929MarkdownTable/table.avif)
+![Markdown table syntax and alignment examples](/assets/images/20170929MarkdownTable/table.avif)
 
 I used to always fail to insert tables in markdown. This post shares how to insert tables in markdown.
 

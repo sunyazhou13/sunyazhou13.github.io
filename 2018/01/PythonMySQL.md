@@ -49,17 +49,17 @@ mermaid: false
 
 我这里用`MAMP`举例说明一下
 
-![mamp](/assets/images/20180113PythonMySQL/mamp1.avif)
+![MAMP 官网首页，展示 MAMP 免费版与 PRO 版下载入口](/assets/images/20180113PythonMySQL/mamp1.avif)
 
 打开之后  
-![mamp](/assets/images/20180113PythonMySQL/mamp2.avif)
+![MAMP 应用主窗口，含偏好设置、WebStart 与停止服务器按钮](/assets/images/20180113PythonMySQL/mamp2.avif)
 
 #### Web服务启动中相关配置
 
 开启`Apatch Server`和`MySQL Server`服务(右上角).
 然后点击`Perferences`,进行本地端口配置.
 
-![mamp](/assets/images/20180113PythonMySQL/mamp3.avif)
+![MAMP 偏好设置 Ports 标签页，显示 Apache/Nginx/MySQL 端口配置](/assets/images/20180113PythonMySQL/mamp3.avif)
 
 这里有两种默认配置(红色框选部分) 
 
@@ -69,31 +69,31 @@ mermaid: false
 `8888`是服务的端口
 
 下面这张图可以选择文件根目录
-![mamp](/assets/images/20180113PythonMySQL/mamp4.avif)
+![MAMP 偏好设置 Web Server 标签页，选 Apache 并设置 Document Root](/assets/images/20180113PythonMySQL/mamp4.avif)
 
 什么意思呢?
 
 就是你把网页的相关文件放到 这个文件夹的话
 就会在浏览器上直接浏览.
 
-![mamp](/assets/images/20180113PythonMySQL/mamp2.avif)
+![MAMP 应用主窗口，含偏好设置、WebStart 与停止服务器按钮](/assets/images/20180113PythonMySQL/mamp2.avif)
 
 这张图中间的`Open Start Page`. 
 
-![sql](/assets/images/20180113PythonMySQL/sql1.avif)
+![MAMP 安装成功欢迎页，红框标出 MySQL 连接参数](/assets/images/20180113PythonMySQL/sql1.avif)
 
 
 进入到数据库配置相关
 
 配置数据库名称
-![sql](/assets/images/20180113PythonMySQL/sql2.avif)
+![phpMyAdmin 数据库列表页，红框标出创建数据库输入框](/assets/images/20180113PythonMySQL/sql2.avif)
 
 输入表名
 
-![sql](/assets/images/20180113PythonMySQL/sql3.avif)
+![phpMyAdmin 中选中 test 数据库并准备创建数据表](/assets/images/20180113PythonMySQL/sql3.avif)
 
 配置数据库表
-![sql](/assets/images/20180113PythonMySQL/sql4.avif)
+![phpMyAdmin 建表界面，填写 person 表名与字段](/assets/images/20180113PythonMySQL/sql4.avif)
 
 配置完右侧完成
 
@@ -137,7 +137,7 @@ brew install mysql-python
 
 在shell中输入`python`
 
-![pythonshell](/assets/images/20180113PythonMySQL/pythonshell1.avif)
+![终端中的 python 与 sql 命令行操作](/assets/images/20180113PythonMySQL/pythonshell1.avif)
 
 执行
 
@@ -152,14 +152,14 @@ import MySQLdb
 #### Navicat 数据的导出导入
 
 这个数据库可视化操作软件大家自行下载吧  
-![navicat](/assets/images/20180113PythonMySQL/navicat1.avif)
+![Navicat Premium 数据库管理工具 logo](/assets/images/20180113PythonMySQL/navicat1.avif)
 
 
 打开之后点击左上角点击新建connect 选择MySQL
-![navicat](/assets/images/20180113PythonMySQL/navicat2.avif)
+![Navicat 中新建连接的菜单](/assets/images/20180113PythonMySQL/navicat2.avif)
 
 接着配置数据库的信息
-![navicat](/assets/images/20180113PythonMySQL/navicat3.avif)
+![Navicat 的 MySQL 新建连接设置对话框](/assets/images/20180113PythonMySQL/navicat3.avif)
 
 这里的名称就是__数据库名称__
 `host`地方本地,如果是远程的话,填写`ip`或者`url`  
@@ -169,12 +169,12 @@ import MySQLdb
 
 下面就是连接数据库
 
-![navicat](/assets/images/20180113PythonMySQL/navicat4.avif)
+![Navicat 中展开的数据库连接与数据表列表](/assets/images/20180113PythonMySQL/navicat4.avif)
 
 
 下面这张图就是
 
-![navicat](/assets/images/20180113PythonMySQL/navicat5.avif)
+![Navicat 的导出向导菜单](/assets/images/20180113PythonMySQL/navicat5.avif)
 
 __数据库导出和导入,当然也可以导出导入数据表.__
 
@@ -276,7 +276,7 @@ fr.close()
 ![Pythoncode](/assets/images/20180113PythonMySQL/Pythoncode2.avif)
 
 来看下结果
-![sqlresult](/assets/images/20180113PythonMySQL/sqlresult.avif)
+![Navicat 中的数据表结构设计界面](/assets/images/20180113PythonMySQL/sqlresult.avif)
 
 
 #### 更新数据

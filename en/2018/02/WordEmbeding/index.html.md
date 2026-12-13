@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![wordembeding](/assets/images/20180204WordEmbeding/wordembeding.avif)
+![word2vec word embedding diagram on a dark background](/assets/images/20180204WordEmbeding/wordembeding.avif)
 
 # Preface
 

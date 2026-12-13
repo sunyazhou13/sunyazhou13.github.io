@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cover](/assets/images/20260822Jekyllpostscaffoldmultilang/cover.avif)
+![多语言博客脚手架配图：文档与地球图标](/assets/images/20260822Jekyllpostscaffoldmultilang/cover.avif)
 
 # 前言
 

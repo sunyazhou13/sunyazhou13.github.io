@@ -41,7 +41,7 @@ UIBezierPath* bezierPath = [UIBezierPath bezierPath];
 ```
 
 In the code above, the UIBezierPath starts at (77.5, 36.5) and uses <code>addCurveToPoint:controlPoint1:controlPoint2</code> to add two cubic Bezier curves. The two curves look like this:
-![Bezier curve example](/assets/images/20251020InterpolatingPointsIniOSwithUIBezierPath/BezierExample.avif)
+![Boids particle flock trajectory demo](/assets/images/20251020InterpolatingPointsIniOSwithUIBezierPath/BezierExample.avif)
 
 I have marked the four control points of the first curve (C1) in red and those of the second curve (C2) in blue. The two curves share a control point (C1's P3 and C2's P0). The first control point of C1 corresponds to the start point of the UIBezierPath, P0=(77.5, 36.5), and its first control point (67.78, 56.83) corresponds to P1, and so on for the remaining points.
 

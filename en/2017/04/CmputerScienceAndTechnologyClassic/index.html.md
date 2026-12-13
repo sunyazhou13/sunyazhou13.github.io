@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![album](/assets/images/20170429CmputerScienceAndTechnologyClassic/album.avif)
+![Steam train on the grassland of Xihai Town, Qinghai](/assets/images/20170429CmputerScienceAndTechnologyClassic/album.avif)
 
 # Preface
 > No matter when you graduate or when you start working, this article of mine will be the chapter I recommend to you before you step onto campus or while you're in college. __If you study well, you must keep it up; studying poorly doesn't mean there's no chance in the future__, and if you plan to major in something computer-related, I can tell you everything I've learned and the essential study gear I used, holding nothing back, and it can save you most of your study budget.
@@ -18,7 +18,7 @@ mermaid: false
 # Computer Science Study Path
 
 [Computer Science Study Path](https://hackway.org/docs/cs/intro)  
-![learn CS Line](/assets/images/20170429CmputerScienceAndTechnologyClassic/learnCSLine.avif)
+![The computer science learning path page on the Luqiao Cloud course site](/assets/images/20170429CmputerScienceAndTechnologyClassic/learnCSLine.avif)
 
 It is said the site owner is a Peking University student who compiled a computer science study path based on prestigious American universities' CS curricula.
 
@@ -40,7 +40,7 @@ Let's start with books — the classic must-haves for computer science in colleg
 ![Data Structure](/assets/images/20170429CmputerScienceAndTechnologyClassic/DataStructure.avif)
 
 * [Brother Bird's Linux Private Kitchen (Basic Study, 3rd Edition)](https://item.jd.com/10064429.html) __Must-learn__  
-![linux](/assets/images/20170429CmputerScienceAndTechnologyClassic/linux.avif) 
+![Book cover of Bird Brother's Linux Private Kitchen, Basics](/assets/images/20170429CmputerScienceAndTechnologyClassic/linux.avif) 
 
 *[Linus Torvalds' Blog](https://github.com/torvalds)*
 
@@ -48,7 +48,7 @@ Let's start with books — the classic must-haves for computer science in colleg
 ![Cplusplus](/assets/images/20170429CmputerScienceAndTechnologyClassic/Cplusplus.avif)
 
 * Git   
-![git](/assets/images/20170429CmputerScienceAndTechnologyClassic/git.avif)
+![Chinese edition cover of Version Control with Git by O'Reilly](/assets/images/20170429CmputerScienceAndTechnologyClassic/git.avif)
 
 * Databases  
 ![sqlite](/assets/images/20170429CmputerScienceAndTechnologyClassic/sqlite.avif)  
@@ -74,7 +74,7 @@ I'm studying the iOS direction, so here's a GitHub link to learning resources an
 * [Tang Qiao's Blog](http://blog.devtang.com/2014/07/27/ios-levelup-tips/)
 
 Below is my Reeder  
-![Reeder Detail](/assets/images/20170429CmputerScienceAndTechnologyClassic/ReederDetail.avif)
+![Notes app showing accumulated iOS development knowledge points](/assets/images/20170429CmputerScienceAndTechnologyClassic/ReederDetail.avif)
 
 ### Gear
 

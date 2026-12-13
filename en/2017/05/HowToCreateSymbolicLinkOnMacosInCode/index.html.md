@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![symboliclink](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/symboliclink.avif)
+![A server room lit with blue light](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/symboliclink.avif)
 
 ### Preface
 
@@ -33,11 +33,11 @@ You can create symbolic links using two methods in `NSFileManager`:
 Recently I've been developing a plugin and need to copy the plugin from the project directory to the system plugin directory `~/Library/Internet Plug-Ins/` (here I'm using Lao Tan's plugin as an example: [here](http://www.tanhao.me/pieces/1084.html/))
 
 As shown below:
-![step](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step1.avif)
+![Code in Xcode creating a symbolic link with path arguments highlighted](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step1.avif)
 
 I originally wanted to copy it directly, but there might be upgrade issues in the future, and then handling the logic of judging versions and deleting old ones would be troublesome. So I thought of using an alias instead.
 
-![step](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step2.avif)
+![Terminal running a swift command to create a symbolic link](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step2.avif)
 
 Create the alias using this approach:
 
@@ -55,7 +55,7 @@ Create the alias using this approach:
 
 *Note: in the `createSymbolicLinkAtPath:withDestinationPath:error:` method, the first parameter `LinkAtPath` is `desc`, which is the location where the alias is placed. The second parameter `DestinationPath` is `homePath`, representing the original path of the local file. Using the file in the project directory here is just for convenience; be careful not to confuse it with the `copyItem` method.*
 
-![step](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step3.avif)
+![The sin-1.0.0.pkg installer package shown in Finder](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step3.avif)
 
 ### Summary
 

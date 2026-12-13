@@ -44,7 +44,7 @@ mermaid: false
 
 从年初我搭建博客开始至今已发表整整45篇.
 
-![blog](/assets/images/20171230FinalSummary/2017FinalSummaryBlog1.avif)
+![2017年度博客文章列表截图，三列展示全年文章](/assets/images/20171230FinalSummary/2017FinalSummaryBlog1.avif)
 
 正如我的**关于**页面说的,我并没有对它的品质太过于苛求,尽量记录一下容易忘记的技术和生活经验. 虽然大家看到这些并没有太过留意,但我自己确觉得如数家珍,毕竟这是一笔财富.当我几年后会看这篇年终总结的时候,希望自己**没有因为虚度年华而悔恨,也没有因为碌碌无为而羞耻**.
 
@@ -386,7 +386,7 @@ __他当年高考的时候,数学打了`149`分(150满分),让涛兄很不能释
 
 这一年买了两只毛笔花了大概200多
 
-![Brush](/assets/images/20171230FinalSummary/Brush.avif)
+![礼盒装的红木毛笔，放在键盘旁](/assets/images/20171230FinalSummary/Brush.avif)
 
 
 不过用起来确实很好,好马配好鞍,好笔配毛毡.
@@ -395,7 +395,7 @@ __他当年高考的时候,数学打了`149`分(150满分),让涛兄很不能释
 
 有幸在百度碰到书法高手-老乡`潘旭`,这个绥棱人真是干啥啥行,写代码飞驰电掣.还有一手好书法.让我这个海伦人很佩服.
 
-![Linzexu](/assets/images/20171230FinalSummary/Linzexu.avif)
+![毛笔书法作品](/assets/images/20171230FinalSummary/Linzexu.avif)
 
 这是林则徐当年写给皇帝的虎门销烟奏折.是我学习书法的最终目标.
 
@@ -408,18 +408,18 @@ __他当年高考的时候,数学打了`149`分(150满分),让涛兄很不能释
 
 * 《卑鄙的圣人曹操》1~10部全听完 
 
-![Novel](/assets/images/20171230FinalSummary/Novel1.avif)
+![《卑鄙的圣人曹操》全套装书籍封面](/assets/images/20171230FinalSummary/Novel1.avif)
 
 * 《知行合一 王阳明 》
 
-![Novel](/assets/images/20171230FinalSummary/Novel2.avif)
+![《知行合一王阳明》书籍封面](/assets/images/20171230FinalSummary/Novel2.avif)
 
 * 《大清相国》 陈廷敬   
-![Novel](/assets/images/20171230FinalSummary/Novel3.avif)
+![《大清相国》有声书封面](/assets/images/20171230FinalSummary/Novel3.avif)
 
 * 《晚清的最后十八年》1~3部
 
-![Novel](/assets/images/20171230FinalSummary/Novel4.avif)
+![《晚清最后十八年》全四册书籍封面](/assets/images/20171230FinalSummary/Novel4.avif)
 
 * 《Learn AV Foundation》
 
@@ -481,7 +481,7 @@ __他当年高考的时候,数学打了`149`分(150满分),让涛兄很不能释
 
 
 来张海淀驾校的照片.   
-![Driving Licence](/assets/images/20171230FinalSummary/DrivingLicence.avif)
+![作者站在一辆老式拉达轿车前](/assets/images/20171230FinalSummary/DrivingLicence.avif)
 
 说一下考驾照的感触
 

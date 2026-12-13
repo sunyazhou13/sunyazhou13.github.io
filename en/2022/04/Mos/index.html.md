@@ -11,7 +11,7 @@ mermaid: false
 
 ---
 
-![mos](/assets/images/20220425Mos/mos.avif)
+![Mos app icon showing a mouse in a black circle](/assets/images/20220425Mos/mos.avif)
 
 # Preface
 

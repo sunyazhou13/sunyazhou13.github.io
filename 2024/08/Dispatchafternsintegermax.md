@@ -17,7 +17,7 @@ mermaid: false
 
 ## 开发中遇到的问题
 
-![popup](/assets/images/20240819dispatchafterNSIntegermax/popup.avif)
+![白色圆角 popup 弹窗局部截图](/assets/images/20240819dispatchafterNSIntegermax/popup.avif)
 
 最近开发 测试同学提了一个bug, 首页底部tab的气泡一闪而过瞬间消失,认真追踪代码后发现,配置后台下发`-1`,客户端同学把这个`-1`替换成了NSIntegerMax
 
@@ -84,7 +84,7 @@ uint64_t delayInNanoseconds = (uint64_t)NSIntegerMax * NSEC_PER_SEC;
 
 一天有 24 小时，每小时有 60 分钟，每分钟有 60 秒。所以，一天的总秒数可以通过以下公式计算得出：
 
-\[ \text{一天的总秒数} = 24 \times 60 \times 60 \]
+$$ \text{一天的总秒数} = 24 \times 60 \times 60 $$
 
 一天的总秒数 = 24 *  60* 60
 
@@ -112,11 +112,11 @@ const int64_t SecondsInADay = 86400LL;
 
 对于一个月份，我们通常使用平均值来近似计算。一个月平均大约有 30.44 天（考虑了不同月份的天数和闰年的影响）。因此，一个月的总秒数可以近似为：
 
-\[ \text{一个月的总秒数} \approx 30.44 \times 24 \times 60 \times 60 \]
+$$ \text{一个月的总秒数} \approx 30.44 \times 24 \times 60 \times 60 $$
 
 计算结果大约是：
 
-\[ 2,629,746 \text{ 秒} \]
+$$ 2,629,746 \text{ 秒} $$
 
 在 Objective-C 中，你可以这样定义一个月的秒数：
 
@@ -129,9 +129,9 @@ const int64_t SecondsInADay = 86400LL;
 对于一年，我们通常假设它有 365 天，除非是闰年，那时会有 366 天。因此，一年的总秒数可以这样计算：
 
 - 非闰年：
-  \[ \text{一年的总秒数} = 365 \times 24 \times 60 \times 60 \]
+  $$ \text{一年的总秒数} = 365 \times 24 \times 60 \times 60 $$
 - 闰年：
-  \[ \text{一年的总秒数} = 366 \times 24 \times 60 \times 60 \]
+  $$ \text{一年的总秒数} = 366 \times 24 \times 60 \times 60 $$
 
 非闰年：   
 一年的总秒数 = 365 × 24 × 60 × 60  

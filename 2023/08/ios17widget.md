@@ -42,7 +42,7 @@ The widget ecosystem is expanding: Discover how you can use the latest WidgetKit
 
 ![widget](/assets/images/20230804iOS17Widget/widget1.avif)
 
-![widget](/assets/images/20230804iOS17Widget/widget2.avif)
+![Apple Watch 表盘标注 Content area 与 Safe area](/assets/images/20230804iOS17Widget/widget2.avif)
 ![widget](/assets/images/20230804iOS17Widget/widget3.avif)
 
 ### Add a removable background

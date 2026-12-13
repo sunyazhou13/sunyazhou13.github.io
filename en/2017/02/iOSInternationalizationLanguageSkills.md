@@ -28,9 +28,9 @@ Switching languages: `en` stands for English, `zh-Hans` for Simplified Chinese, 
 Switching the launch language by modifying the scheme
 --
 
-![Figure 1](/assets/images/20170217iOSInternationalizationLanguageSkills/AppleLanguages1.avif)
+![Xcode project Localizations configuration](/assets/images/20170217iOSInternationalizationLanguageSkills/AppleLanguages1.avif)
 
-![Figure 2](/assets/images/20170217iOSInternationalizationLanguageSkills/AppleLanguages2.avif)
+![App Information and Localizations settings in Xcode](/assets/images/20170217iOSInternationalizationLanguageSkills/AppleLanguages2.avif)
 
 > `-AppleLanguages (zh-Hans)` stands for Simplified Chinese  
 > `-AppleLanguages (zh-Hant)` stands for Traditional Chinese  

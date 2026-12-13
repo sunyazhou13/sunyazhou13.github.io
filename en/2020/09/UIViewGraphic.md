@@ -54,7 +54,7 @@ For detailed principles and advanced internals, please refer to teacher Dai Ming
 
 Below is the live performance comparison of automatic layout under iOS12 vs. iOS11 from [WWDC2018 High Performance Auto Layout](https://developer.apple.com/videos/play/wwdc2018/220/).
 
-![High Performance Auto Layouti OS11i OS12Compare](/assets/images/20200920UIViewGraphic/HighPerformanceAutoLayoutiOS11iOS12Compare.avif)
+![Night view of the Notre-Dame Cathedral fire](/assets/images/20200920UIViewGraphic/HighPerformanceAutoLayoutiOS11iOS12Compare.avif)
 
 The experiments produced the chart conclusions below:
 

@@ -49,7 +49,7 @@ The entire body of basic knowledge that iOS developers need to master is divided
 
 ### Summary
 
-![final](/assets/images/20210722iOSLessonsStudyNotes1/final.avif)
+![Tree diagram of iOS class inheritance](/assets/images/20210722iOSLessonsStudyNotes1/final.avif)
 
 # Conclusion
 

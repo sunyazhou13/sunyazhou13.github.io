@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![banner](/assets/images/20181231FinalSummary/banner.avif)
+![作者坐在石阶前的个人照片](/assets/images/20181231FinalSummary/banner.avif)
 
 # 前言
 
@@ -19,7 +19,7 @@ mermaid: false
 **仿佛回到一三年,北京站前望着天.**  
 **北漂掘金那刻起,人生已无再少年.**
 
-![yingxiongbense](/assets/images/20181231FinalSummary/yingxiongbense.avif)
+![电影《英雄本色》周润发剧照](/assets/images/20181231FinalSummary/yingxiongbense.avif)
 
 _我要是能像你那么潇洒就好了,有时候你能做的事情我却做不到,我相信正义,可是没人相信我..._
 
@@ -87,7 +87,7 @@ __这一年过的像网速一样快,看着年末又到了,我依然得墨守陈�
 
 __杭州之旅我路过了钱塘江__
 
-![qiantangriver](/assets/images/20181231FinalSummary/qiantangriver.avif)
+![雾中的钱塘江大桥](/assets/images/20181231FinalSummary/qiantangriver.avif)
 
 这一幕让我不禁的想起初一时候清晨背诵的一首白居易的《钱塘湖春行》
 
@@ -97,7 +97,7 @@ __杭州之旅我路过了钱塘江__
 
 今年晚些时候, 快手征求全公司员工意见,为一部分员工的家乡树立广告牌,我很幸运,成为了其中之一
 
-![kwaihometown](/assets/images/20181231FinalSummary/kwaihometown.avif)
+![朝阳大悦城商圈的德克士餐厅门面](/assets/images/20181231FinalSummary/kwaihometown.avif)
 
 我也从未想过有一天我能登上海伦的京都广告牌,成为快手的形象代言人之一,这要是在百度估计即便升到T8也未曾有如此这般的待遇吧! 真的很感谢快手,__这是一家有人文主义精神和艺术气质的公司.__
 
@@ -117,7 +117,7 @@ __杭州之旅我路过了钱塘江__
 
 我记得第一次听伍佰的歌的时候是2000年左右,那时候我寄人篱下在我舅家东胜村,去双胜去上初中初一,有一次去一个叫镇东的地方全班同学都去听文艺演出,我坐在拖拉机的后车斗上,唱着伍佰的《白鸽》那时候还不知道MP3是什么东西,能听上这首录用磁带已经很满足了
 
-![opentheshow](/assets/images/20181231FinalSummary/opentheshow.avif)
+![夜晚的演唱会现场，观众举起荧光棒](/assets/images/20181231FinalSummary/opentheshow.avif)
 
 
 在伍佰的演唱会上开场的第二首想起的就是这首《白鸽》,唱出我的初中回忆,那个时候很穷,后来才知道还有一首成名曲叫《挪威的森林》.
@@ -134,29 +134,29 @@ __杭州之旅我路过了钱塘江__
 这一年严格意义上来说我的眼睛很疼,每天至少14小时对着显示器,所以我列举了一些今年连看带听的书籍.
 
 《晚清的最后十八年4》  
-![wanqing](/assets/images/20181231FinalSummary/wanqing.avif)
+![《晚清最后十八年》第4册书封](/assets/images/20181231FinalSummary/wanqing.avif)
 
 《曾国藩》   
-![zengguofan](/assets/images/20181231FinalSummary/zengguofan.avif)  
+![《曾国藩传》书封](/assets/images/20181231FinalSummary/zengguofan.avif)  
 
 《晚清重臣李鸿章》    
-![lepetit](/assets/images/20181231FinalSummary/lepetit.avif)
+![《李鸿章传》书封与李鸿章老照片](/assets/images/20181231FinalSummary/lepetit.avif)
 
 
 《毛泽东传》  
-![maozedong](/assets/images/20181231FinalSummary/maozedong.avif)
+![《毛泽东传》名著珍藏版书封](/assets/images/20181231FinalSummary/maozedong.avif)
 
 《周总理的最后600天》  
-![zhouzongli](/assets/images/20181231FinalSummary/zhouzongli.avif)
+![《周恩来最后600天》书封](/assets/images/20181231FinalSummary/zhouzongli.avif)
  
 《普京传记》  
-![pujing](/assets/images/20181231FinalSummary/pujing.avif)
+![《普京传：为俄罗斯而生的硬汉总统》书封](/assets/images/20181231FinalSummary/pujing.avif)
 
 《习近平的七年知青岁月》  
 ![xijinping](/assets/images/20181231FinalSummary/xijinping.avif)
 
 《乔布斯传》  
-![jobs](/assets/images/20181231FinalSummary/jobs.avif)
+![乔布斯、巴菲特、德鲁克人物传记套装](/assets/images/20181231FinalSummary/jobs.avif)
 
 《货币战争1~5部》   
 ![currency Wars](/assets/images/20181231FinalSummary/currencyWars.avif)
@@ -165,7 +165,7 @@ __杭州之旅我路过了钱塘江__
 ![Napoleon Bonaparte](/assets/images/20181231FinalSummary/NapoleonBonaparte.avif)
 
 《李嘉诚传》  
-![superlee](/assets/images/20181231FinalSummary/superlee.avif)
+![《李嘉诚传：荣耀》书封与作者照片](/assets/images/20181231FinalSummary/superlee.avif)
 
 
 #### 晚清的最后十八年 第4部
@@ -176,7 +176,7 @@ __杭州之旅我路过了钱塘江__
 
 如果非要我写出推荐的理由,那我只能拿一张照片说明一下:
 
-![Krupp](/assets/images/20181231FinalSummary/Krupp.avif)
+![军事博物馆展出的克虏伯大炮车轮特写](/assets/images/20181231FinalSummary/Krupp.avif)
 
 这是我今年10月份去天津市津南区小镇站 小站练兵园(袁世凯曾经练兵的地方)拍摄的德国克虏伯公司1860左右生产的野炮.
 
@@ -188,18 +188,18 @@ __杭州之旅我路过了钱塘江__
 
 所以为了表达我对曾大人的尊重我送曾大人一副对联:
 
-![zengguofan](/assets/images/20181231FinalSummary/zengguofan1.avif)
+![清代官员蜡像馆内景](/assets/images/20181231FinalSummary/zengguofan1.avif)
 
 __求忠臣必于孝子之门__  
 __凡秀才当以天下为任__
 
 #### 晚清重臣李鸿章
 
-![lepetit](/assets/images/20181231FinalSummary/lepetit1.avif)
+![李鸿章身着官服的老照片](/assets/images/20181231FinalSummary/lepetit1.avif)
 
 这位慈祥的老人,改变了中国近代史,被西方人誉为"东方的脾斯麦",中国第一位登上美国时代周刊封面人物,中国历史上第一位欧洲考察的人,第一位... 总计创造 了 47个 中国第一.
 
-![lepetit](/assets/images/20181231FinalSummary/lepetit2.avif)
+![李鸿章与外国使节的合影老照片](/assets/images/20181231FinalSummary/lepetit2.avif)
 > 访问香港的李鸿章与香港总督卜力会面，站与李鸿章右侧者为刘学询，1900年7月。
 
 ![Chinese Minister Li%20Hongzhang And Prince Bismarck](/assets/images/20181231FinalSummary/ChineseMinisterLi%20HongzhangAndPrinceBismarck.avif)
@@ -237,7 +237,7 @@ __凡秀才当以天下为任__
 我们再来看看今天的我们,我们心目中按照王阳明的《知行合一》大家也都佩服有实力的人吧.  
 如果你觉得一个富二代 爹妈在一线二线城市给他买套房 帮他摆平了他需要的一切,这个人还没个正经工作,每天都过着养尊处优的生活你会佩服他吗？这不就是我们身边的一些人嘛? 我相信你一定不佩服他,你佩服他的是他有如此有正事的父母.
 
-![5Years Plan](/assets/images/20181231FinalSummary/5YearsPlan.avif)
+![第一个五年计划宣传素描画](/assets/images/20181231FinalSummary/5YearsPlan.avif)
 
 我从2013年开始制定自己的第一个五年计划,现在2018年了,我没有给自己一个满意的答卷,看着我的五年计划 勉强完成70%的程度,我很惭愧. 我承认我说了大话,我向那些看到我制定五年计划的各位,以及我的高中老师,深表歉意. 我确实在富二代的面前抬不起头,我的父亲没有正事,一切需要我自己白手起家.
 
@@ -291,7 +291,7 @@ _图片引用自百度百科_
 
 乔布斯的一生是不是传奇我不知道,我觉得至少我通过苹果的这副键盘敲出了一栋100w+楼房.
 
-![applekeyboard](/assets/images/20181231FinalSummary/applekeyboard.avif)
+![白色 Apple Magic Keyboard 无线键盘](/assets/images/20181231FinalSummary/applekeyboard.avif)
 
 是的 我是一个Apple iOS Developer,这位伟人不为人知的一面的值得学习.
 
@@ -313,7 +313,7 @@ _图片引用自百度百科_
 
 这里要说一下这个怡和置地,它的前身是[怡和洋行](https://baike.baidu.com/item/%E6%80%A1%E5%92%8C%E6%B4%8B%E8%A1%8C/5039743?fr=aladdin)(英资企业)由两名苏格兰裔英国人威廉·渣甸（William Jardine，1784年～1843年）及詹姆士·马地臣（James Matheson，一译“孖地臣”，1796年～1878年）在中国广州创办,就是当年林则徐虎门销烟,捣毁东印度公司的鸦片,实际上背后是怡和洋行在掌控,因为林则徐侵犯了怡和洋行的利益在华利益,这位渣甸老板在英国女皇面前游说,挑起了1840年的鸦片战争.
 
-![yihe](/assets/images/20181231FinalSummary/yihe.avif)
+![北京颐和园东宫门建筑](/assets/images/20181231FinalSummary/yihe.avif)
 
 怡和洋行旧址 _图片引自百度百科_
 
@@ -352,13 +352,13 @@ _图片引用自百度百科_
 
 __机械键盘__
 
-![keyboard](/assets/images/20181231FinalSummary/keyboard.avif)
+![黑色机械键盘放在布面上](/assets/images/20181231FinalSummary/keyboard.avif)
 
 > 这机械键盘,确实很好,周末在家写代码非常流畅顺手.￥519
 
 __iPhone X 256G 美版__
 
-![i Phone X](/assets/images/20181231FinalSummary/iPhoneX.avif)
+![iPhone X 放在浅蓝色布面上](/assets/images/20181231FinalSummary/iPhoneX.avif)
 > 同事去美国帮忙代购的,作为一个iOS developer,我也是忍受了4年iPhone6,确实卡的不行了,￥8000
 
 __Apple Watch 3__
@@ -369,19 +369,19 @@ __Apple Watch 3__
 
 __PC__
 
-![PC](/assets/images/20181231FinalSummary/PC.avif)
+![红色主题的DIY电脑主机内部，可见水冷与机箱风扇](/assets/images/20181231FinalSummary/PC.avif)
 > 为了学习机器学习买了个1050Ti,很久没DIY了,整套自己的买的装的.16G DDR4 2400内存,240G+120G两块三星固态硬盘,i5 8400 CPU, 技嘉Z370主板 总造价 ￥5547.  
 > 我已经把旧的那个200+贱卖了.
 
 __BOSE 降噪耳机__
 
-![bose](/assets/images/20181231FinalSummary/bose.avif)
+![黑色Bose头戴式降噪耳机放在布面上](/assets/images/20181231FinalSummary/bose.avif)
 > 双11 打算买个程序员梦想中的耳机 ￥1888
 
 
 __小牛 N1s 动力版__
 
-![n1s](/assets/images/20181231FinalSummary/n1s.avif)
+![银色九号电动踏板车停在街头](/assets/images/20181231FinalSummary/n1s.avif)
 > 上班的代步工具.￥7399
 
 今年败家花了 ￥26541. 
@@ -462,7 +462,7 @@ __小牛 N1s 动力版__
 
 今年的十一假期我去了阔别11年的天津,去看看07年去过的身影,11年前还没有GPS定位的地图,我却依然能找到方向.
 
-![sun](/assets/images/20181231FinalSummary/sun.avif)
+![五张泛黄的老黑白全家福照片](/assets/images/20181231FinalSummary/sun.avif)
 
 这是我在天津找到家族百年以来唯一留下仅存的几张照片,我曾祖父,曾祖母,我的父亲和姑姑.现在看到这显得无比珍贵.
 

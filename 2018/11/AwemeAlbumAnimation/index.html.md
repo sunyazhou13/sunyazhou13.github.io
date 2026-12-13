@@ -17,7 +17,7 @@ mermaid: false
 
 上图看下
 
-![final](/assets/images/20181108AwemeAlbumAnimation/final.avif)
+![黑胶唱片旋转并飘出音符的专辑动画最终效果](/assets/images/20181108AwemeAlbumAnimation/final.avif)
 
 再看下抖音的
 
@@ -33,7 +33,7 @@ mermaid: false
 2. Background Layer 
 3. Album (UIImageView)
 
-![album](/assets/images/20181108AwemeAlbumAnimation/album1.avif)
+![唱片动画图层结构：容器视图、黑胶背景层与封面 ImageView](/assets/images/20181108AwemeAlbumAnimation/album1.avif)
 
 我们首先写个 `MusicAlbumView` 继承自UIView
 
@@ -141,7 +141,7 @@ self.album.layer.masksToBounds = YES;
 
 加完效果是这样的
 
-![album](/assets/images/20181108AwemeAlbumAnimation/album2.avif)
+![黑胶唱片旋转动画，中央显示歌手头像封面](/assets/images/20181108AwemeAlbumAnimation/album2.avif)
 
 
 #### 如何实现弧度动画
@@ -150,7 +150,7 @@ self.album.layer.masksToBounds = YES;
 
 现仔细观察一下动画的音符
 
-![album](/assets/images/20181108AwemeAlbumAnimation/album3.avif)
+![唱片动画播放中，黑胶唱片移入视图并出现音符](/assets/images/20181108AwemeAlbumAnimation/album3.avif)
 
 
 这是一张音符动画 它的运动轨迹大概是这样的
@@ -258,7 +258,7 @@ layer.frame = CGRectMake(beginPoint.x, beginPoint.y, 10, 10);
 
 我们来看下 简单一个音符 沿着贝塞尔曲线运动
 
-![album](/assets/images/20181108AwemeAlbumAnimation/album4.avif)
+![唱片动画的空白过渡帧](/assets/images/20181108AwemeAlbumAnimation/album4.avif)
 
 好下面的工作就是 加旋转 透明 缩放动画
 
@@ -405,7 +405,7 @@ animationGroup.beginTime = CACurrentMediaTime() + delayTime;
 完成之后 就是这样了
 
 
-![final](/assets/images/20181108AwemeAlbumAnimation/final.avif)
+![黑胶唱片旋转并飘出音符的专辑动画最终效果](/assets/images/20181108AwemeAlbumAnimation/final.avif)
 
 
 # 总结

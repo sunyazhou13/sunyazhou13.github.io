@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![AVAudioPlayer](/assets/images/20170317LearningAVFoundationAVAudioPlayer/cover.avif)
+![A vinyl turntable on a wooden base](/assets/images/20170317LearningAVFoundationAVAudioPlayer/cover.avif)
 
 Introduction
 --
@@ -74,8 +74,6 @@ The main functions of `AVAudioSession` include the following:
 * Coordinates your app's audio playback with the system and the behavior of other apps (for example, it needs to be interrupted when there's a phone call, resumed when the call ends, and whether the song should also be muted when the mute button is pressed, etc.)
 
 ![aspg intro](https://developer.apple.com/library/content/documentation/Audio/Conceptual/AudioSessionProgrammingGuide/Art/aspg_intro_2x.png)
-
-*Note: AVAudioSession has been used since iOS 6. Before that it was called AudioSession.*
 
 How to use `AVAudioPlayer`
 --
@@ -452,7 +450,7 @@ That's all the code logic for interruption and route changes
 
 Below I'll introduce something fun
 
-![demo](/assets/images/20170317LearningAVFoundationAVAudioPlayer/demo.avif)
+![Screenshot of an iPhone music player app](/assets/images/20170317LearningAVFoundationAVAudioPlayer/demo.avif)
 
 The background info displayed earlier is exactly what's shown in the image above, displayed on the lock screen
 

@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cocoapods](/assets/images/20201010PodSpec/cocoapods.avif)
+![CocoaPods 官方红色 logo](/assets/images/20201010PodSpec/cocoapods.avif)
 
 # 前言
 
@@ -72,7 +72,7 @@ end
 
 最后工程就变成了我们想要的样子
 
-![cocoapods](/assets/images/20201010PodSpec/cocoapods1.avif)
+![Xcode 中的 Podspec 配置文件代码](/assets/images/20201010PodSpec/cocoapods1.avif)
 
 
 # 总结

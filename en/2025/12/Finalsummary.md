@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![banner](/assets/images/20251231FinalSummary/banner.avif)
+![Entrance of a modern apartment building with glass door and access control](/assets/images/20251231FinalSummary/banner.avif)
 
 
 # Preface
@@ -86,9 +86,9 @@ I'm gradually getting used to life as a social scrap in the AI era, and I've als
 This year I achieved some learning results. Using AI-assisted methods, I completed a full read of an English technical book. I translated it once, then asked AI to translate it again. Also, 80% of my time on the subway was spent learning. This habit has become part of my life, and my English ability has improved by a qualitative level. After finishing that English book, I also studied two technical papers.
 
 * 《设计模式之美》(The Beauty of Design Patterns)
-	* ![Design Pattern](/assets/images/20251231FinalSummary/DesignPattern.avif)
+	* ![Geek Time course page for The Beauty of Design Patterns](/assets/images/20251231FinalSummary/DesignPattern.avif)
 * 《快手 · 移动端音视频开发实战》(Kuaishou · Hands-On Mobile Audio & Video Development)
-	* ![AV Dev](/assets/images/20251231FinalSummary/AVDev.avif)
+	* ![Geek Time course page for Kuaishou Mobile Audio & Video Development](/assets/images/20251231FinalSummary/AVDev.avif)
 * 《线性代数》(Linear Algebra) 9% learned in 2025
 	* ![Linear Algebra](/assets/images/20251231FinalSummary/LinearAlgebra.avif)
 * 《Metal.by.Tutorials.4th.2023.12》
@@ -201,7 +201,7 @@ The most memorable thing in 2025 for me was **Zhao Xintong winning the World Cha
 
 In the last few days of the year, Joy (Qiao's) released the Joy Violet Table — Joy Q5, priced at 18,800¥. It brings me one step closer to my dream of opening a billiard hall.
 
-![joyq](/assets/images/20251231FinalSummary/joyq5.avif)
+![Purple-decorated billiard table in a JOY pool hall](/assets/images/20251231FinalSummary/joyq5.avif)
 
 Previously, Joy's silver-leg tables started at 28,800. Now if you buy this table, the cost instantly drops 35%. I watched a lot of billiards matches this year, but there's a lack of partners to play with around me. I still hold on to my hobby — hobbies naturally have to turn into consumption too.
 
@@ -228,8 +228,8 @@ You can take the exam, get a certificate, and become an athlete or referee. Ther
 Now it's time for the hard goods
 
 * Peugeot Django 4-gen scooter with dashboard navigation, 150cc
-	![django](/assets/images/20251231FinalSummary/django1.avif)  
-	![django](/assets/images/20251231FinalSummary/django2.avif)  
+	![White-blue Honda scooter parked by the road](/assets/images/20251231FinalSummary/django1.avif)  
+	![Another angle of the white-blue Honda scooter](/assets/images/20251231FinalSummary/django2.avif)  
 > The essential motorcycle for commuting. The 4th-gen Django 150 features keyless entry, an LCD dashboard, and motorcycle screen casting is also nice. Its looks and practicality are my strong recommendation.  
 * Mac mini M4
 	![macminim](/assets/images/20251231FinalSummary/macminim4.avif)
@@ -237,7 +237,7 @@ Now it's time for the hard goods
 * DGX Spark
 	![dgxspark](/assets/images/20251231FinalSummary/dgxspark0.avif)
 	![dgxspark](/assets/images/20251231FinalSummary/dgxspark1.avif)
-	![dgxspark](/assets/images/20251231FinalSummary/dgxspark2.avif)
+	![Disassembled NVIDIA DGX Spark board and chip](/assets/images/20251231FinalSummary/dgxspark2.avif)
 > This is an AI supercomputer. AI was the hottest thing in 2025, and in the future AI computers will definitely go into thousands of households and ordinary homes. It's just that its price is around 30k now. One of these can run full-powered DeepSeek directly.
 * Jetson AGX Thor
 	![Jetson Thor](/assets/images/20251231FinalSummary/JetsonThor.avif)

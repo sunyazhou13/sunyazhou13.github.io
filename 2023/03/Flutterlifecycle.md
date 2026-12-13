@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![flutter](/assets/images/20230312FlutterLifeCycle/flutter0.avif)
+![Flutter logo](/assets/images/20230312FlutterLifeCycle/flutter0.avif)
 
 
 # 前言
@@ -110,7 +110,7 @@ class ContentWidgetState extends State<ContentWidget>
 
 ```
 
-![flutter](/assets/images/20230312FlutterLifeCycle/flutter1.avif)
+![iPhone 模拟器显示 hello world 0 的 Flutter App](/assets/images/20230312FlutterLifeCycle/flutter1.avif)
 
 打印如下:
 
@@ -134,7 +134,7 @@ flutter: ContentWidgetState的 build被调用
 
 当每次点击就会每次都调用 build
 
-![flutter](/assets/images/20230312FlutterLifeCycle/flutter2.avif)
+![Xcode 中的 Flutter 项目结构与模拟器](/assets/images/20230312FlutterLifeCycle/flutter2.avif)
 
 ``` sh
 flutter: ContentWidgetState的 build被调用
@@ -149,7 +149,7 @@ flutter: ContentWidgetState的 build被调用
 
 下面是flutter的生命周期函数图
 
-![flutter](/assets/images/20230312FlutterLifeCycle/flutter3.avif)
+![StatefulWidget 生命周期流程图](/assets/images/20230312FlutterLifeCycle/flutter3.avif)
 
 > 图片引用自[Flutter(七)之有状态的StatefulWidget](https://zhuanlan.zhihu.com/p/83782208),如果有版权问题请联系我.
 

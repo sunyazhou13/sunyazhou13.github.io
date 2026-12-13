@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![flutter](/assets/images/20230312FlutterLifeCycle/flutter0.avif)
+![Flutter logo](/assets/images/20230312FlutterLifeCycle/flutter0.avif)
 
 # 前言
 

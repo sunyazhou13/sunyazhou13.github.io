@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![banner](/assets/images/20231231FinalSummary/banner.avif)  
+![夜晚城市快速路，双向车流灯火通明连成光带](/assets/images/20231231FinalSummary/banner.avif)  
 <button type="button" class="btn btn-info" data-toggle="popover" title="Magotan1990" data-content="去打台球的路上">繁华的北京二环东四十条天桥夜景</button>
 
 # 前言
@@ -51,7 +51,7 @@ mermaid: false
 
 ### 地球的和平
 
-![peace](/assets/images/20231231FinalSummary/peace.avif)
+![蓝天白云下的白色石雕华表，顶端神鸟雕塑旁有白鸽飞过](/assets/images/20231231FinalSummary/peace.avif)
 
 今年真的不堪回首,三年的疫情终于落下来帷幕,大家都敢摘掉口罩了,每个人都有了抗体(直到本文撰写的现在2023年12月份大家又把口罩戴上了,甲流乙流支原体等感染的胁迫下不得不防范起来). 从俄乌开战至今都没有停战的迹象的同时,巴以冲突又重蹈俄乌的覆辙.活在和平国度的我们也未尝幸福,也许和平真的只在大炮射程范围之内,真理真的只在剑锋之间吧! 和平终将还得我们中华崛起才能实现.
 
@@ -136,7 +136,7 @@ mermaid: false
 
 ### 努力的工作
 
-![work](/assets/images/20231231FinalSummary/work.avif)  
+![作者站在腾讯音乐娱乐集团logo墙前手持TMEDAY标牌合影](/assets/images/20231231FinalSummary/work.avif)  
 
 最近这一年半时间里,几乎都是在腾讯音乐娱乐-酷我音乐团队效力并苟活, 公司之前在国家会议中心办公, 今年7月份搬到了东四十条,从4环外搬到了2环里,带来最直接的痛点是上班时间从30分钟摩托车到1个小时地铁的差距,最主要的是摩托车骑不了了.很忧伤,但也有好处,好处就是我每天在地铁上的时间多了就有了很多时间学习,每天都在地铁上下班的时间多有2个小时的学习时间,当然条件艰苦一些,需要人挤人,一路几乎都是站着.
 
@@ -167,7 +167,7 @@ mermaid: false
 
 年初的时候为了拯救公司即将增速放缓的app 波点音乐,我这边被抽调过去支援flutter开发,主要工作就是迁移集团提供的直播SDK,和flutter交互,缺基建就搞基建,缺持续集成就搞持续集成,缺跳转库就开发集成混合导航栈.趁着这个时间我业余的周末都在学习flutter,大概用了6个周末就把整套教程看完了,也明白咋回事了,剩下的工作就是给波点干活搞flutter.
 
-![flutter](/assets/images/20231231FinalSummary/flutter.avif)   
+![coderwhy公众号Flutter教程视频封面截图](/assets/images/20231231FinalSummary/flutter.avif)   
 上面是B站上的flutter教程分享给大家[最新Dart、Flutter教程-带你进入Flutter的世界](https://www.bilibili.com/video/BV1KE41117XV?p=1)
 
 学习了一段时间发现,它的框架太好了,基本都把所有的工作都做了.
@@ -202,7 +202,7 @@ ArkUI实战 文档
 如果你和我一样,那么恭喜你,目前我没有找到最优解去解决，时间如何被抢占式调度,我只能说财富自由的时候我也许会有.
 
 一堆没有时间看的书,堆起来都快有PS5高了吧!
-![books](/assets/images/20231231FinalSummary/books.avif)  
+![电子书书单拼图，含iOS架构C++ Primer等书籍封面](/assets/images/20231231FinalSummary/books.avif)  
 
 这一年感觉很累,学习的东西越来越多,从flutter到SwiftUI,从SwiftUI到HarmonyOS然后再到一堆没有看完的iBook.以及自己喜欢的无人机开发方向都还未启动学习计划. 从事计算机行业本来也许就需要这么累.总有一堆学习不完的课程、书籍、文章、教程、等等.
 
@@ -254,14 +254,14 @@ ArkUI实战 文档
 
 #### 威联通NAS  464C-8G
 
-![nas](/assets/images/20231231FinalSummary/nas1.avif)  
-![nas](/assets/images/20231231FinalSummary/nas2.avif)  
+![QNAP威联通四盘位NAS网络存储器正面](/assets/images/20231231FinalSummary/nas1.avif)  
+![四块希捷酷狼NAS硬盘装在硬盘托架上](/assets/images/20231231FinalSummary/nas2.avif)  
 这装备可以说存储一生的资料都够用了吧. 双11前夕京东特价促销 会员价1823买的.
 买到手加了4块4T希捷酷狼Nas专用硬盘.主要是存储资料和学习的一些内容.可以用这个架设git服务器,用这个开设个人博客网站作为云存储等等,这个也许只有开发人员才懂它的作用,以后再也不用担心换电脑了,资料云端本地传到nas上,其它电脑轻松访问.
 
 #### 台球杆
 
-![cue](/assets/images/20231231FinalSummary/cue.avif) 
+![白沙点将台球杆商品参数图，黑檀木后把北美白蜡木前肢](/assets/images/20231231FinalSummary/cue.avif) 
 
 这个台球杆可以说1倍的价钱双倍的快乐,我选的是几百块钱的手工杆,不是很出名,是一个广东台山的很古老的手工杆品牌.白沙.用着质感和使用体验非常好.我很喜欢这只球杆.它陪伴我打球的过程中有很多运气加持.
 
@@ -285,7 +285,7 @@ ArkUI实战 文档
 
 #### PS5游戏光盘
 
-![games](/assets/images/20231231FinalSummary/games.avif)
+![五盒PS5游戏光盘立放，含GT7拳皇XV霍格沃茨之遗街霸6艾尔登法环](/assets/images/20231231FinalSummary/games.avif)
 
 业余败家买了几本DVD光盘碟片游戏.当做收藏吧！
 
@@ -297,13 +297,13 @@ ArkUI实战 文档
 
 #### 挎包
 
-![bags](/assets/images/20231231FinalSummary/bags.avif)
+![黑色Champion腰包斜挎包，正面品牌C标贴布](/assets/images/20231231FinalSummary/bags.avif)
 
 为了解决每次出门带各种东西弄得裤兜非常难看,鼓鼓的一点都不优雅,岁数大了,渐渐地变得注意自己的体面和形象,自己买了一个挎包, 实际上是买了3个,其余两个送给了同学和朋友,在我父亲去世的时候我借哥们的车用了好几天,兄弟一分钱都没收,为了表达我的感谢,我送他们两个人一人一个挎包.
 
 #### 显示器总成
 
-![lcd](/assets/images/20231231FinalSummary/lcd.avif)
+![便携显示器带支架，屏幕显示橙蓝渐变抽象波纹壁纸](/assets/images/20231231FinalSummary/lcd.avif)
 之前有一个旧的苹果电脑,太老了很卡,于是把电脑拆了之后发现屏幕是好的,上网上搜了一下可以买个mvds驱动板可以改成 显示器,于是花了200多买了驱动板安装上果然不错,变废为宝合理利用家里的电器.
 
 #### 刨丝器

@@ -11,7 +11,7 @@ mermaid: false
 
 ---
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -20,7 +20,7 @@ mermaid: false
 # 如题
 
 给你单链表的头节点`head`，请你反转链表，并返回反转后的链表。  
-![image](/assets/images/20220701ReverseList/1.avif)
+![链表反转示意图：1→2→3→4→5 反转为 5→4→3→2→1](/assets/images/20220701ReverseList/1.avif)
 
 ``` sh
 输入：head = [1,2,3,4,5]

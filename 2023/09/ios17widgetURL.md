@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![banner](/assets/images/20230912iOS17WidgetURL/banner.avif)
+![iOS 17 Interactive Widgets 宣传图，手指触碰小组件](/assets/images/20230912iOS17WidgetURL/banner.avif)
 
 # 前言
 

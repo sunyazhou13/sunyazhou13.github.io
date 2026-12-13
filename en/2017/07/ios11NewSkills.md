@@ -79,7 +79,7 @@ By default, `API_AVAILABLE()` only takes effect for APIs on `iOS 11` / `tvOS 11`
 
 If your project wants to use this new LLVM feature, you need to modify the `Unguarded availability` in `build settings`, as shown below:
 
-![availability](/assets/images/20170713ios11NewSkills/availability.avif)
+![Apple LLVM language and security settings in Xcode Build Settings](/assets/images/20170713ios11NewSkills/availability.avif)
 
 ## Static Analysis
 
@@ -91,12 +91,12 @@ Here I'll talk about the changes
 
 When we mistakenly judge an NSNumber, static analysis gives us a hint
 
-![error](/assets/images/20170713ios11NewSkills/error.avif)
+![Swift code showing a compiler error related to NSString](/assets/images/20170713ios11NewSkills/error.avif)
  
 
 In Xcode 9, you can directly change such ignored problems into errors
 
-![static](/assets/images/20170713ios11NewSkills/static.avif)
+![Security and code signing options in Xcode Build Settings](/assets/images/20170713ios11NewSkills/static.avif)
 
 ## Enable LTO and Set It to Incremental Mode
 
@@ -106,13 +106,13 @@ Link-time optimization (hereafter `LTO`) is an optimization feature of LLVM. Its
 
 For LTO, the improvement Xcode 9 makes is mainly further optimizing the compile speed. The example Apple demonstrated used a large C++ project as a reference: for a full link, Xcode 9 is 35% faster than Xcode 8; for an incremental link, Xcode 9 is nearly 60% faster than Xcode 8.
 
-![lto](/assets/images/20170713ios11NewSkills/lto1.avif)
+![Chart comparing clean link time of a large C++ project](/assets/images/20170713ios11NewSkills/lto1.avif)
 
-![lto](/assets/images/20170713ios11NewSkills/lto2.avif)
+![Chart comparing incremental link time between Xcode 8 and 9](/assets/images/20170713ios11NewSkills/lto2.avif)
 
 Enable LTO
 
-![LTO](/assets/images/20170713ios11NewSkills/LTO.avif)
+![Link-Time Optimization set to Incremental in Xcode Build Settings](/assets/images/20170713ios11NewSkills/LTO.avif)
 
 It's said to optimize the package size and runtime speed by about 10%
 

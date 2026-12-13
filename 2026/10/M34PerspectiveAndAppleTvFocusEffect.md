@@ -10,7 +10,7 @@ math: false
 mermaid: false
 ---
 
-![效果演示](/assets/images/20261031M34PerspectiveAndAppleTvFocusEffect/m34.avif)
+![Chrome 地址栏输入 www.sunyazhou.com，共26个字符](/assets/images/20261031M34PerspectiveAndAppleTvFocusEffect/m34.avif)
 
 # 前言
 

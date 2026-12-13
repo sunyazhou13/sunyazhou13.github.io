@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cover_album](/assets/images/20190417AVRoutePickerView/cover_album.avif)
+![WWDC slide "Add an AirPlay Picker" with an iPhone interface](/assets/images/20190417AVRoutePickerView/cover_album.avif)
 
 
 # Preface

@@ -98,6 +98,6 @@ __必须到 通用->关于本机->证书信任设置__去信任 证书
 
 最后放上一张截获成功的图 (支付宝的接口)
 
-![Result](/assets/images/20170901CharlesCaptureHttps/Result.avif)
+![Charles 抓包 HTTPS 界面，红框标出证书与请求详情](/assets/images/20170901CharlesCaptureHttps/Result.avif)
 
 全文完

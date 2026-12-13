@@ -17,7 +17,7 @@ A couple of days ago I shared Douyin's vertical swipe switching. Today I'd like 
 
 Here's what it looks like:
 
-![final](/assets/images/20181108AwemeAlbumAnimation/final.avif)
+![Final effect of the vinyl record album animation with floating music notes](/assets/images/20181108AwemeAlbumAnimation/final.avif)
 
 And here's the original Douyin one:
 
@@ -33,7 +33,7 @@ There's a demo at the bottom of this post:
 2. Background Layer 
 3. Album (UIImageView)
 
-![album](/assets/images/20181108AwemeAlbumAnimation/album1.avif)
+![Layer structure of the record animation: container view, vinyl background and cover image view](/assets/images/20181108AwemeAlbumAnimation/album1.avif)
 
 First, let's write a `MusicAlbumView` that inherits from UIView
 
@@ -141,7 +141,7 @@ When we call the startAnimation: method externally, we add a rotation animation 
 
 After adding it, the effect looks like this:
 
-![album](/assets/images/20181108AwemeAlbumAnimation/album2.avif)
+![Vinyl record rotation animation with a singer portrait cover in the center](/assets/images/20181108AwemeAlbumAnimation/album2.avif)
 
 
 #### How to implement the arc animation
@@ -150,7 +150,7 @@ OK, we're halfway there. Let's talk about the arc rotation.
 
 Take a close look at the music notes in the animation:
 
-![album](/assets/images/20181108AwemeAlbumAnimation/album3.avif)
+![Record animation in progress with the vinyl moving into view and music notes appearing](/assets/images/20181108AwemeAlbumAnimation/album3.avif)
 
 
 This is a note animation. Its motion trajectory is roughly like this:
@@ -258,7 +258,7 @@ layer.frame = CGRectMake(beginPoint.x, beginPoint.y, 10, 10);
 
 Let's see a single note moving along the Bezier curve:
 
-![album](/assets/images/20181108AwemeAlbumAnimation/album4.avif)
+![A blank transition frame of the record animation](/assets/images/20181108AwemeAlbumAnimation/album4.avif)
 
 Now the remaining work is to add the rotation, opacity, and scale animations:
 
@@ -405,7 +405,7 @@ It delays 1 or 2 seconds based on the current time.
 After everything is done, it looks like this:
 
 
-![final](/assets/images/20181108AwemeAlbumAnimation/final.avif)
+![Final effect of the vinyl record album animation with floating music notes](/assets/images/20181108AwemeAlbumAnimation/final.avif)
 
 
 # Summary

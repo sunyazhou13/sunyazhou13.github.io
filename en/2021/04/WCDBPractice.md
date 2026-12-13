@@ -11,7 +11,7 @@ mermaid: false
 ---
 
 
-![wcdb](/assets/images/20210406WCDBPractice/wcdb.avif)
+![Green logo of WCDB (WeChat Database)](/assets/images/20210406WCDBPractice/wcdb.avif)
 
 # Preface
 

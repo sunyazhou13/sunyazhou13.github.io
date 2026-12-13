@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cast](/assets/images/20230306SafeCast/cast.avif)
+![Slide on Objective-C compatibility: bridging and casting](/assets/images/20230306SafeCast/cast.avif)
 
 # Preface
 

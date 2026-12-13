@@ -143,11 +143,11 @@ func maxWidth() -> some View {
 
 你发现没有注释默认支持了markdown
 
-![note](/assets/images/20230805LearnSwiftUIChapter3/note1.avif)
+![Xcode 中 SwiftUI 代码与红色标注的对齐设置](/assets/images/20230805LearnSwiftUIChapter3/note1.avif)
 
 蓝色跳转拦截的函数声明 `/// - Tag:push`, `Tag`必须大小写写清楚,不能有空格,使用`x-source-tag`的`scheme`跳转至`push`
 
-![note](/assets/images/20230805LearnSwiftUIChapter3/note2.avif)
+![SwiftUI 中 frame 与 alignment 对齐参数的代码](/assets/images/20230805LearnSwiftUIChapter3/note2.avif)
 
 ### extension写法
 

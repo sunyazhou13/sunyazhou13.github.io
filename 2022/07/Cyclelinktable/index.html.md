@@ -12,7 +12,7 @@ mermaid: false
 ---
 
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -30,7 +30,7 @@ mermaid: false
 
 #### 示例1
 
-![image](/assets/images/20220704CycleLinkTable/1.avif)
+![环形链表示意图：3→2→0→-4 指回 2 形成环](/assets/images/20220704CycleLinkTable/1.avif)
 
 ``` sh 
 输入：head = [3,2,0,-4], pos = 1
@@ -40,7 +40,7 @@ mermaid: false
 
 #### 示例2
 
-![image](/assets/images/20220704CycleLinkTable/2.avif)
+![两节点环形链表示意图：1→2 指回 1](/assets/images/20220704CycleLinkTable/2.avif)
 
 ``` sh 
 输入：head = [1,2], pos = 0
@@ -50,7 +50,7 @@ mermaid: false
 
 #### 示例3
 
-![image](/assets/images/20220704CycleLinkTable/3.avif)
+![单节点自环链表示意图：节点 1 指回自己](/assets/images/20220704CycleLinkTable/3.avif)
 
 ``` sh 
 输入：head = [1], pos = -1

@@ -19,7 +19,7 @@ DFS Background
 	3. How to handle the case where the root-level folder has no files but its directory still needs to be created
 
 For example
-![DFS](/assets/images/20170210DFSAlgorithm/DFS1.avif)
+![Finder directory tree showing the file system hierarchy](/assets/images/20170210DFSAlgorithm/DFS1.avif)
 
 For a folder like this where `this folder is empty and is a leaf node`, we run the upload logic (just send an HTTP request to create the dir) — what we want is to filter out this path and run the upload logic to create the deepest directory, so that next time we encounter its parent directory `/1/`, we don't need to create it again.
 
@@ -55,7 +55,7 @@ Normally we handle this kind of problem with a recursive algorithm we write ours
     }];
 }
 ```
-![DFS](/assets/images/20170210DFSAlgorithm/DFS2.avif)
+![DFS demo app window with an upload button in the center](/assets/images/20170210DFSAlgorithm/DFS2.avif)
 
 Then:
 
@@ -162,9 +162,9 @@ Next is the core code block:
 > talk is cheap, show me the result.
 
 Below is the result of scanning my local `Downloads` directory
-![DFS](/assets/images/20170210DFSAlgorithm/DFS3.avif)
+![File scan result table listing paths, sizes and elapsed time](/assets/images/20170210DFSAlgorithm/DFS3.avif)
 
-![Result](/assets/images/20170210DFSAlgorithm/Result.avif)
+![Terminal output log of the file upload command](/assets/images/20170210DFSAlgorithm/Result.avif)
 
 The result is quite fast.
 

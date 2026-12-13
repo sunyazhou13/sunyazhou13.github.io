@@ -11,7 +11,7 @@ mermaid: false
 ---
 
 # Preface  
-![Opengl Vbo Shader Glsl Vao GPU](/assets/images/20170530OpenGLglslLanguage/OpenglVboShaderGlslVaoGPU.avif)
+![Close-up of a circuit board labeled GPU, MEMORY and PROCESSOR](/assets/images/20170530OpenGLglslLanguage/OpenglVboShaderGlslVaoGPU.avif)
 
 I've been studying OpenGL recently and got battered by all kinds of unfamiliar terminology, so I'm recording some learning points for reference and study.
 

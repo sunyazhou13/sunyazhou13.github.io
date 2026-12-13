@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![UIView rendering](/assets/images/20171016UIViewRendering/UIViewRendering.avif)
+![iPhone camera viewfinder screen](/assets/images/20171016UIViewRendering/UIViewRendering.avif)
 
 # Preface
 
@@ -53,7 +53,7 @@ Overall, the process from UIView drawing to rendering involves the following ste
 
 The process from `CPU` to `GPU` described above can be illustrated by the diagram below:
 
-![CPU To GPU](/assets/images/20171016UIViewRendering/CPUToGPU.avif)
+![Layered diagram of graphics frameworks including Core Animation](/assets/images/20171016UIViewRendering/CPUToGPU.avif)
 
 
 Let's discuss this process in detail.
@@ -74,7 +74,7 @@ Nothing happens at this point. Since UILabel overrides the `drawRect` method, th
 
 Something like this:
 
-![Draw Rect](/assets/images/20171016UIViewRendering/DrawRect.avif)
+![Hierarchy diagram of UIView and CALayer](/assets/images/20171016UIViewRendering/DrawRect.avif)
 
 
 
@@ -96,7 +96,7 @@ And call this at the end of the `Runloop`:
 Between `begin` and `commit`, the `view` is added to the `view hierarchy`, and again no drawing happens.
 After `[CATransaction commit]` executes, the `CPU` starts drawing the `view`:
 
-![CPU drawing](/assets/images/20171016UIViewRendering/CATransactionCommit.avif)
+![Diagram of the UIView and CALayer drawing hierarchy](/assets/images/20171016UIViewRendering/CATransactionCommit.avif)
 
 
 First, the `CPU` allocates a block of memory for the `layer` to draw the `bitmap`, called the __`backing store`__  
@@ -225,7 +225,7 @@ label.layer.rasterizationScale = label.layer.contentsScale;
 Simply put, this is a `cache` mechanism.  
 Similarly, `GPU` performance can be measured with `instrument`:
 
-![Rendering Result](/assets/images/20171016UIViewRendering/RenderingResult.avif)
+![Rendering result shown as a green screen with a red checkmark](/assets/images/20171016UIViewRendering/RenderingResult.avif)
 
 Red indicates the `GPU` needs to do extra work to render the `View`; green indicates the `GPU` can process the `bitmap` without extra work.
 

@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cover_album](/assets/images/20190417AVRoutePickerView/cover_album.avif)
+![WWDC「Add an AirPlay Picker」演示页，配 iPhone 界面](/assets/images/20190417AVRoutePickerView/cover_album.avif)
 
 
 # 前言

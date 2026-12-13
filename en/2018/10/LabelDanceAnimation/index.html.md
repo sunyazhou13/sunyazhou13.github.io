@@ -15,7 +15,7 @@ mermaid: false
 
 I wrote a simple number multiple animation implemented with opacity and scale
 
-![demo](/assets/images/20181029LabelDanceAnimation/danceLabel.avif)
+![Label animation with characters and a blue square on white](/assets/images/20181029LabelDanceAnimation/danceLabel.avif)
 
 
 # Implementation Approach

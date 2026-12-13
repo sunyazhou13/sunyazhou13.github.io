@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![Math Graphic](/assets/images/20191204MathGraphicTool/MathGraphic.avif)
+![Metal 数学图形演示：3D 锥体投影与函数曲线](/assets/images/20191204MathGraphicTool/MathGraphic.avif)
 
 # 前言
 
@@ -29,5 +29,5 @@ mermaid: false
 
 这里数学上用的东西都是可以直接拿来使用的,比如画个坐标系 表述一下 动画运动轨迹等
 
-![Math Graphic Over View](/assets/images/20191204MathGraphicTool/MathGraphicOverView.avif)
+![Grafica 图形计算器 App 界面](/assets/images/20191204MathGraphicTool/MathGraphicOverView.avif)
 

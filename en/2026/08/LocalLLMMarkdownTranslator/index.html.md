@@ -9,7 +9,7 @@ math: false
 mermaid: true
 ---
 
-![cover](/assets/images/20260828LocalLLMMarkdownTranslator/cover.avif)
+![Cover of the local LLM Markdown translator: translate blogs with Ollama, free and offline](/assets/images/20260828LocalLLMMarkdownTranslator/cover.avif)
 
 # Preface
 

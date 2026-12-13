@@ -14,8 +14,6 @@ mermaid: false
 
 ![Where the six new iPhone Duo APIs land, and whether each is reachable from Swift or Objective-C](/assets/images/20260918AdaptingAppsToiPhoneDUOIniOS27/cover.avif)
 
-*Items 1–6 are the six APIs covered below. Blue marks layout APIs; amber marks hardware APIs.*
-
 # Preface
 
 This post reflects strong personal opinions. If you feel uncomfortable while reading, please close it immediately. This article is for personal learning records only. You are welcome to repost or share it under the license terms — please respect the copyright and keep the original link. Thank you for your understanding and cooperation. If you find this site helpful, consider subscribing via RSS. Thanks for your support!

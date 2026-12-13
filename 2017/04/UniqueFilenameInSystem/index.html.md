@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![Stock Photo](/assets/images/20170420UniqueFilenameInSystem/StockPhoto.avif)
+![木桌上的三张彩色软盘](/assets/images/20170420UniqueFilenameInSystem/StockPhoto.avif)
 
 ## 前言
 
@@ -39,10 +39,10 @@ mermaid: false
 ![before](/assets/images/20170420UniqueFilenameInSystem/before.avif)
 
 过程中
-![after](/assets/images/20170420UniqueFilenameInSystem/after.avif)
+![Objective-C 录音代码：创建并配置 AVAudioRecorder](/assets/images/20170420UniqueFilenameInSystem/after.avif)
 
 完成之后
-![done](/assets/images/20170420UniqueFilenameInSystem/done.avif)
+![Objective-C 录音代码：audioRecorder 初始化参数](/assets/images/20170420UniqueFilenameInSystem/done.avif)
 
 *__切记文件后缀需要 加上 `XXXXXX`__* 几个`X`就代表几位`数字+字母`混合 
 *注意*:最好是6个X或者6个以上 [参考Linux](http://man7.org/linux/man-pages/man3/mkstemp.3.html)

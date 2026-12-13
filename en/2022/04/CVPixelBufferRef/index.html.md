@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![Cover](/assets/images/20220406CVPixelBufferRef/Cover.avif)
+![Diagram of CVPixelBuffer crop region: cropX0, cropY0 and cropWidth](/assets/images/20220406CVPixelBufferRef/Cover.avif)
 
 In iOS, we often see the `CVPixelBufferRef` type. From the data returned by `Camera` capture, we get a `CMSampleBufferRef`, and each `CMSampleBufferRef` contains a `CVPixelBufferRef`. The data returned by hardware video decoding is also a `CVPixelBufferRef`.
 

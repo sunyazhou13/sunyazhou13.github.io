@@ -11,7 +11,7 @@ mermaid: false
 ---
 
 
-![blur](/assets/images/20180723ToolBarBlur/blur.avif)
+![iOS toolbar blur effect](/assets/images/20180723ToolBarBlur/blur.avif)
 
 ``` objc
 - (UIView *)containerBackgroundView {

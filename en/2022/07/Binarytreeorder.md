@@ -12,7 +12,7 @@ mermaid: false
 ---
 
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm site logo: Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # Preface
 
@@ -25,7 +25,7 @@ Given the root node `root` of a binary tree, return its `preorder`, `inorder`, a
 
 #### Example 1
 
-![image](/assets/images/20220704BinaryTreeOrder/1.avif)
+![Chain-shaped binary tree diagram with three nodes 1-2-3](/assets/images/20220704BinaryTreeOrder/1.avif)
 
 ``` sh 
 输入：root = [1,null,2,3]

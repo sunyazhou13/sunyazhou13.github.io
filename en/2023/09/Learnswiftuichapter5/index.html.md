@@ -28,7 +28,7 @@ I've been persisting in learning SwiftUI recently. Over the weekend, when I had 
 After building various UIs with SwiftUI, I found that the TabBar view was being obscured,
 
 ![before](/assets/images/20230805LearnSwiftUIChapter5/before.avif)
-![after](/assets/images/20230805LearnSwiftUIChapter5/after.avif)
+![Dark-mode settings page on a HarmonyOS phone with toggles](/assets/images/20230805LearnSwiftUIChapter5/after.avif)
 
 and you need to use the following function `applyTabbarBackground()` when the app launches.
 

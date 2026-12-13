@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![Cover](/assets/images/20170222macOSsimulateKeyboradNSEvent/Cover.avif)
+![深空灰 MacBook Pro 正面，屏幕显示橙色壁纸](/assets/images/20170222macOSsimulateKeyboradNSEvent/Cover.avif)
 
 
 

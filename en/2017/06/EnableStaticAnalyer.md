@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![static](/assets/images/20170620EnableStaticAnalyer/static.avif)
+![Audio spectrum analyzer plot](/assets/images/20170620EnableStaticAnalyer/static.avif)
 
 
 

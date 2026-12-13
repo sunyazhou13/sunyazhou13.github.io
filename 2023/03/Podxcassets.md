@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![cocoapods](/assets/images/20201010PodSpec/cocoapods.avif)
+![CocoaPods 官方红色 logo](/assets/images/20201010PodSpec/cocoapods.avif)
 
 # 前言
 
@@ -42,7 +42,7 @@ UIImage *image = [UIImage imageWithContentsOfFile:imagePath];
 
 上述显然不能满足我们的需求.
 
-![image](/assets/images/20230322PodXCAssets/1.avif)
+![Xcode 项目导航器展示 YZToolKit 目录结构](/assets/images/20230322PodXCAssets/1.avif)
 
 ## 图片都是带2x3x的图,怎么从默认的pod里面取到相关的图片呢?.
 
@@ -56,7 +56,7 @@ UIImage *image = [UIImage imageWithContentsOfFile:imagePath];
 
 ##### 如下图
 
-![image](/assets/images/20230322PodXCAssets/2.avif)
+![Xcode 新建文件对话框，命名 YZToolsAssets 并选择 Target](/assets/images/20230322PodXCAssets/2.avif)
 
 
 ##### podspec中声明
@@ -69,7 +69,7 @@ spec.resource_bundles = {'YZToolsAssets' => ['Resources/*.xcassets']}
 
 下图中是相关的文档
 
-![image](/assets/images/20230322PodXCAssets/6.avif)
+![CocoaPods 文档页红框标出 spec.resources_bundles 配置示例](/assets/images/20230322PodXCAssets/6.avif)
 
 这种[podspec文档](https://guides.cocoapods.org/syntax/podspec.html#resource_bundles)中说明演示的不清晰,大家需要深入学习和挖掘,
 
@@ -126,7 +126,7 @@ UIImage *image = [UIImage yzToolsImageNamed:@"power"];
 ```  
 结果如下图:
 
-![image](/assets/images/20230322PodXCAssets/3.avif)
+![Xcode 代码中 imageNamed 加载图片时弹出的图片预览](/assets/images/20230322PodXCAssets/3.avif)
 
 这里需要注意下这里面拿到的是`mainBundle`.
 
@@ -134,12 +134,12 @@ UIImage *image = [UIImage yzToolsImageNamed:@"power"];
 
 在.app/目录下
 
-![image](/assets/images/20230322PodXCAssets/4.avif)
+![iOS App 内 Bundle 资源列表，红框标出 YZToolsAssets.bundle](/assets/images/20230322PodXCAssets/4.avif)
 
 ``` sh
 /var/containers/Bundle/Application/F3C2809A-A5E4-4808-A2AA-5962D4BE6AA1/bodianplayer.app/YZToolsAssets.bundle
 ```
-![image](/assets/images/20230322PodXCAssets/5.avif)
+![YZToolsAssets.bundle 内的 Assets.car 与 Info.plist 文件](/assets/images/20230322PodXCAssets/5.avif)
 
 可以看到这里的图片素材已经被加密变成一个叫做Assets.car的文件,这说明我们的资源已经被加密打包,轻易不会被别的app找到.
 

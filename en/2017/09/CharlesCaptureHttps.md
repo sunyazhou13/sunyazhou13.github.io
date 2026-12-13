@@ -98,6 +98,6 @@ If you don't trust it, you'll see the following issue when capturing:
 
 Finally, here's a screenshot of a successful capture (Alipay's API)
 
-![Result](/assets/images/20170901CharlesCaptureHttps/Result.avif)
+![Charles HTTPS capture with certificate and request details highlighted](/assets/images/20170901CharlesCaptureHttps/Result.avif)
 
 End of article

@@ -49,17 +49,17 @@ In short, you need to install this software to set up the environment.
 
 Let me use `MAMP` as an example
 
-![mamp](/assets/images/20180113PythonMySQL/mamp1.avif)
+![MAMP homepage showing download options for the free and PRO versions](/assets/images/20180113PythonMySQL/mamp1.avif)
 
 After opening it  
-![mamp](/assets/images/20180113PythonMySQL/mamp2.avif)
+![MAMP main window with preferences, WebStart page and stop servers buttons](/assets/images/20180113PythonMySQL/mamp2.avif)
 
 #### Related configuration during Web service startup
 
 Start the `Apache Server` and `MySQL Server` services (in the upper right corner).
 Then click `Preferences` to configure the local port.
 
-![mamp](/assets/images/20180113PythonMySQL/mamp3.avif)
+![MAMP Preferences Ports tab showing Apache, Nginx and MySQL port settings](/assets/images/20180113PythonMySQL/mamp3.avif)
 
 There are two default configurations here (the part highlighted in red)
 
@@ -69,31 +69,31 @@ If you start the services, then open the browser and enter: `localhost:8888` to 
 `8888` is the service port
 
 The image below lets you choose the document root directory
-![mamp](/assets/images/20180113PythonMySQL/mamp4.avif)
+![MAMP Preferences Web Server tab with Apache selected and Document Root settings](/assets/images/20180113PythonMySQL/mamp4.avif)
 
 What does that mean?
 
 It means that if you put the web page files into this folder,
 you can browse them directly in the browser.
 
-![mamp](/assets/images/20180113PythonMySQL/mamp2.avif)
+![MAMP main window with preferences, WebStart page and stop servers buttons](/assets/images/20180113PythonMySQL/mamp2.avif)
 
 In this image, in the middle is `Open Start Page`. 
 
-![sql](/assets/images/20180113PythonMySQL/sql1.avif)
+![MAMP welcome page with MySQL connection parameters highlighted](/assets/images/20180113PythonMySQL/sql1.avif)
 
 
 Enter the database configuration
 
 Configure the database name
-![sql](/assets/images/20180113PythonMySQL/sql2.avif)
+![phpMyAdmin database list with the create database field highlighted](/assets/images/20180113PythonMySQL/sql2.avif)
 
 Enter the table name
 
-![sql](/assets/images/20180113PythonMySQL/sql3.avif)
+![phpMyAdmin with the test database selected and ready to create a table](/assets/images/20180113PythonMySQL/sql3.avif)
 
 Configure the database table
-![sql](/assets/images/20180113PythonMySQL/sql4.avif)
+![phpMyAdmin create-table screen with the person table name and fields](/assets/images/20180113PythonMySQL/sql4.avif)
 
 After configuring, click Done on the right
 
@@ -137,7 +137,7 @@ How to test whether it succeeded
 
 Enter `python` in the shell
 
-![pythonshell](/assets/images/20180113PythonMySQL/pythonshell1.avif)
+![Python and SQL commands in the terminal](/assets/images/20180113PythonMySQL/pythonshell1.avif)
 
 Run
 
@@ -152,14 +152,14 @@ If there is no error, it's OK.
 #### Exporting and importing data with Navicat
 
 Please download this database visualization software yourself  
-![navicat](/assets/images/20180113PythonMySQL/navicat1.avif)
+![Logo of Navicat Premium database management tool](/assets/images/20180113PythonMySQL/navicat1.avif)
 
 
 After opening it, click New Connection in the upper left corner and select MySQL
-![navicat](/assets/images/20180113PythonMySQL/navicat2.avif)
+![The new connection menu in Navicat](/assets/images/20180113PythonMySQL/navicat2.avif)
 
 Then configure the database information
-![navicat](/assets/images/20180113PythonMySQL/navicat3.avif)
+![MySQL new connection settings dialog in Navicat](/assets/images/20180113PythonMySQL/navicat3.avif)
 
 The name here is the __database name__
 For `host`, use local; if it's remote, fill in the `ip` or `url`  
@@ -168,12 +168,12 @@ Enter `root` for both the account and password (in the earlier screenshot you ca
 
 Now connect to the database
 
-![navicat](/assets/images/20180113PythonMySQL/navicat4.avif)
+![Expanded database connections and table list in Navicat](/assets/images/20180113PythonMySQL/navicat4.avif)
 
 
 This image below shows
 
-![navicat](/assets/images/20180113PythonMySQL/navicat5.avif)
+![The export wizard menu in Navicat](/assets/images/20180113PythonMySQL/navicat5.avif)
 
 __Database export and import; of course you can also export and import data tables.__
 
@@ -275,7 +275,7 @@ Use the `cursor` connection instance we obtained to run `cursor.execute()` for `
 ![Pythoncode](/assets/images/20180113PythonMySQL/Pythoncode2.avif)
 
 Let's look at the result
-![sqlresult](/assets/images/20180113PythonMySQL/sqlresult.avif)
+![Table structure design view in Navicat](/assets/images/20180113PythonMySQL/sqlresult.avif)
 
 
 #### Updating Data

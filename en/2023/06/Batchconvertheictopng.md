@@ -23,9 +23,9 @@ Recently, the company held an activity that required us to organize our group's 
 ### Write a Script to Convert HEIC to PNG
 
 Let me first show the results before conversion
-![heic](/assets/images/20230607BatchConvertHEICtoPNG/heic.avif)  
+![HEIC file list in Finder dark mode](/assets/images/20230607BatchConvertHEICtoPNG/heic.avif)  
 The results after conversion
-![pngs](/assets/images/20230607BatchConvertHEICtoPNG/pngs.avif)
+![List of converted IMG_2xxx.png files](/assets/images/20230607BatchConvertHEICtoPNG/pngs.avif)
 
 Now let's write a script to implement it.
 

@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 

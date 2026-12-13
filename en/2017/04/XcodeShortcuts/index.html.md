@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![shortcuts](/assets/images/20170406XcodeShortcuts/cover.avif)
+![White Apple Magic Keyboard](/assets/images/20170406XcodeShortcuts/cover.avif)
 
 
 Preface
@@ -20,7 +20,7 @@ Preface
 Toggle the Left Panel
 --
 
-![Command](/assets/images/20170406XcodeShortcuts/Command0.avif)
+![Xcode navigator and compiler error in the terminal](/assets/images/20170406XcodeShortcuts/Command0.avif)
 
 > **command+0**=Show/Hide the left panel
 
@@ -34,7 +34,7 @@ Toggle the Right Panel
 Toggle the Debug Area
 --
 
-![Command Shift Y](/assets/images/20170406XcodeShortcuts/CommandShiftY.avif)
+![Swift compiler error output in the terminal](/assets/images/20170406XcodeShortcuts/CommandShiftY.avif)
 
 > **command+shift+y**=Show/Hide the debug area at the bottom
 

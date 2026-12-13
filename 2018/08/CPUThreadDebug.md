@@ -27,7 +27,7 @@ mermaid: false
 
 * build setting中开启符号表
 
-![enable Dysm](/assets/images/20180817CPUThreadDebug/enableDysm.avif)
+![项目中启用 dSYM 的配置界面](/assets/images/20180817CPUThreadDebug/enableDysm.avif)
 
 
 
@@ -71,20 +71,20 @@ for (int i = 0; i < count; i++) {
 
 然后看下控制台 过滤一下 ASLR我们log中的键入内容
 
-![consolo Debug](/assets/images/20180817CPUThreadDebug/consoloDebug.avif)
+![终端中的调试错误日志，红框标出关键行](/assets/images/20180817CPUThreadDebug/consoloDebug.avif)
 
 
 然后 点击 工程中的Product 
 
-![products](/assets/images/20180817CPUThreadDebug/products.avif)
+![Finder 中的 Products 目录，com_kwai_gif.app 被选中](/assets/images/20180817CPUThreadDebug/products.avif)
 
 右键 show in finder
 
-![product Dir](/assets/images/20180817CPUThreadDebug/productDir.avif)
+![Finder 中的 Debug symbols 文件列表](/assets/images/20180817CPUThreadDebug/productDir.avif)
 
 下一步骤 打开终端 cd 到这这个目录(可以打开终端 输入 cd 空格 拖拽那个文件夹)
 
-![dir Final](/assets/images/20180817CPUThreadDebug/dirFinal.avif)
+![Mac 终端中的工具目录列表](/assets/images/20180817CPUThreadDebug/dirFinal.avif)
 
 然后 `pwd`一下 看看
 
@@ -93,7 +93,7 @@ for (int i = 0; i < count; i++) {
 
 找到我们第一条首地址
 
-![importent](/assets/images/20180817CPUThreadDebug/importent.avif)
+![终端中的重要提示信息](/assets/images/20180817CPUThreadDebug/importent.avif)
 
 > 注意:__这一步非常重要 如果不好使,请重试几次.__
 
@@ -109,32 +109,32 @@ atos -arch arm64 -o com_kwai_gif.app.dSYM/Contents/Resources/DWARF/com_kwai_gif 
 
 首先在控制台顶部的面板点击
 
-![breakpoint](/assets/images/20180817CPUThreadDebug/breakpoint1.avif)
+![Xcode 调试工具栏，红框标出暂停按钮](/assets/images/20180817CPUThreadDebug/breakpoint1.avif)
 
 
 然后 在 consolo中输入 `bt` 
 
-![main](/assets/images/20180817CPUThreadDebug/main.avif)
+![终端中 LLDB 调试命令输出](/assets/images/20180817CPUThreadDebug/main.avif)
 
 
 
 如果看到 如下内容说明已经成功.
 
-![main Result](/assets/images/20180817CPUThreadDebug/mainResult.avif)
+![main 函数对应的汇编代码](/assets/images/20180817CPUThreadDebug/mainResult.avif)
 
 ## 4.真机运行 找出未知线程
 
 首先点击Xcode工程中的Profile运行`instruments`,我这里是运行工程之后 Xcode9.4可以无缝转换到`instruments`
 
-![instruments](/assets/images/20180817CPUThreadDebug/instruments0.avif)
+![Instruments 性能分析工具的 CPU 仪表盘（17%）](/assets/images/20180817CPUThreadDebug/instruments0.avif)
 
 我们找到相关线程 没有名称也不知道对象叫什么 就一个十六进制地址
 
-![instruments](/assets/images/20180817CPUThreadDebug/instruments2.avif)
+![Instruments 中的符号地址列表](/assets/images/20180817CPUThreadDebug/instruments2.avif)
 
 我们随便找个地址 在终端中输入 
 
-![instruments](/assets/images/20180817CPUThreadDebug/instruments3.avif)
+![崩溃日志中的 MGF_shutdown 地址信息](/assets/images/20180817CPUThreadDebug/instruments3.avif)
 
 
 好了 如果有问题 请删除product和符号表重新编译

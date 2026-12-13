@@ -17,7 +17,7 @@ This post carries strong personal sentiment; if you feel uncomfortable reading i
 
 ## The problem encountered in development
 
-![popup](/assets/images/20240819dispatchafterNSIntegermax/popup.avif)
+![Partial screenshot of a white rounded-corner popup](/assets/images/20240819dispatchafterNSIntegermax/popup.avif)
 
 Recently in development, a QA teammate filed a bug: the bubble on the home page's bottom tab flashed and disappeared instantly. After tracing through the code carefully, I found that the backend had issued `-1` in the configuration, and a client-side colleague replaced this `-1` with NSIntegerMax.
 
@@ -84,7 +84,7 @@ In Objective-C, there's no standard macro that directly represents the maximum n
 
 A day has 24 hours, each hour has 60 minutes, and each minute has 60 seconds. So the total number of seconds in a day can be calculated with the following formula:
 
-\[ \text{total seconds in a day} = 24 \times 60 \times 60 \]
+$$ \text{total seconds in a day} = 24 \times 60 \times 60 $$
 
 The total seconds in a day = 24 * 60 * 60
 
@@ -112,11 +112,11 @@ The number of days in a month and a year isn't fixed, because it depends on spec
 
 For a month, we usually use an average value for approximation. A month has about 30.44 days on average (taking into account the varying days in different months and the effect of leap years). Therefore, the total seconds in a month can be approximated as:
 
-\[ \text{total seconds in a month} \approx 30.44 \times 24 \times 60 \times 60 \]
+$$ \text{total seconds in a month} \approx 30.44 \times 24 \times 60 \times 60 $$
 
 The result is approximately:
 
-\[ 2,629,746 \text{ seconds} \]
+$$ 2,629,746 \text{ seconds} $$
 
 In Objective-C, you can define the seconds in a month like this:
 
@@ -129,9 +129,9 @@ In Objective-C, you can define the seconds in a month like this:
 For a year, we usually assume it has 365 days, except in leap years, when it has 366 days. Therefore, the total seconds in a year can be calculated as:
 
 - Non-leap year:
-  \[ \text{total seconds in a year} = 365 \times 24 \times 60 \times 60 \]
+  $$ \text{total seconds in a year} = 365 \times 24 \times 60 \times 60 $$
 - Leap year:
-  \[ \text{total seconds in a year} = 366 \times 24 \times 60 \times 60 \]
+  $$ \text{total seconds in a year} = 366 \times 24 \times 60 \times 60 $$
 
 Non-leap year:   
 Total seconds in a year = 365 × 24 × 60 × 60  

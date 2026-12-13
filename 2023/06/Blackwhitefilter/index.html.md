@@ -55,7 +55,7 @@ mermaid: false
 
 通过上述操作我们就轻松的实现了给一个UIImage 加黑白滤镜让它变成灰白色的效果,
 
-![Black White Filter](/assets/images/20230614BlackWhiteFilter/BlackWhiteFilter.avif)
+![两个灰色六边形图标](/assets/images/20230614BlackWhiteFilter/BlackWhiteFilter.avif)
 
 
 

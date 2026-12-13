@@ -99,7 +99,7 @@ mermaid: false
 
 干活的时候是这样的
 
-![New Years Day](/assets/images/20201231FinalSummary/NewYearsDay.avif)
+![咖啡店中的手冲咖啡](/assets/images/20201231FinalSummary/NewYearsDay.avif)
 
 最后元旦还算比较成功
 
@@ -110,8 +110,8 @@ mermaid: false
 ### 卖摩托车
 
 在北京工作这么多年我是一路换了N辆电动车,要么是电动车总坏,要么是充电比较费事.导致我最后下决心买一辆好的摩托车代步来缓解北漂生活的压抑感.  
-![motor](/assets/images/20201231FinalSummary/motor1.avif)  
-![motor](/assets/images/20201231FinalSummary/motor2.avif)  
+![白色五羊本田踏板摩托停在树下](/assets/images/20201231FinalSummary/motor1.avif)  
+![白蓝配色五羊本田踏板摩托停在路边](/assets/images/20201231FinalSummary/motor2.avif)  
 这辆摩托车是我买过最好的一辆没有之一,无奈只骑了3000多公里后卖了.因为老家不允许摩托车上路.没办法把它带回去.不过还好最后成交价没赔多少.自己也算对它有个交代.
 
 ### 离职结束北漂
@@ -136,7 +136,7 @@ mermaid: false
 
 沿着京哈高速, 开着我的战车,一路向祖国的东北方向.
 
-![route](/assets/images/20201231FinalSummary/route1.avif)
+![沿湖的绿色骑行路线地图](/assets/images/20201231FinalSummary/route1.avif)
 
 回家行程前段目的地是辽宁省沈阳市铁西区北大营附近的同学家,经过这一年的疫情防控,全国的小区控制比较严格,严禁外地人员流动,我出发前计划问好了小区可以进出,才动身出发. 辽宁省真的是风光无限.路过 绥中、兴城、塔山等服务区的时候 我记录下了这一路的美好记忆,最后在盘锦服务区休息时拍下了下面这张照片. 路过塔山服务区,那座双塔造型的建筑横跨京哈高速也许是这一路唯一一座地标吧!
 
@@ -144,7 +144,7 @@ mermaid: false
 
 回家行程后段路程需要从吉林方向绕行,走吉黑高速,舒兰、五常 然后回冰城哈尔滨. 中途路过 开源、铁岭服务区很好、服务区建设的很现代化,如果大家有自驾经过的话一定要到这两个服务区看一看.
 
-![route](/assets/images/20201231FinalSummary/route2.avif)
+![城市间的绿色骑行路线地图](/assets/images/20201231FinalSummary/route2.avif)
 
 这中途会路过美丽的长白山脚下**雾凇岛**,风景很好.以后有机会了一定自驾去仔细看看.
 
@@ -219,7 +219,7 @@ mermaid: false
 
 ![autobulb](/assets/images/20201231FinalSummary/autobulb.avif)
 
-![magotan](/assets/images/20201231FinalSummary/magotan1990.avif)
+![黑色迈腾车头停在雪地树林前，引擎盖覆落叶](/assets/images/20201231FinalSummary/magotan1990.avif)
 
 升级灯光绝对是出于不得已为之的操作,这辆战车虽然老旧一些,也陪我两次往返老家和北京.在长达6000+公里零事故的安全驾驶区间确实没有把我扔到路上我对此感到很欣慰.今年五一换了4只马牌轮胎,和一个mib 682E的车机,希望它未来照顾好这辆战车的主人.
 

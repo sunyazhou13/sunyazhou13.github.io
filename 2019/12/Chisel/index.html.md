@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![lldb](/assets/images/20191206Chisel/lldb1.avif)
+![LLDB 调试器窗口，显示 lldb 提示符](/assets/images/20191206Chisel/lldb1.avif)
 
 
 # 前言
@@ -53,7 +53,7 @@ open .lldbinit
 
 我贴一下我的添加方法.
 
-![lldb](/assets/images/20191206Chisel/lldb2.avif)
+![Xcode 中多面板调试视图](/assets/images/20191206Chisel/lldb2.avif)
 
 这是我用本地电脑安装完成之后的路径图
 

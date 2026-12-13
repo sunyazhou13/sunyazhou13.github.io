@@ -44,7 +44,7 @@ The only thing that gave me a little sense of accomplishment this year was build
 
 Since I set up the blog at the beginning of the year, I've published 45 posts so far.
 
-![blog](/assets/images/20171230FinalSummary/2017FinalSummaryBlog1.avif)
+![Screenshot of the 2017 blog post list showing the year of articles in three columns](/assets/images/20171230FinalSummary/2017FinalSummaryBlog1.avif)
 
 As my **About** page says, I don't set too high a bar for its quality — I just try to record technical and life lessons that are easy to forget. Even though readers may not pay much attention, I myself treasure them like a collection of prized possessions, because after all, this is a fortune. When I look back at this year-end summary a few years from now, I hope I can say I **didn't regret wasting my years, nor feel ashamed of doing nothing**.
 
@@ -385,7 +385,7 @@ Work is work — not much more to introduce.
 
 This year I bought two calligraphy brushes, spending about 200+ yuan.
 
-![Brush](/assets/images/20171230FinalSummary/Brush.avif)
+![A boxed redwood writing brush placed next to a keyboard](/assets/images/20171230FinalSummary/Brush.avif)
 
 
 But they work really well — a fine horse needs a fine saddle, a fine brush needs good felt.
@@ -394,7 +394,7 @@ But they work really well — a fine horse needs a fine saddle, a fine brush nee
 
 I was lucky to meet a calligraphy master at Baidu — my fellow hometown native `Pan Xu`. This guy from Suiling is truly good at everything: he writes code at lightning speed and has excellent calligraphy. He really impresses me, a Hailun native.
 
-![Linzexu](/assets/images/20171230FinalSummary/Linzexu.avif)
+![A Chinese calligraphy work written with a brush](/assets/images/20171230FinalSummary/Linzexu.avif)
 
 This is the memorial to the emperor that Lin Zexu wrote back then about destroying opium at Humen. It's my ultimate goal in learning calligraphy.
 
@@ -403,22 +403,14 @@ This is the memorial to the emperor that Lin Zexu wrote back then about destroyi
 ### Reading
 
 In literature, I've recorded all the books I read and listened to in 2017, and I recommend them to everyone.
+The Despicable Saint: Cao Cao*, all parts 1–10 listened to
 
+![Book set cover of The Vulgar Sage Cao Cao](/assets/images/20171230FinalSummary/Novel1.avif)The Unity of Knowledge and Action: Wang Yangming*
 
-* *The Despicable Saint: Cao Cao*, all parts 1–10 listened to
+![Book cover of Knowledge and Action Are One: Wang Yangming](/assets/images/20171230FinalSummary/Novel2.avif)Prime Minister of the Qing Dynasty* — Chen Tingjing   
+![Audiobook cover of The Great Qing Chancellor](/assets/images/20171230FinalSummary/Novel3.avif)The Last Eighteen Years of the Late Qing*, parts 1–3
 
-![Novel](/assets/images/20171230FinalSummary/Novel1.avif)
-
-* *The Unity of Knowledge and Action: Wang Yangming*
-
-![Novel](/assets/images/20171230FinalSummary/Novel2.avif)
-
-* *Prime Minister of the Qing Dynasty* — Chen Tingjing   
-![Novel](/assets/images/20171230FinalSummary/Novel3.avif)
-
-* *The Last Eighteen Years of the Late Qing*, parts 1–3
-
-![Novel](/assets/images/20171230FinalSummary/Novel4.avif)
+![Four-volume book set cover of The Last Eighteen Years of the Late Qing](/assets/images/20171230FinalSummary/Novel4.avif)
 
 * *Learn AV Foundation*
 
@@ -481,7 +473,7 @@ This is the thing I think was most worth doing in 2017 — I finally got my driv
 
 
 Here's a photo of Haidian Driving School.   
-![Driving Licence](/assets/images/20171230FinalSummary/DrivingLicence.avif)
+![The author standing in front of an old Lada car](/assets/images/20171230FinalSummary/DrivingLicence.avif)
 
 Let me share my thoughts on getting the license.
 

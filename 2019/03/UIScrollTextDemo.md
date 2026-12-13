@@ -11,14 +11,14 @@ mermaid: false
 ---
 
 
-![CA Gradient Cover](/assets/images/20190321UIScrollTextDemo/CAGradientCover.avif)
+![渐变坐标系示意图，标注起点与终点坐标](/assets/images/20190321UIScrollTextDemo/CAGradientCover.avif)
 
 # 前言
 
 很久没更新博客了(家里事情比较多时间太紧迫加上工作时间有限),今天给大家带来的是抖音得滚动字幕,也就是音乐专辑的专辑名称 废话不多说上图
 
 抖音如下  
-![scrolltextdemo](/assets/images/20190321UIScrollTextDemo/scrolltextdemo0.avif)
+![短视频 App 中「拍到起风的瞬间」配文界面](/assets/images/20190321UIScrollTextDemo/scrolltextdemo0.avif)
 
 系统的滚动字幕如下
 

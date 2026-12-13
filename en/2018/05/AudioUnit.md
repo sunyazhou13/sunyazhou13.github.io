@@ -28,7 +28,7 @@ Today I'll take you through an in-depth understanding and study of these audio e
 Voice changing generally happens between one end that captures/records audio and the other end that plays it. Ignoring the transcoding in between, you change the voice by adjusting the corresponding audio parameters in the middle of the input/output pipeline.
 
 The following image shows the workflow of AVAudioSession
-![ASPG Intro](/assets/images/20180507AudioUnit/ASPGIntro.avif)
+![Audio Session architecture diagram with inputs, apps and outputs](/assets/images/20180507AudioUnit/ASPGIntro.avif)
 
 There are many commonly used voice changing solutions:
 
@@ -49,7 +49,7 @@ Here we choose the audio processing unit `Audio Unit` provided by iOS AVFoundati
 
 The image below shows the KX driver connection diagram on the Windows platform 
 
-![kx](/assets/images/20180507AudioUnit/kx.avif)
+![Audio Unit component connection graph](/assets/images/20180507AudioUnit/kx.avif)
 
 ## AudioUnit Introduction
 

@@ -28,9 +28,9 @@ mermaid: false
 修改scheme切换启动语言
 --
 
-![图1](/assets/images/20170217iOSInternationalizationLanguageSkills/AppleLanguages1.avif)
+![Xcode 项目 Localizations 本地化配置界面](/assets/images/20170217iOSInternationalizationLanguageSkills/AppleLanguages1.avif)
 
-![图2](/assets/images/20170217iOSInternationalizationLanguageSkills/AppleLanguages2.avif)
+![Xcode 的 App Information 与 Localizations 设置](/assets/images/20170217iOSInternationalizationLanguageSkills/AppleLanguages2.avif)
 
 > `-AppleLanguages (zh-Hans)` 代表简体中文  
 > `-AppleLanguages (zh-Hant)` 代表繁体中文  

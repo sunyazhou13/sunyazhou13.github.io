@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![lldb](/assets/images/20191206Chisel/lldb1.avif)
+![LLDB debugger window showing the lldb prompt](/assets/images/20191206Chisel/lldb1.avif)
 
 
 # Preface
@@ -53,7 +53,7 @@ After creating it, put the script command in. I won't show the official way here
 
 Let me show my approach.
 
-![lldb](/assets/images/20191206Chisel/lldb2.avif)
+![Multi-pane debugging view in Xcode](/assets/images/20191206Chisel/lldb2.avif)
 
 This is the path diagram after I installed it on my local machine.
 

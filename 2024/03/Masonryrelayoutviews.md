@@ -19,7 +19,7 @@ mermaid: false
 ## 背景介绍
 
 
-![Masonry Relayout](/assets/images/20240322MasonryRelayoutViews/MasonryRelayout.avif)
+![灵动岛样式的黑色胶囊与青色区域](/assets/images/20240322MasonryRelayoutViews/MasonryRelayout.avif)
 
 在开发过程中,经常遇到某些入口的出现和消失不是按照指定的时序发生,比如 上面这三个入口,出现的时机不区分先后,但是出现的顺序是固定的, 这里就存在一些很不好处理的问题, 比如A视图出现 依赖B视图的位置,如果B不在那要继续向上或者向下依赖. 
 

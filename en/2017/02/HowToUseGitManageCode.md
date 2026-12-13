@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![guide](/assets/images/20170209HowToUseGitManageCode/guide.avif)
+![Cheat sheet of common Git commands in a color-coded table](/assets/images/20170209HowToUseGitManageCode/guide.avif)
 
 
 # Globally Configure Git

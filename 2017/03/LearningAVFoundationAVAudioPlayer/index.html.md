@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![AVAudioPlayer](/assets/images/20170317LearningAVFoundationAVAudioPlayer/cover.avif)
+![木质底座上的黑胶唱机](/assets/images/20170317LearningAVFoundationAVAudioPlayer/cover.avif)
 
 开篇
 --
@@ -74,8 +74,6 @@ mermaid: false
 * 协调你的app的音频播放和系统以及其他app行为（例如有电话时需要打断，电话结束时需要恢复，按下静音按钮时是否歌曲也要静音等）
 
 ![aspg intro](https://developer.apple.com/library/content/documentation/Audio/Conceptual/AudioSessionProgrammingGuide/Art/aspg_intro_2x.png)
-
-*注：AVAudioSession iOS6以后使用 以前叫AudioSession*
 
 如何使用`AVAudioPlayer`
 --
@@ -453,7 +451,7 @@ typedef NS_ENUM(NSUInteger, AVAudioSessionRouteChangeReason)
 
 下面我介绍一些好玩的
 
-![demo](/assets/images/20170317LearningAVFoundationAVAudioPlayer/demo.avif)
+![iPhone 音乐播放器 App 播放界面截图](/assets/images/20170317LearningAVFoundationAVAudioPlayer/demo.avif)
 
 前面说的一些后台设置信息显示的内容就是上图所示 在锁屏的时候显示
 

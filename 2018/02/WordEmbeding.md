@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![wordembeding](/assets/images/20180204WordEmbeding/wordembeding.avif)
+![word2vec 词向量关系图（深色背景）](/assets/images/20180204WordEmbeding/wordembeding.avif)
 
 # 前言
 

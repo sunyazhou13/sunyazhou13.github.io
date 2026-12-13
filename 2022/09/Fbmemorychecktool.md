@@ -93,11 +93,11 @@ NSLog(@"%@", retainCycles);
 
 ## 如何使用
 
-![retain Cycle](/assets/images/20220916FBMemoryCheckTool/retainCycle1.avif)
+![Facebook 开源项目列表页面](/assets/images/20220916FBMemoryCheckTool/retainCycle1.avif)
 
 示例场景分析
 
-![retain Cycle](/assets/images/20220916FBMemoryCheckTool/retainCycle2.avif)
+![LLDB 中 target 到 timer 的引用链调试](/assets/images/20220916FBMemoryCheckTool/retainCycle2.avif)
 
 示例代码
 

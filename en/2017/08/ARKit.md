@@ -871,7 +871,7 @@ typedef NS_ENUM(NSInteger, ARTrackingStateReason) {
 
 #### Capturing Planes with ARKit
 
-![Plane Detective](/assets/images/20170830ARKit/PlaneDetective.avif)
+![A mug with the Git logo resting on paper](/assets/images/20170830ARKit/PlaneDetective.avif)
 
 [Plane detection demo](https://github.com/sunyazhou13/ARDemos/blob/master/ARDemoPlaneDetective.zip)
 

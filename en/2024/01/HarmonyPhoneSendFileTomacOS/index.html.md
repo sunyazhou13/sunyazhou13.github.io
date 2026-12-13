@@ -125,7 +125,7 @@ Output:
 FileTransfer finish, Size:1823388, File count = 1, time:140ms rate:13024.20kB/s
 ```
 
-![file](/assets/images/20240116HarmonyPhoneSendFileTomacOS/file.avif)
+![VLC media file list in macOS Finder](/assets/images/20240116HarmonyPhoneSendFileTomacOS/file.avif)
 
 Through the above steps, we've transferred the corresponding file from the Huawei HarmonyOS phone to our macOS.
 

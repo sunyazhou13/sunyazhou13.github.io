@@ -65,9 +65,7 @@ eigenGeometry.cpp:5:10: fatal error: 'Eigen/Core' file not found
 
 原因很简单：**这条命令没带任何 `-I`**。`#include <Eigen/Core>` 让编译器去默认搜索路径里找 `Eigen/Core`，而 `/opt/homebrew/opt/eigen@3/include/eigen3` 不在默认路径里。Linux 上能过，是因为很多发行版会把 `/usr/include` 当默认路径，而 Eigen 恰好被 `libeigen3-dev` 放在 `/usr/include/eigen3`——**它其实也需要 `-I`**，只是书上用 CMake，路径已经在 `CMakeLists.txt` 里写好了，你没察觉而已。
 
-### 3. 三种解决方式，按需选
-
-**方式一，单次加 `-I`**，最直接：
+### 3. 三种解决方式，按需选方式一，单次加 `-I`**，最直接：
 
 ```bash
 c++ -I/opt/homebrew/opt/eigen@3/include/eigen3 eigenGeometry.cpp -o eigenGeometry

@@ -13,7 +13,7 @@ mermaid: false
 
 # Preface
 
-![beacon](/assets/images/20180902Beacon/beacon.avif)
+![A white lighthouse at sunset by the sea](/assets/images/20180902Beacon/beacon.avif)
 
 
 The Netherlands is known as the "wagoner of the seas". The story told today is a love story related to the wagoner of the seas, but it belongs to the East, to China.

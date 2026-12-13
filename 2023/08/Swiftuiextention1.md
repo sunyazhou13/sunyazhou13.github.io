@@ -17,7 +17,7 @@ mermaid: false
 
 # 问题
 
-![Widgeti OS](/assets/images/20230802swiftuiextention1/WidgetiOS17.avif)
+![iPhone 锁定屏幕小组件编辑界面，提示补偿重力](/assets/images/20230802swiftuiextention1/WidgetiOS17.avif)
 
 最近在开发iOS17上的小组件使用SwiftUI框架,第一次进行工程化遇到一个 api可用性检测问题
 

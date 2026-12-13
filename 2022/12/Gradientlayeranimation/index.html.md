@@ -18,7 +18,7 @@ mermaid: false
 
 先上成品看看效果
 
-![final](/assets/images/20221207RadialGradientlayer/final.avif)
+![淡紫色径向渐变矩形色块](/assets/images/20221207RadialGradientlayer/final.avif)
 
 # 深入CAGradientLayer 
 
@@ -143,7 +143,7 @@ gradientLayer.colors =
 ```
 
 下图是演示关键渐变的位置设置
-![locations](/assets/images/20221207RadialGradientlayer/locations.avif)  
+![彩虹渐变色带](/assets/images/20221207RadialGradientlayer/locations.avif)  
 
 位置设置代码如下
 
@@ -215,7 +215,7 @@ gradientLayer.endPoint = CGPoint(x: 0, y: 0.75)
 
 > 锥形渐变仅支持`@available(iOS 12.0, *)`
 
-![conic](/assets/images/20221207RadialGradientlayer/conic.avif)
+![锥形渐变色环图，标注起点与终点](/assets/images/20221207RadialGradientlayer/conic.avif)
 
 注意观察开始点和结束点位置
 
@@ -358,7 +358,7 @@ self.backgroundView.layer.masksToBounds = true //超出屏幕截掉
 
 下面看下做完的效果
 
-![final](/assets/images/20221207RadialGradientlayer/final.avif)
+![淡紫色径向渐变矩形色块](/assets/images/20221207RadialGradientlayer/final.avif)
 
 ## 总结
 

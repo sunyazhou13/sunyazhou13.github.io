@@ -38,7 +38,7 @@ For example, in a controller, I want to indicate that setting a URL can be done 
 
 This way, calling it shows a warning directly, telling you that passing a URL via this method is deprecated.
 
-![code](/assets/images/20170616HowToDeprecatedAMothodInObjC/code.avif)
+![Objective-C code marking a method as deprecated](/assets/images/20170616HowToDeprecatedAMothodInObjC/code.avif)
 
 
 

@@ -71,15 +71,15 @@ read_dir $1
 
 Place this script in the `/assets/images` directory and run it.
 
-![webp](/assets/images/20230205WebpEnhancement/webp1.avif)
+![File name list in the Xcode project navigator](/assets/images/20230205WebpEnhancement/webp1.avif)
 
 The remaining work is to find all the post markdown articles and uniformly change the image suffixes.
 
-![webp](/assets/images/20230205WebpEnhancement/webp2.avif)
+![Long list of WebP conversion files and logs](/assets/images/20230205WebpEnhancement/webp2.avif)
 
 Then use SourceTree to review the changes and make sure nothing was changed incorrectly. This process is fast — although there are many, image suffix changes are simple and easy to identify.
 
-![webp](/assets/images/20230205WebpEnhancement/webp3.avif)
+![Swift code diff in a code editor](/assets/images/20230205WebpEnhancement/webp3.avif)
 
 Finally, build the blog and deploy to remote.
 

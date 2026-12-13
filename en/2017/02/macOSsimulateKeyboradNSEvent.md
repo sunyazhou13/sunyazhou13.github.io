@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![Cover](/assets/images/20170222macOSsimulateKeyboradNSEvent/Cover.avif)
+![Space gray MacBook Pro with an orange wallpaper on screen](/assets/images/20170222macOSsimulateKeyboradNSEvent/Cover.avif)
 
 
 

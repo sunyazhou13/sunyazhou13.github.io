@@ -18,7 +18,7 @@ First post of the new year. Let me record the tools I've found most useful.
 
 Whenever there's no internet access, or when I get a new Mac, there's no screenshot software installed, so I had to use the built-in screenshot feature of QQ or WeChat. That forced me to install these two apps. With Snipaste, say goodbye to that.
 
-![snipaste](/assets/images/20190215Tools/snipaste.avif)
+![Feature page of the Snipaste screenshot and pinning tool](/assets/images/20190215Tools/snipaste.avif)
 
 Snipaste is a small but powerful screenshot tool. You can directly blur, annotate, and share screenshots without having to save them to disk first.
 
@@ -30,7 +30,7 @@ To use it, hold down `Fn`+`F1` and the screenshot UI appears. Give it a try.
 
 CheatSheet quickly brings up the keyboard shortcuts supported by the current app. Just press and hold the command key. Simple and practical.
 
-![Cheat Sheet](/assets/images/20190215Tools/CheatSheet.avif)
+![Alfred Cheat Sheet workflow reference interface](/assets/images/20190215Tools/CheatSheet.avif)
 
 > Before using it, you must grant it access permission in Privacy & Security settings. There are image prompts — just follow them.
 
@@ -40,7 +40,7 @@ CheatSheet quickly brings up the keyboard shortcuts supported by the current app
 
 An alternative to Thunder (Xunlei). It supports BT downloads. When you encounter resources Thunder can't download, give Folx a try — the free version covers the basic needs.
 
-![Folx](/assets/images/20190215Tools/Folx.avif)
+![Folx download manager listing several mp4 tasks](/assets/images/20190215Tools/Folx.avif)
 
 As a programmer who once "moved bricks" at Baidu Netdisk, I had to be really good at the most basic business of file upload and download. Back then, Thunder intended to invite me to an interview, but I declined — mainly because the company was too far from where I lived. And from its download throttling strategy, I don't think Thunder is sufficient to drive the internet forward. Third-party tools like Folx have completely replaced Thunder for me.
 
@@ -50,7 +50,7 @@ As a programmer who once "moved bricks" at Baidu Netdisk, I had to be really goo
 
 IINA is widely considered the most powerful video player on Mac. Clean, ad-free, and feature-rich, it even supports online subtitles. Worth a try.
 
-![IINA](/assets/images/20190215Tools/IINA.avif)
+![IINA player showing a video with Korean subtitles](/assets/images/20190215Tools/IINA.avif)
 
 Works well for all kinds of use.
 
@@ -60,7 +60,7 @@ Works well for all kinds of use.
 
 Mactracker provides all the information on Apple's full product lineup, including performance specs, prices, and more. You can search, and there's also a chronological release timeline, making it convenient to browse. This app also has an iOS version.
 
-![Mactracker](/assets/images/20190215Tools/Mactracker.avif)
+![iPhone details in the Mac info tool Mactracker](/assets/images/20190215Tools/Mactracker.avif)
 
 As an iOS developer, I think not staying up to date on the fruit company's various products is a sign of being unproactive at work. This app lets you check all of Apple's currently released models and other info in real time.
 
@@ -70,7 +70,7 @@ As an iOS developer, I think not staying up to date on the fruit company's vario
 
 PhotoBulk can batch-process images, such as adding watermarks in bulk. Once you've set the watermark content, size, and position, you can generate watermarked images in one click. Very convenient.
 
-![Photo Bulk](/assets/images/20190215Tools/PhotoBulk.avif)
+![Find and replace settings in a text editor](/assets/images/20190215Tools/PhotoBulk.avif)
 
 [Download (paid software)](https://itunes.apple.com/cn/app/photobulk-watermark-in-batch/id537211143?mt=12)
 
@@ -78,7 +78,7 @@ PhotoBulk can batch-process images, such as adding watermarks in bulk. Once you'
 
 Mac's support for archive formats is lacking — it only supports zip. The Unarchiver fills this gap: it supports common formats like zip, rar, and 7z, and can handle compression and decompression.
 
-![The Unarchiver](/assets/images/20190215Tools/TheUnarchiver.avif)
+![File type association settings in The Unarchiver](/assets/images/20190215Tools/TheUnarchiver.avif)
 
 [Download](https://itunes.apple.com/cn/app/the-unarchiver/id425424353?mt=12)
 
@@ -86,7 +86,7 @@ Mac's support for archive formats is lacking — it only supports zip. The Unarc
 
 A file management app from Smartisan Technology for managing Android phone content on a Mac. It's powerful, supporting file transfer between devices and categorized management.
 
-![Hand Shaker](/assets/images/20190215Tools/HandShaker.avif)
+![File manager for an Android device in HandShaker](/assets/images/20190215Tools/HandShaker.avif)
 
 [Download](https://www.smartisan.com/apps/#/handshaker)
 
@@ -94,7 +94,7 @@ A file management app from Smartisan Technology for managing Android phone conte
 
 The most powerful GIF tool on Mac. It converts videos to GIF and lets you set the dimensions, file size, and start/end points. It used to be paid software but is now free.
 
-![GIF Brewery](/assets/images/20190215Tools/GIFBrewery3.avif)
+![GIF Brewery interface for converting video to GIF](/assets/images/20190215Tools/GIFBrewery3.avif)
 
 > This is a great tool. When writing blog posts, I often record .mov clips and convert them to GIFs for illustrations.
 
@@ -104,7 +104,7 @@ Download
 
 Background Music's function is very simple: it controls the volume of different apps separately on a MacBook, just like on Android phones and Windows PCs.
 
-![Background Music](/assets/images/20190215Tools/BackgroundMusic.avif)
+![Sound output device menu on macOS](/assets/images/20190215Tools/BackgroundMusic.avif)
 
 I often use enterprise IM, and the chat app's notifications are often too loud, hurting the experience. I never expected there to be such a finely tuned app specifically solving this pain point.
 
@@ -114,7 +114,7 @@ I often use enterprise IM, and the chat app's notifications are often too loud, 
 
 A third-party NetEase Cloud Music player with a redesigned interface. If you like it, give it a try.
 
-![iease Music](/assets/images/20190215Tools/ieaseMusic.avif)
+![Imagine Dragons band page in a music app](/assets/images/20190215Tools/ieaseMusic.avif)
 
 This third-party one is too flashy and not practical. Better not to install it.
 

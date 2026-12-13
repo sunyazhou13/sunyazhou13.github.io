@@ -42,7 +42,7 @@ iOS10 引入了一种新的、产生触觉反馈的方式， 帮助用户认识�
 
 > 下图开启 声音与触感
 > 手机 -- 设置 -- 声音与触感 -- 系统触感反馈(打开)
-> ![setting](/assets/images/20180813TapticEngineFeedback/setting.avif)
+> ![iOS 设置的声音与触感页面，多个开关开启](/assets/images/20180813TapticEngineFeedback/setting.avif)
  
 
 ### 调用相关振动代码实现振动功能

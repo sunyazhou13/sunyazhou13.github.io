@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![UT Is](/assets/images/20210221UTIsOfficalFileExtensionName/UTIs.avif)
+![UTI configuration for public.unix-executable in macOS settings](/assets/images/20210221UTIsOfficalFileExtensionName/UTIs.avif)
 
 # Preface
 

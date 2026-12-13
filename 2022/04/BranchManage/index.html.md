@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![git](/assets/images/20220414BranchManage/git.avif)
+![Git logo：橙色图标与 git 字样](/assets/images/20220414BranchManage/git.avif)
 
 # 前言
 

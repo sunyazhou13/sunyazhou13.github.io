@@ -332,7 +332,7 @@ int CFRunLoopRunSpecific(runloop, modeName, seconds, stopAfterHandle) {
 
 From the code above, you can see that the core of `RunLoop` is based on `mach port`. The function it calls when entering sleep is `mach_msg()`. To explain this logic, let me briefly introduce the system architecture of `OSX/iOS`.
 
-![Run Loop](/assets/images/20180402RunLoop/RunLoop3.avif)
+![iOS system layers: application, application framework, core framework and Darwin](/assets/images/20180402RunLoop/RunLoop3.avif)
 
 Apple officially divides the entire system into roughly the 4 layers above:
 The application layer includes the graphical apps that users interact with, such as `Spotlight`, `Aqua`, `SpringBoard`, etc.
@@ -342,7 +342,7 @@ The core framework layer includes various core frameworks, `OpenGL`, and other c
 
 __Let's take a deeper look at the core architecture of Darwin:__
 
-![Run Loop](/assets/images/20180402RunLoop/RunLoop4.avif)
+![Darwin architecture: libSystem, kernel, BSD, Mach and hardware](/assets/images/20180402RunLoop/RunLoop4.avif)
 
 Among them, the three components above the hardware layer — `Mach`, `BSD`, and `IOKit` (plus some content not marked above) — together form the `XNU` kernel.
 The inner ring of the `XNU` kernel is called `Mach`. As a microkernel, it only provides a very small number of basic services such as processor scheduling and `IPC` (inter-process communication).  
@@ -384,7 +384,7 @@ mach_msg_return_t mach_msg(
 
 To implement message sending and receiving, the `mach_msg()` function actually calls a `Mach` trap, i.e. the function `mach_msg_trap()`. The concept of a trap in `Mach` is equivalent to a system call. When you call `mach_msg_trap()` in user space, it triggers the trap mechanism and switches to kernel space; in kernel space, the kernel's `mach_msg()` function does the actual work, as shown below:
 
-![Run Loop](/assets/images/20180402RunLoop/RunLoop5.avif)
+![Diagram of system calls between user space and kernel space](/assets/images/20180402RunLoop/RunLoop5.avif)
 
 These concepts can be referenced on Wikipedia: [System_call](http://en.wikipedia.org/wiki/System_call), [Trap_(computing)](http://en.wikipedia.org/wiki/Trap_(computing)).
 

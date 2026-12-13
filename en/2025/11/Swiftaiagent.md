@@ -16,7 +16,7 @@ This post carries strong personal opinions; if reading it makes you uncomfortabl
 
 # Demystifying AI Coding Agents: Build Your Own Agent with Swift
 
-![Hero Image](/assets/images/20251117SwiftAIAgent/hero.avif)
+![Swift robot mascot holding a Swift agentic sign](/assets/images/20251117SwiftAIAgent/hero.avif)
 
 ## A Magic Trick That Isn't Magic
 

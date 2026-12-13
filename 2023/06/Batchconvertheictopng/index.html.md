@@ -23,9 +23,9 @@ mermaid: false
 ### 编写脚本HECI转PNG
 
 先看下之前的效果
-![heic](/assets/images/20230607BatchConvertHEICtoPNG/heic.avif)  
+![macOS 访达中深色模式下的 HEIC 文件列表](/assets/images/20230607BatchConvertHEICtoPNG/heic.avif)  
 转换完成后的效果
-![pngs](/assets/images/20230607BatchConvertHEICtoPNG/pngs.avif)
+![转换后生成的 IMG_2xxx.png 文件列表](/assets/images/20230607BatchConvertHEICtoPNG/pngs.avif)
 
 下面来编写脚本实现
 

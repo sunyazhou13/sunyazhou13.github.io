@@ -901,7 +901,7 @@ Description: 从被拖到屏幕外的悬浮工具条说起：用 visibleFrame �
 
 ---
 
-![动图演示](/assets/images/20261110KeepFloatingViewInsideScreen/dragdemo.avif)
+![macOS 桌面壁纸：黄昏时的桥梁与城市](/assets/images/20261110KeepFloatingViewInsideScreen/dragdemo.avif)
 
 前阵子写了个 macOS 的悬浮工具条：无边框 `NSPanel`，贴着屏幕底部一排画笔按钮，随时能拖到顺手的位置。真机跑了一圈，收到第一条缺陷：
 
@@ -1159,7 +1159,7 @@ Description: macOS 剪贴板工具里的卡片悬停倾斜效果。从 m34 与�
 
 # SwiftUI 3D 悬停卡片m34动效实现
 
-![效果演示](/assets/images/20261031M34PerspectiveAndAppleTvFocusEffect/m34.avif)
+![Chrome 地址栏输入 www.sunyazhou.com，共26个字符](/assets/images/20261031M34PerspectiveAndAppleTvFocusEffect/m34.avif)
 
 # 前言
 
@@ -1703,9 +1703,7 @@ eigenGeometry.cpp:5:10: fatal error: 'Eigen/Core' file not found
 
 原因很简单：**这条命令没带任何 `-I`**。`#include <Eigen/Core>` 让编译器去默认搜索路径里找 `Eigen/Core`，而 `/opt/homebrew/opt/eigen@3/include/eigen3` 不在默认路径里。Linux 上能过，是因为很多发行版会把 `/usr/include` 当默认路径，而 Eigen 恰好被 `libeigen3-dev` 放在 `/usr/include/eigen3`——**它其实也需要 `-I`**，只是书上用 CMake，路径已经在 `CMakeLists.txt` 里写好了，你没察觉而已。
 
-### 3. 三种解决方式，按需选
-
-**方式一，单次加 `-I`**，最直接：
+### 3. 三种解决方式，按需选方式一，单次加 `-I`**，最直接：
 
 ```bash
 c++ -I/opt/homebrew/opt/eigen@3/include/eigen3 eigenGeometry.cpp -o eigenGeometry
@@ -2771,8 +2769,6 @@ Published At: 2026-09-18 08:00:00 +0000
 
 ![iPhoneDuo](/assets/images/20260918AdaptingAppsToiPhoneDUOIniOS27/cover.avif)
 
-*图中 1–6 即下文逐项整理的六个 API：蓝色为布局类接口，橙色为硬件类接口。*
-
 
 一句话概括：**一块能折的屏、一个能读角度的铰链、两颗前置摄像头，外加 iOS 第一次允许同一个 App 开两个窗口。**
 
@@ -3269,7 +3265,7 @@ Published At: 2026-08-27 23:11:00 +0000
 
 # 用本地大模型离线翻译博客：Ollama + Qwen2.5 实战
 
-![cover](/assets/images/20260828LocalLLMMarkdownTranslator/cover.avif)
+![本地 LLM Markdown 翻译器配图：用 Ollama 翻译博客，完全免费断网可用](/assets/images/20260828LocalLLMMarkdownTranslator/cover.avif)
 
 # 前言
 
@@ -4039,7 +4035,7 @@ Published At: 2026-08-22 06:24:00 +0000
 
 # Jekyll-compose完全指南:你可能不知道的七个命令
 
-![cover](/assets/images/20260822Jekyllcomposecompleteguide/cover.avif)
+![Jekyll compose 指南配图：文档、日历与折线图流程](/assets/images/20260822Jekyllcomposecompleteguide/cover.avif)
 
 # 前言
 
@@ -4187,7 +4183,7 @@ Published At: 2026-08-22 06:06:00 +0000
 
 # Jekyll博客支持类Hexo的文章模板与多语言创建
 
-![cover](/assets/images/20260822Jekyllpostscaffoldmultilang/cover.avif)
+![多语言博客脚手架配图：文档与地球图标](/assets/images/20260822Jekyllpostscaffoldmultilang/cover.avif)
 
 # 前言
 
@@ -5685,7 +5681,7 @@ Published At: 2026-07-03 02:45:00 +0000
 
 # 跨平台桌面框架选型深度对比：一个 iOS 开发者的 Qt6 之旅
 
-![banner](/assets/images/20260703CrossPlatformDesktopFrameworkComparison/banner.avif)
+![跨桌面框架对比文章封面：三台显示器与大脑神经网络](/assets/images/20260703CrossPlatformDesktopFrameworkComparison/banner.avif)
 
 # 前言
 
@@ -9619,7 +9615,7 @@ Published At: 2025-12-31 01:00:00 +0000
 
 # 2025年终总结
 
-![banner](/assets/images/20251231FinalSummary/banner.avif)
+![现代小区住宅楼入口，玻璃门与门禁](/assets/images/20251231FinalSummary/banner.avif)
 
 
 # 前言
@@ -9695,9 +9691,9 @@ Published At: 2025-12-31 01:00:00 +0000
 今年学习小有所成,使用AI辅助的形式完成了一本英文技术书的全文阅读,我翻译一遍然后找AI翻译一遍,而且地铁上的80%的时间都在学习, 这种习惯已经成为了我生活中的一部分, 英语能力也有了一层质的提升.并且在学习完这本英文书后又学习了两篇技术论文.
 
 * 《设计模式之美》
-	* ![Design Pattern](/assets/images/20251231FinalSummary/DesignPattern.avif)
+	* ![极客时间「设计模式之美」课程页](/assets/images/20251231FinalSummary/DesignPattern.avif)
 * 《快手 · 移动端音视频开发实战》
-	* ![AV Dev](/assets/images/20251231FinalSummary/AVDev.avif)
+	* ![极客时间「快手·移动端音视频开发实战」课程页](/assets/images/20251231FinalSummary/AVDev.avif)
 * 《线性代数》2025年学习 9%
 	* ![Linear Algebra](/assets/images/20251231FinalSummary/LinearAlgebra.avif)
 * 《Metal.by.Tutorials.4th.2023.12》
@@ -9810,7 +9806,7 @@ B站上找的学习课程,因为要学习写着色器.需要控制骨骼动画�
 
 就在年末这几天 乔氏发布了 乔氏紫罗兰球台-乔氏Q5. 18800¥. 距离我开球房的梦想又近了一步.
 
-![joyq](/assets/images/20251231FinalSummary/joyq5.avif)
+![JOY台球厅内紫色装饰的台球桌](/assets/images/20251231FinalSummary/joyq5.avif)
 
 以前乔氏银腿都是 28800起步,现在如果买了这个球台成本瞬间减少 35%.这一年看了很多台球比赛,身边缺少一起玩球的伙伴, 我还依然坚持着爱好,爱好嘛必然也要转成消费.
 
@@ -9837,8 +9833,8 @@ B站上找的学习课程,因为要学习写着色器.需要控制骨骼动画�
 到了这个环节必须上硬菜
 
 * 标致姜戈 4gen 带仪表导航 踏板150摩托车
-	![django](/assets/images/20251231FinalSummary/django1.avif)  
-	![django](/assets/images/20251231FinalSummary/django2.avif)  
+	![白蓝配色本田踏板摩托车停在路边](/assets/images/20251231FinalSummary/django1.avif)  
+	![白蓝配色本田踏板摩托车的另一角度](/assets/images/20251231FinalSummary/django2.avif)  
 > 摩托车上班必备,第4代姜戈150采用无钥匙进入,液晶仪表,摩托车投屏也是不错的,外观和实用性是我强烈推荐的  
 * Mac  mini  M4
 	![macminim](/assets/images/20251231FinalSummary/macminim4.avif)
@@ -9846,7 +9842,7 @@ B站上找的学习课程,因为要学习写着色器.需要控制骨骼动画�
 * DGX spark 
 	![dgxspark](/assets/images/20251231FinalSummary/dgxspark0.avif)
 	![dgxspark](/assets/images/20251231FinalSummary/dgxspark1.avif)
-	![dgxspark](/assets/images/20251231FinalSummary/dgxspark2.avif)
+	![拆开的 NVIDIA DGX Spark 主板与芯片](/assets/images/20251231FinalSummary/dgxspark2.avif)
 > 这个是AI超级计算机,2025年AI最火爆, 未来AI电脑 一定会走向千家万户进入寻常百姓家,就是它的价格现在得到3w. 一个就能满血版deepseek直接运行.
 * Jetson AGX Thor
 	![Jetson Thor](/assets/images/20251231FinalSummary/JetsonThor.avif)
@@ -9878,7 +9874,7 @@ Published At: 2025-11-17 05:09:00 +0000
 
 # 揭秘 AI 编码代理：用 Swift 构建你自己的代理
 
-![Hero Image](/assets/images/20251117SwiftAIAgent/hero.avif)
+![Swift 机器人吉祥物手举 Swift agentic 标牌](/assets/images/20251117SwiftAIAgent/hero.avif)
 
 ## 并非魔法的魔术
 
@@ -10550,7 +10546,7 @@ UIBezierPath* bezierPath = [UIBezierPath bezierPath];
 ```
 
 在上面的代码中，UIBezierPath 从 (77.5, 36.5) 开始，并使用 <code>addCurveToPoint:controlPoint1:controlPoint2</code> 添加了两条三次贝塞尔曲线。这两条曲线的样子如下：
-![贝塞尔曲线示例](/assets/images/20251020InterpolatingPointsIniOSwithUIBezierPath/BezierExample.avif)
+![Boids 粒子群轨迹演示](/assets/images/20251020InterpolatingPointsIniOSwithUIBezierPath/BezierExample.avif)
 
 我已经用红色标记了第一条曲线 (C1) 的四个控制点，用蓝色标记了第二条曲线 (C2) 的四个控制点。两条曲线共享一个控制点（C1 P3 和 C2 P0）。C1 的第一个控制点对应于 UIBezierPath 的起点 P0=(77.5, 36.5)，其第一个控制点 (67.78, 56.83) 对应于 P1，依此类推。
 
@@ -10993,7 +10989,7 @@ Published At: 2025-02-22 14:15:00 +0000
 
 # 如何使用unsafe Swift指针类型直接访问内存并与C交互
 
-![banner](/assets/images/20250222UnsafeSwift/banner.avif)
+![Unsafe Swift 文章封面：Using Pointers and Interacting With C](/assets/images/20250222UnsafeSwift/banner.avif)
 
 # 前言
 
@@ -11783,7 +11779,7 @@ Published At: 2024-12-31 23:53:00 +0000
 
 # 2024年终总结
 
-![banner](/assets/images/20241231FinalSummary/banner.avif)
+![黑红配色AJ1高帮球鞋穿在脚上的实拍](/assets/images/20241231FinalSummary/banner.avif)
 <button type="button" class="btn btn-info" data-toggle="popover" title="Magotan1990" data-content="去打台球的路上">将一切困难踩在脚下</button>
 
 # 前言
@@ -11868,8 +11864,8 @@ Published At: 2024-12-31 23:53:00 +0000
 
 今年Q1拿了一个 卓越个人逐光奖勉勉强强能在年终总结提一提
 
-![award](/assets/images/20241231FinalSummary/award1.avif)  
-![award](/assets/images/20241231FinalSummary/award2.avif)
+![腾讯音乐逐光奖获奖名单发布海报](/assets/images/20241231FinalSummary/award1.avif)  
+![作者孙亚洲的获奖介绍卡片，含头像与事迹](/assets/images/20241231FinalSummary/award2.avif)
 
 给的经费也就2k 请大家吃了顿饭胡乱的报销了,啥用没有. 哦 还给一捆鲜花 仅此而已.
 
@@ -11882,7 +11878,7 @@ Published At: 2024-12-31 23:53:00 +0000
 
 几年前在得物上买了 一双AJ1 球鞋,因为常年的穿着,导致前头皮质材料老化, 问了各种修鞋店都弄不了,无奈拼多多找个专业维修aj1球鞋的师傅,花了150元左右修好了,效果不错
 
-![aj](/assets/images/20241231FinalSummary/aj1.avif)
+![黑红配色Air Jordan 1球鞋后跟与鞋头特写](/assets/images/20241231FinalSummary/aj1.avif)
 
 还有一个AirPod Pro耳机还是快手2019年春晚直播活动时 配发的,这么多年过去,内部扬声器喇叭好像脱落开胶了一样,在地铁学习时总响,于是拼多多找了个专业维修师傅 50元搞定,找苹果官方答复是要么直接换新,否则无法维修.
 
@@ -11902,14 +11898,14 @@ Published At: 2024-12-31 23:53:00 +0000
 
 当完成了上一本,紧接着就开始下一本《Metal.by.Tutorials.4th.2023.12》Apple平台的图形图像.
 
-![Metal](/assets/images/20241231FinalSummary/Metal.avif)    
+![阅读器中打开Metal by Tutorials第四版PDF，读到56%](/assets/images/20241231FinalSummary/Metal.avif)    
 
 当我读到这本《Metal》计算机图形学书籍的一半时，我深刻地意识到，我在大学时期所学的计算机知识不过是浅尝辄止、浮皮潦草，对于图形学这一领域更是未曾深入探究，这让我感到自己浪费了宝贵的时光。现在，我才明白，这才是真正的计算机技术精髓。如果在我的职业生涯早期，能有一位导师为我指引方向，或许我就不会像现在这样，时刻担心着被裁员的命运。
 
 为了弄清楚Metal提供的API,我尝试写了几篇纸,弄清楚 queu、command buffer、 command encoder、pipeline buffer object... 
 
-![Metal](/assets/images/20241231FinalSummary/Metal01.avif)   
-![Metal](/assets/images/20241231FinalSummary/Metal02.avif) 
+![手写的Metal矩阵向量运算学习笔记](/assets/images/20241231FinalSummary/Metal01.avif)   
+![另一页手写的Metal学习笔记](/assets/images/20241231FinalSummary/Metal02.avif) 
 > 画的过于潦草献丑了.
 
 正如牛顿所说，他之所以能看得更远，是因为他站在了巨人的肩膀上。我渴望努力成为那个巨人，让更多的牛顿看的更远。
@@ -11992,7 +11988,7 @@ Published At: 2024-12-31 23:53:00 +0000
 
 这种方式我认为可以给国家提提意见,这种方式对失业群体非常不友好,谁能保证自己工作很稳定,在当下没有人能敢保证自己稳定, 这种状态下去买房谁会去买那不有病吗? 工作收入不稳定有几个人愿意冒险一试找刺激.
 
-![gjj](/assets/images/20241231FinalSummary/gjj.avif)  
+![住房公积金贷款发放通知短信截图](/assets/images/20241231FinalSummary/gjj.avif)  
 
 经过此次买房让我觉得好险好险,没钱的穷人在北京买房真的是一项巨大的挑战. 真的不知道失业和明天哪个先来!没有父母为自己生活兜底,这个国家又一次性拿走年轻人的全部收入甚至掏空父母的钱包,就这样还能有什么消费,经济岂能向好，经济只能停滞不前.
 
@@ -12008,7 +12004,7 @@ Published At: 2024-12-31 23:53:00 +0000
 
 最后放上我在《盐铁论》读到最有用的两句话吧!
 
-![yantielun](/assets/images/20241231FinalSummary/yantielun.avif)  
+![书法作品：富在术数不在劳身，利在势居不在力耕](/assets/images/20241231FinalSummary/yantielun.avif)  
 
 2024再见.
 
@@ -12987,7 +12983,7 @@ Published At: 2024-08-19 01:50:00 +0000
 
 ## 开发中遇到的问题
 
-![popup](/assets/images/20240819dispatchafterNSIntegermax/popup.avif)
+![白色圆角 popup 弹窗局部截图](/assets/images/20240819dispatchafterNSIntegermax/popup.avif)
 
 最近开发 测试同学提了一个bug, 首页底部tab的气泡一闪而过瞬间消失,认真追踪代码后发现,配置后台下发`-1`,客户端同学把这个`-1`替换成了NSIntegerMax
 
@@ -13054,7 +13050,7 @@ uint64_t delayInNanoseconds = (uint64_t)NSIntegerMax * NSEC_PER_SEC;
 
 一天有 24 小时，每小时有 60 分钟，每分钟有 60 秒。所以，一天的总秒数可以通过以下公式计算得出：
 
-\[ \text{一天的总秒数} = 24 \times 60 \times 60 \]
+$$ \text{一天的总秒数} = 24 \times 60 \times 60 $$
 
 一天的总秒数 = 24 *  60* 60
 
@@ -13082,11 +13078,11 @@ const int64_t SecondsInADay = 86400LL;
 
 对于一个月份，我们通常使用平均值来近似计算。一个月平均大约有 30.44 天（考虑了不同月份的天数和闰年的影响）。因此，一个月的总秒数可以近似为：
 
-\[ \text{一个月的总秒数} \approx 30.44 \times 24 \times 60 \times 60 \]
+$$ \text{一个月的总秒数} \approx 30.44 \times 24 \times 60 \times 60 $$
 
 计算结果大约是：
 
-\[ 2,629,746 \text{ 秒} \]
+$$ 2,629,746 \text{ 秒} $$
 
 在 Objective-C 中，你可以这样定义一个月的秒数：
 
@@ -13099,9 +13095,9 @@ const int64_t SecondsInADay = 86400LL;
 对于一年，我们通常假设它有 365 天，除非是闰年，那时会有 366 天。因此，一年的总秒数可以这样计算：
 
 - 非闰年：
-  \[ \text{一年的总秒数} = 365 \times 24 \times 60 \times 60 \]
+  $$ \text{一年的总秒数} = 365 \times 24 \times 60 \times 60 $$
 - 闰年：
-  \[ \text{一年的总秒数} = 366 \times 24 \times 60 \times 60 \]
+  $$ \text{一年的总秒数} = 366 \times 24 \times 60 \times 60 $$
 
 非闰年：   
 一年的总秒数 = 365 × 24 × 60 × 60  
@@ -14136,7 +14132,7 @@ Published At: 2024-03-22 13:24:00 +0000
 ## 背景介绍
 
 
-![Masonry Relayout](/assets/images/20240322MasonryRelayoutViews/MasonryRelayout.avif)
+![灵动岛样式的黑色胶囊与青色区域](/assets/images/20240322MasonryRelayoutViews/MasonryRelayout.avif)
 
 在开发过程中,经常遇到某些入口的出现和消失不是按照指定的时序发生,比如 上面这三个入口,出现的时机不区分先后,但是出现的顺序是固定的, 这里就存在一些很不好处理的问题, 比如A视图出现 依赖B视图的位置,如果B不在那要继续向上或者向下依赖. 
 
@@ -15566,7 +15562,7 @@ struct LearnDetail {
 ### @Prop装饰器:父子单向同步
 
 初始化规则图示  
-![rules](/assets/images/20240119ArkTSBasic/rules.avif)
+![ArkTS 组件层级与数据流结构图](/assets/images/20240119ArkTSBasic/rules.avif)
 
 下面是单向传递示例代码
 
@@ -15636,7 +15632,7 @@ struct LearnDetailProp1 {
 }
 ```
 
-![prop](/assets/images/20240119ArkTSBasic/prop.avif)
+![ArkTS @Prop 单向传递示例页面](/assets/images/20240119ArkTSBasic/prop.avif)
 
 [@Prop参考文档](https://developer.harmonyos.com/cn/docs/documentation/doc-guides-V2/arkts-prop-0000001580185150-V2)
 
@@ -15663,7 +15659,7 @@ struct  LearnDetailLink1 {
 
 效果展示
 
-![link](/assets/images/20240119ArkTSBasic/link.avif)
+![ArkTS 单向传递示例：点击修改传透到子组件](/assets/images/20240119ArkTSBasic/link.avif)
 
 基于上述@Prop代码完整展示
 
@@ -15855,7 +15851,7 @@ didMessageChanged () {  //此方法被触发,代表其它地方修改了 @Watch 
 	console.log("监听到消息发生变化:" + this.num1)
 }
 ```
-![watch](/assets/images/20240119ArkTSBasic/watch.avif)
+![DevEco Studio 代码与模拟器显示测试值0](/assets/images/20240119ArkTSBasic/watch.avif)
 
 完整示例代码
 
@@ -16312,7 +16308,7 @@ hdc file recv /storage/media/100/local/files/Photo/4/VID_1705287805_004.mp4 ~/Do
 FileTransfer finish, Size:1823388, File count = 1, time:140ms rate:13024.20kB/s
 ```
 
-![file](/assets/images/20240116HarmonyPhoneSendFileTomacOS/file.avif)
+![macOS 访达中的 VLC 媒体文件列表](/assets/images/20240116HarmonyPhoneSendFileTomacOS/file.avif)
 
 通过上述操作我们就从华为的鸿蒙手机中把相应的文件传到了我们的macOS上了
 
@@ -16457,7 +16453,7 @@ Published At: 2023-12-31 08:02:00 +0000
 
 # 2023年终总结
 
-![banner](/assets/images/20231231FinalSummary/banner.avif)  
+![夜晚城市快速路，双向车流灯火通明连成光带](/assets/images/20231231FinalSummary/banner.avif)  
 <button type="button" class="btn btn-info" data-toggle="popover" title="Magotan1990" data-content="去打台球的路上">繁华的北京二环东四十条天桥夜景</button>
 
 # 前言
@@ -16498,7 +16494,7 @@ Published At: 2023-12-31 08:02:00 +0000
 
 ### 地球的和平
 
-![peace](/assets/images/20231231FinalSummary/peace.avif)
+![蓝天白云下的白色石雕华表，顶端神鸟雕塑旁有白鸽飞过](/assets/images/20231231FinalSummary/peace.avif)
 
 今年真的不堪回首,三年的疫情终于落下来帷幕,大家都敢摘掉口罩了,每个人都有了抗体(直到本文撰写的现在2023年12月份大家又把口罩戴上了,甲流乙流支原体等感染的胁迫下不得不防范起来). 从俄乌开战至今都没有停战的迹象的同时,巴以冲突又重蹈俄乌的覆辙.活在和平国度的我们也未尝幸福,也许和平真的只在大炮射程范围之内,真理真的只在剑锋之间吧! 和平终将还得我们中华崛起才能实现.
 
@@ -16583,7 +16579,7 @@ Published At: 2023-12-31 08:02:00 +0000
 
 ### 努力的工作
 
-![work](/assets/images/20231231FinalSummary/work.avif)  
+![作者站在腾讯音乐娱乐集团logo墙前手持TMEDAY标牌合影](/assets/images/20231231FinalSummary/work.avif)  
 
 最近这一年半时间里,几乎都是在腾讯音乐娱乐-酷我音乐团队效力并苟活, 公司之前在国家会议中心办公, 今年7月份搬到了东四十条,从4环外搬到了2环里,带来最直接的痛点是上班时间从30分钟摩托车到1个小时地铁的差距,最主要的是摩托车骑不了了.很忧伤,但也有好处,好处就是我每天在地铁上的时间多了就有了很多时间学习,每天都在地铁上下班的时间多有2个小时的学习时间,当然条件艰苦一些,需要人挤人,一路几乎都是站着.
 
@@ -16614,7 +16610,7 @@ Published At: 2023-12-31 08:02:00 +0000
 
 年初的时候为了拯救公司即将增速放缓的app 波点音乐,我这边被抽调过去支援flutter开发,主要工作就是迁移集团提供的直播SDK,和flutter交互,缺基建就搞基建,缺持续集成就搞持续集成,缺跳转库就开发集成混合导航栈.趁着这个时间我业余的周末都在学习flutter,大概用了6个周末就把整套教程看完了,也明白咋回事了,剩下的工作就是给波点干活搞flutter.
 
-![flutter](/assets/images/20231231FinalSummary/flutter.avif)   
+![coderwhy公众号Flutter教程视频封面截图](/assets/images/20231231FinalSummary/flutter.avif)   
 上面是B站上的flutter教程分享给大家[最新Dart、Flutter教程-带你进入Flutter的世界](https://www.bilibili.com/video/BV1KE41117XV?p=1)
 
 学习了一段时间发现,它的框架太好了,基本都把所有的工作都做了.
@@ -16649,7 +16645,7 @@ ArkUI实战 文档
 如果你和我一样,那么恭喜你,目前我没有找到最优解去解决，时间如何被抢占式调度,我只能说财富自由的时候我也许会有.
 
 一堆没有时间看的书,堆起来都快有PS5高了吧!
-![books](/assets/images/20231231FinalSummary/books.avif)  
+![电子书书单拼图，含iOS架构C++ Primer等书籍封面](/assets/images/20231231FinalSummary/books.avif)  
 
 这一年感觉很累,学习的东西越来越多,从flutter到SwiftUI,从SwiftUI到HarmonyOS然后再到一堆没有看完的iBook.以及自己喜欢的无人机开发方向都还未启动学习计划. 从事计算机行业本来也许就需要这么累.总有一堆学习不完的课程、书籍、文章、教程、等等.
 
@@ -16701,14 +16697,14 @@ ArkUI实战 文档
 
 #### 威联通NAS  464C-8G
 
-![nas](/assets/images/20231231FinalSummary/nas1.avif)  
-![nas](/assets/images/20231231FinalSummary/nas2.avif)  
+![QNAP威联通四盘位NAS网络存储器正面](/assets/images/20231231FinalSummary/nas1.avif)  
+![四块希捷酷狼NAS硬盘装在硬盘托架上](/assets/images/20231231FinalSummary/nas2.avif)  
 这装备可以说存储一生的资料都够用了吧. 双11前夕京东特价促销 会员价1823买的.
 买到手加了4块4T希捷酷狼Nas专用硬盘.主要是存储资料和学习的一些内容.可以用这个架设git服务器,用这个开设个人博客网站作为云存储等等,这个也许只有开发人员才懂它的作用,以后再也不用担心换电脑了,资料云端本地传到nas上,其它电脑轻松访问.
 
 #### 台球杆
 
-![cue](/assets/images/20231231FinalSummary/cue.avif) 
+![白沙点将台球杆商品参数图，黑檀木后把北美白蜡木前肢](/assets/images/20231231FinalSummary/cue.avif) 
 
 这个台球杆可以说1倍的价钱双倍的快乐,我选的是几百块钱的手工杆,不是很出名,是一个广东台山的很古老的手工杆品牌.白沙.用着质感和使用体验非常好.我很喜欢这只球杆.它陪伴我打球的过程中有很多运气加持.
 
@@ -16732,7 +16728,7 @@ ArkUI实战 文档
 
 #### PS5游戏光盘
 
-![games](/assets/images/20231231FinalSummary/games.avif)
+![五盒PS5游戏光盘立放，含GT7拳皇XV霍格沃茨之遗街霸6艾尔登法环](/assets/images/20231231FinalSummary/games.avif)
 
 业余败家买了几本DVD光盘碟片游戏.当做收藏吧！
 
@@ -16744,13 +16740,13 @@ ArkUI实战 文档
 
 #### 挎包
 
-![bags](/assets/images/20231231FinalSummary/bags.avif)
+![黑色Champion腰包斜挎包，正面品牌C标贴布](/assets/images/20231231FinalSummary/bags.avif)
 
 为了解决每次出门带各种东西弄得裤兜非常难看,鼓鼓的一点都不优雅,岁数大了,渐渐地变得注意自己的体面和形象,自己买了一个挎包, 实际上是买了3个,其余两个送给了同学和朋友,在我父亲去世的时候我借哥们的车用了好几天,兄弟一分钱都没收,为了表达我的感谢,我送他们两个人一人一个挎包.
 
 #### 显示器总成
 
-![lcd](/assets/images/20231231FinalSummary/lcd.avif)
+![便携显示器带支架，屏幕显示橙蓝渐变抽象波纹壁纸](/assets/images/20231231FinalSummary/lcd.avif)
 之前有一个旧的苹果电脑,太老了很卡,于是把电脑拆了之后发现屏幕是好的,上网上搜了一下可以买个mvds驱动板可以改成 显示器,于是花了200多买了驱动板安装上果然不错,变废为宝合理利用家里的电器.
 
 #### 刨丝器
@@ -16905,7 +16901,7 @@ Published At: 2023-09-12 01:54:00 +0000
 
 # 解决iOS小组件开发中widgetURL问题
 
-![banner](/assets/images/20230912iOS17WidgetURL/banner.avif)
+![iOS 17 Interactive Widgets 宣传图，手指触碰小组件](/assets/images/20230912iOS17WidgetURL/banner.avif)
 
 # 前言
 
@@ -17040,7 +17036,7 @@ Published At: 2023-09-09 07:55:00 +0000
 用SwiftUI写完各种UI后发现 tabbar的视图被遮挡,
 
 ![before](/assets/images/20230805LearnSwiftUIChapter5/before.avif)
-![after](/assets/images/20230805LearnSwiftUIChapter5/after.avif)
+![鸿蒙手机深色设置页面，含开关选项](/assets/images/20230805LearnSwiftUIChapter5/after.avif)
 
 需要启动app的时候使用如下函数`applyTabbarBackground()`
 
@@ -17579,11 +17575,11 @@ func maxWidth() -> some View {
 
 你发现没有注释默认支持了markdown
 
-![note](/assets/images/20230805LearnSwiftUIChapter3/note1.avif)
+![Xcode 中 SwiftUI 代码与红色标注的对齐设置](/assets/images/20230805LearnSwiftUIChapter3/note1.avif)
 
 蓝色跳转拦截的函数声明 `/// - Tag:push`, `Tag`必须大小写写清楚,不能有空格,使用`x-source-tag`的`scheme`跳转至`push`
 
-![note](/assets/images/20230805LearnSwiftUIChapter3/note2.avif)
+![SwiftUI 中 frame 与 alignment 对齐参数的代码](/assets/images/20230805LearnSwiftUIChapter3/note2.avif)
 
 ### extension写法
 
@@ -17644,7 +17640,7 @@ The widget ecosystem is expanding: Discover how you can use the latest WidgetKit
 
 ![widget](/assets/images/20230804iOS17Widget/widget1.avif)
 
-![widget](/assets/images/20230804iOS17Widget/widget2.avif)
+![Apple Watch 表盘标注 Content area 与 Safe area](/assets/images/20230804iOS17Widget/widget2.avif)
 ![widget](/assets/images/20230804iOS17Widget/widget3.avif)
 
 ### Add a removable background
@@ -17774,7 +17770,7 @@ Published At: 2023-08-02 09:13:00 +0000
 
 # 问题
 
-![Widgeti OS](/assets/images/20230802swiftuiextention1/WidgetiOS17.avif)
+![iPhone 锁定屏幕小组件编辑界面，提示补偿重力](/assets/images/20230802swiftuiextention1/WidgetiOS17.avif)
 
 最近在开发iOS17上的小组件使用SwiftUI框架,第一次进行工程化遇到一个 api可用性检测问题
 
@@ -18258,7 +18254,7 @@ Published At: 2023-06-14 01:37:00 +0000
 
 通过上述操作我们就轻松的实现了给一个UIImage 加黑白滤镜让它变成灰白色的效果,
 
-![Black White Filter](/assets/images/20230614BlackWhiteFilter/BlackWhiteFilter.avif)
+![两个灰色六边形图标](/assets/images/20230614BlackWhiteFilter/BlackWhiteFilter.avif)
 
 
 
@@ -18544,9 +18540,9 @@ Published At: 2023-06-07 02:01:00 +0000
 ### 编写脚本HECI转PNG
 
 先看下之前的效果
-![heic](/assets/images/20230607BatchConvertHEICtoPNG/heic.avif)  
+![macOS 访达中深色模式下的 HEIC 文件列表](/assets/images/20230607BatchConvertHEICtoPNG/heic.avif)  
 转换完成后的效果
-![pngs](/assets/images/20230607BatchConvertHEICtoPNG/pngs.avif)
+![转换后生成的 IMG_2xxx.png 文件列表](/assets/images/20230607BatchConvertHEICtoPNG/pngs.avif)
 
 下面来编写脚本实现
 
@@ -18792,7 +18788,7 @@ Published At: 2023-04-26 03:22:00 +0000
 
 # CocoaPods完全使用指南
 
-![cocoapods](/assets/images/20201010PodSpec/cocoapods.avif)
+![CocoaPods 官方红色 logo](/assets/images/20201010PodSpec/cocoapods.avif)
 
 # 前言
 
@@ -19430,7 +19426,7 @@ Spec Repo 是 podspec 的仓库，即是存储相关的 podspec 文件的地方�
 
 如：`md5("CJFoundation") => 044d913fdd5a52b303222c357521f744`；`CJFoundation` 则在 /Specs/0/4/4 目录中
 
-![image](/assets/images/20230426CocoaPodsUserGuide/1.avif)
+![Xcode 项目中的 CocoaPods 依赖树](/assets/images/20230426CocoaPodsUserGuide/1.avif)
 
 #### Create
 
@@ -19577,7 +19573,7 @@ end
 
 这些组件相对独立，被分成一个一个 Gem 包，在 [Core Components](https://guides.cocoapods.org/contributing/components.html) 中，可以找到对这些组件的简要描述。同时也可以到 CocoaPods 的 Github 中去看详细文档。
 
-![image](/assets/images/20230426CocoaPodsUserGuide/2.avif)
+![CocoaPods 模块架构图：CLAide/Molinillo/Xcodeproj 等](/assets/images/20230426CocoaPodsUserGuide/2.avif)
 
 * `CocoaPods`：命令行支持与安装程序，也会处理 CocoaPods 的所有用户交互。
 * `cocoapods-core`：对模板文件的解析，如 Podfile、.podspec 等文件。
@@ -19594,7 +19590,7 @@ end
 
 经过消息转发与 CLAide 命令解析，最终调用了 CocoaPods/lib/cocoapods/installer.rb 的 install! 函数，主要流程图如下：
 
-![image](/assets/images/20230426CocoaPodsUserGuide/3.avif)
+![pod install 执行流程图：解析、下载、集成、写入锁文件](/assets/images/20230426CocoaPodsUserGuide/3.avif)
 
 ``` ruby
 def install!
@@ -19846,7 +19842,7 @@ Published At: 2023-04-03 09:10:00 +0000
 
 # pod仓库的常用命令
 
-![cocoapods](/assets/images/20201010PodSpec/cocoapods.avif)
+![CocoaPods 官方红色 logo](/assets/images/20201010PodSpec/cocoapods.avif)
 
 # 前言
 
@@ -19886,7 +19882,7 @@ Published At: 2023-03-22 02:08:00 +0000
 
 # 如何在pod中的podspec使用XCAssets
 
-![cocoapods](/assets/images/20201010PodSpec/cocoapods.avif)
+![CocoaPods 官方红色 logo](/assets/images/20201010PodSpec/cocoapods.avif)
 
 # 前言
 
@@ -19918,7 +19914,7 @@ UIImage *image = [UIImage imageWithContentsOfFile:imagePath];
 
 上述显然不能满足我们的需求.
 
-![image](/assets/images/20230322PodXCAssets/1.avif)
+![Xcode 项目导航器展示 YZToolKit 目录结构](/assets/images/20230322PodXCAssets/1.avif)
 
 ## 图片都是带2x3x的图,怎么从默认的pod里面取到相关的图片呢?.
 
@@ -19932,7 +19928,7 @@ UIImage *image = [UIImage imageWithContentsOfFile:imagePath];
 
 ##### 如下图
 
-![image](/assets/images/20230322PodXCAssets/2.avif)
+![Xcode 新建文件对话框，命名 YZToolsAssets 并选择 Target](/assets/images/20230322PodXCAssets/2.avif)
 
 
 ##### podspec中声明
@@ -19945,7 +19941,7 @@ spec.resource_bundles = {'YZToolsAssets' => ['Resources/*.xcassets']}
 
 下图中是相关的文档
 
-![image](/assets/images/20230322PodXCAssets/6.avif)
+![CocoaPods 文档页红框标出 spec.resources_bundles 配置示例](/assets/images/20230322PodXCAssets/6.avif)
 
 这种[podspec文档](https://guides.cocoapods.org/syntax/podspec.html#resource_bundles)中说明演示的不清晰,大家需要深入学习和挖掘,
 
@@ -20002,7 +19998,7 @@ UIImage *image = [UIImage yzToolsImageNamed:@"power"];
 ```  
 结果如下图:
 
-![image](/assets/images/20230322PodXCAssets/3.avif)
+![Xcode 代码中 imageNamed 加载图片时弹出的图片预览](/assets/images/20230322PodXCAssets/3.avif)
 
 这里需要注意下这里面拿到的是`mainBundle`.
 
@@ -20010,12 +20006,12 @@ UIImage *image = [UIImage yzToolsImageNamed:@"power"];
 
 在.app/目录下
 
-![image](/assets/images/20230322PodXCAssets/4.avif)
+![iOS App 内 Bundle 资源列表，红框标出 YZToolsAssets.bundle](/assets/images/20230322PodXCAssets/4.avif)
 
 ``` sh
 /var/containers/Bundle/Application/F3C2809A-A5E4-4808-A2AA-5962D4BE6AA1/bodianplayer.app/YZToolsAssets.bundle
 ```
-![image](/assets/images/20230322PodXCAssets/5.avif)
+![YZToolsAssets.bundle 内的 Assets.car 与 Info.plist 文件](/assets/images/20230322PodXCAssets/5.avif)
 
 可以看到这里的图片素材已经被加密变成一个叫做Assets.car的文件,这说明我们的资源已经被加密打包,轻易不会被别的app找到.
 
@@ -20032,7 +20028,7 @@ Published At: 2023-03-18 06:50:00 +0000
 
 # Flutter中的Form表单
 
-![flutter](/assets/images/20230312FlutterLifeCycle/flutter0.avif)
+![Flutter logo](/assets/images/20230312FlutterLifeCycle/flutter0.avif)
 
 # 前言
 
@@ -20470,7 +20466,7 @@ Published At: 2023-03-12 06:38:00 +0000
 
 # Flutter的有状态StatefulWidget生命周期
 
-![flutter](/assets/images/20230312FlutterLifeCycle/flutter0.avif)
+![Flutter logo](/assets/images/20230312FlutterLifeCycle/flutter0.avif)
 
 
 # 前言
@@ -20570,7 +20566,7 @@ class ContentWidgetState extends State<ContentWidget>
 
 ```
 
-![flutter](/assets/images/20230312FlutterLifeCycle/flutter1.avif)
+![iPhone 模拟器显示 hello world 0 的 Flutter App](/assets/images/20230312FlutterLifeCycle/flutter1.avif)
 
 打印如下:
 
@@ -20594,7 +20590,7 @@ flutter: ContentWidgetState的 build被调用
 
 当每次点击就会每次都调用 build
 
-![flutter](/assets/images/20230312FlutterLifeCycle/flutter2.avif)
+![Xcode 中的 Flutter 项目结构与模拟器](/assets/images/20230312FlutterLifeCycle/flutter2.avif)
 
 ``` sh
 flutter: ContentWidgetState的 build被调用
@@ -20609,7 +20605,7 @@ flutter: ContentWidgetState的 build被调用
 
 下面是flutter的生命周期函数图
 
-![flutter](/assets/images/20230312FlutterLifeCycle/flutter3.avif)
+![StatefulWidget 生命周期流程图](/assets/images/20230312FlutterLifeCycle/flutter3.avif)
 
 > 图片引用自[Flutter(七)之有状态的StatefulWidget](https://zhuanlan.zhihu.com/p/83782208),如果有版权问题请联系我.
 
@@ -20654,7 +20650,7 @@ Published At: 2023-03-06 02:28:00 +0000
 
 # objc中的类型安全转换
 
-![cast](/assets/images/20230306SafeCast/cast.avif)
+![Swift 幻灯片：Objective-C Compatibility 桥接与类型转换](/assets/images/20230306SafeCast/cast.avif)
 
 # 前言
 
@@ -20723,7 +20719,7 @@ Published At: 2023-02-13 11:39:00 +0000
 
 # iOS中NSDate是否是今天Today
 
-![date](/assets/images/20230213NSDateIsToday/date.avif)
+![SwiftDate logo：Having Fun With NSDate & Swift](/assets/images/20230213NSDateIsToday/date.avif)
 
 # 前言
 
@@ -20789,7 +20785,7 @@ BOOL inToday = [[NSCalendar currentCalendar] isDateInToday:date]
 
 我选中了 第一种和第三种做测试.代码如下:
 
-![result](/assets/images/20230213NSDateIsToday/result.avif)
+![iOS 设置中显示的日期时间格式（中文与英文）](/assets/images/20230213NSDateIsToday/result.avif)
 
 ``` sh
 2023-02-13 19:59:08.855078+0800 NSDateSpeedDemo[1837:197213] NSCalendar耗时:0.011064
@@ -20901,14 +20897,14 @@ read_dir $1
 
 这个脚本放到`/assets/images`目录执行
 
-![webp](/assets/images/20230205WebpEnhancement/webp1.avif)
+![Xcode 项目导航器中的文件名列表](/assets/images/20230205WebpEnhancement/webp1.avif)
 
 剩下的工作就是找到左右post文章的markdown统一更改图片后缀
 
-![webp](/assets/images/20230205WebpEnhancement/webp2.avif)
+![WebP 转换相关的长文件/日志列表](/assets/images/20230205WebpEnhancement/webp2.avif)
 
 然后通过sourceTree进行最后的校对 review一遍改动防止改错,这个过程很快,虽然很多 但是图片的后缀修改十分简单容易识别.
-![webp](/assets/images/20230205WebpEnhancement/webp3.avif)
+![代码编辑器中的 Swift 代码差异对比](/assets/images/20230205WebpEnhancement/webp3.avif)
 
 最后build博客 部署到远端即可
 
@@ -20945,7 +20941,7 @@ hexo new "202300202XXXPaper"
 
 经过和喵神邮件请教
 
-![email](/assets/images/20230202JekyllPost/email.avif)
+![GitHub Issues 中关于 Jekyll 配置的讨论](/assets/images/20230202JekyllPost/email.avif)
 
 喵神不但回复了我并表示 他不是很经常写文章,这种操作他都是复制一下原来的也不麻烦.邮件末尾喵神给出来一个非常实用的 stackoverflow的答案.
 
@@ -20993,7 +20989,7 @@ $ bundle exec jekyll post "My New Post"
 bundle exec jekyll post "jekyllpost"
 ```
 
-![post](/assets/images/20230202JekyllPost/post.avif)
+![macOS 邮件应用的今日邮件列表](/assets/images/20230202JekyllPost/post.avif)
 
 ### 疑问
 
@@ -21131,7 +21127,7 @@ Published At: 2022-12-24 06:54:00 +0000
 
 # 2022年终总结
 
-![2022F](/assets/images/20221231FinalSummary/2022F1.avif)
+![银色五羊本田踏板摩托车停在路边，挂北京牌照](/assets/images/20221231FinalSummary/2022F1.avif)
 
 
 # 前言
@@ -21181,7 +21177,7 @@ Published At: 2022-12-24 06:54:00 +0000
 
 在之前我承诺过英镑发行后,我会买几张收藏用以纪念推动计算机行业发展的先驱-阿兰图灵.
 
-![2022F](/assets/images/20221231FinalSummary/2022F2.avif)
+![背面印有艾伦·图灵肖像的50英镑纸币](/assets/images/20221231FinalSummary/2022F2.avif)
 
 是他鼓励了我的灵魂,让我对计算机科学的发展不断开拓进取,努力革新.
 
@@ -21202,10 +21198,10 @@ Published At: 2022-12-24 06:54:00 +0000
 好吃就是标准.现在都流行老菜新做,有的说锅包肉橙汁好吃,有的说番茄汁好吃,最原始的锅包肉做法是咸鲜口的不是糖醋口的.不管啥汁啥口味,您觉得好吃就好.
 
 这是第一次试验的样子.  
-![2022F](/assets/images/20221231FinalSummary/2022F3.avif)
+![第一次试做的锅包肉，橙汁口味点缀胡萝卜丝](/assets/images/20221231FinalSummary/2022F3.avif)
 
 这是第二次实验的样子.  
-![2022F](/assets/images/20221231FinalSummary/2022F4.avif)
+![第二次试做的锅包肉，芡汁更均匀并撒大量葱丝](/assets/images/20221231FinalSummary/2022F4.avif)
 
 ...
 
@@ -21222,17 +21218,17 @@ Published At: 2022-12-24 06:54:00 +0000
 
 在这里我推荐大家买一种叫做风车牌的淀粉
 
-![2022F](/assets/images/20221231FinalSummary/2022F5.avif)
+![风车牌马铃薯淀粉包装袋，做锅包肉用的土豆淀粉](/assets/images/20221231FinalSummary/2022F5.avif)
 
 如果经常做建议买2.5KG以上的,这道菜十分费淀粉.别问为什么,这都是交的学费.别的淀粉基本都没有它纯度高.
 
 由于我的勤加练习我在一次同事钓鱼活动娱乐后去吃饭,席间有一道菜叫做`那年秋天的茄子`
 
 吃完我感觉不错我要回去复刻出来.下面是饭店的样子  
-![2022F](/assets/images/20221231FinalSummary/2022F7.avif)
+![风味茄子，炸茄条配干辣椒与葱段](/assets/images/20221231FinalSummary/2022F7.avif)
 
 下面是我复刻后的样子.  
-![2022F](/assets/images/20221231FinalSummary/2022F6.avif)
+![干煸土豆条撒葱段，另一道家常菜](/assets/images/20221231FinalSummary/2022F6.avif)
 
 这道菜很好吃,成本非常廉价,我可以非常负责告诉你这盘菜食材+调料成本不超过10元,麻烦就麻烦在如何熬制那个拔丝状态的糊. 吃过就知道了,一点不油腻,我做的很油腻不是很成功还得多练练.
 
@@ -21274,7 +21270,7 @@ TME下面的产品
 
 在TME虽然情况也是这样,但相对有很多改善,Q音的功能我们可以随时拿来,Q音提供内部技术支持,能保证技术共享,我想也许这就是腾讯为什么能比百度强的原因吧!
 
-![2022F](/assets/images/20221231FinalSummary/2022F8.avif)
+![腾讯音乐娱乐集团（TME）香港上市庆祝海报](/assets/images/20221231FinalSummary/2022F8.avif)
 
 这已经是职业生涯里赶上的第二家上市公司了.我没股票哈.
 
@@ -21314,7 +21310,7 @@ TME下面的产品
 
 所以我在B站上学花了点时间学习完了一门 数字信号处理的课程
 
-![2022F](/assets/images/20221231FinalSummary/2022F9.avif)
+![B站signal processing信号处理课程页面截图，含课程大纲与二维码](/assets/images/20221231FinalSummary/2022F9.avif)
 
 这门课程学完之后感觉和没学一样,因为它全是各种公式推导并没有代码也没有工具的使用教程,只是能作为一个入门的基础知识参考,比如低通滤波器、高通滤波器、带通滤波器、带阻滤波器、FIR滤波器、BF半带滤波器等等各种滤波算法、再比如一些拉普拉斯定理,希尔波特定理等等都是偏学术和基础,根本不适合一个实战程序员学习.
 
@@ -21325,8 +21321,8 @@ TME下面的产品
 
 这两门课程我都保证100%学完,但是学完并不代表就会了,还得变战斗边学习.
 
-![2022F](/assets/images/20221231FinalSummary/2022F10.avif)  
-![2022F](/assets/images/20221231FinalSummary/2022F11.avif)
+![极客时间《快手·音视频技术入门课》结课证书](/assets/images/20221231FinalSummary/2022F10.avif)  
+![极客时间《快手·移动端音视频开发实战》结课证书](/assets/images/20221231FinalSummary/2022F11.avif)
 
 学完的证书留个纪念,虽然这说明不了什么,
 
@@ -21336,7 +21332,7 @@ TME下面的产品
 
 侯捷C++
 
-![2022F](/assets/images/20221231FinalSummary/2022F12.avif)
+![侯捷内存管理课程视频截图，主题为从平地到万丈高楼](/assets/images/20221231FinalSummary/2022F12.avif)
 
 因为音视频入门的门槛就是C/C++，为了能和技术契合我这边正在努力跟进学习.
 
@@ -21355,7 +21351,7 @@ TME下面的产品
 
 回首面试的时候自己复习了算法复习N遍.发一张图聊表纪念.
 
-![2022F](/assets/images/20221231FinalSummary/2022F13.avif)
+![手写的LRU缓存算法笔记，配文手写出算法的日子](/assets/images/20221231FinalSummary/2022F13.avif)
 
 ## 关于理想
 
@@ -21365,7 +21361,7 @@ TME下面的产品
 
 我记得去年我就说许家印花重金造车,我说这有钱人有钱吧他不会花.王思聪有钱也不会花.就解决卡中国脖子这事你花一个100w都比王健林的小目标牛逼多了.不知道这帮人有钱的想法和世界都是啥样的.
 
-![2022F](/assets/images/20221231FinalSummary/2022F14.avif)
+![福建科技大学在建工地大门，远处是山峦与高楼](/assets/images/20221231FinalSummary/2022F14.avif)
 
 总之希望曹德旺的人设不会崩塌,希望他把大学办好,他办不好我来办,在我有生之年一定解决卡中国脖子的34项技术.[34项技术点击这里查看](https://www.sunyazhou.com/2019/12/FinalSummary/)
 
@@ -21373,7 +21369,7 @@ TME下面的产品
 
 这里我不得不拿出咱曹大爷说的话
 
-![2022F](/assets/images/20221231FinalSummary/2022F15.avif)
+![曹德旺关于消费与生存的一段话截图](/assets/images/20221231FinalSummary/2022F15.avif)
 
 没有消费能力+1
 
@@ -21382,22 +21378,22 @@ TME下面的产品
 
 #### MagSafe磁吸充电宝  
 
-![2022F](/assets/images/20221231FinalSummary/2022F16.avif)  
+![Magsafe磁吸无线充电宝宣传图，为iPhone 12/13设计可携带登机](/assets/images/20221231FinalSummary/2022F16.avif)  
 如果你经常出门,拥有iPhone12 以上机型,我建议买个这玩意,不用繁琐的充电线,直接吸在手机背面无线充电.这玩意出门绝对使用.
 
 #### 8位堂游戏手柄
 
-![2022F](/assets/images/20221231FinalSummary/2022F17.avif)  
+![8BitDo多平台无线游戏手柄，支持Switch/Android/Windows/macOS](/assets/images/20221231FinalSummary/2022F17.avif)  
 
 在业余时间我经常喜欢玩玩益智游戏和原始的街机游戏,有一个模拟器叫做[RetroArch](https://www.retroarch.com/)
 
-![2022F](/assets/images/20221231FinalSummary/2022F18.avif)  
+![RetroArch标志，像素风太空侵略者图标配RETROARCH字样](/assets/images/20221231FinalSummary/2022F18.avif)  
 
 这个模拟器可以在各种平台玩,就是配置起来很麻烦,你需要先去西瓜视频或者B站看看配置教程.业余时间玩玩游戏还是很不错的有益于身心健康的事情,当然还是工作和家庭重要,分清主次就好.合理安排时间.
 
 #### 稚晖君发明的Quark-N
 
-![2022F](/assets/images/20221231FinalSummary/2022F19.avif)  
+![Seeed Studio夸克机器人大脑开发板宣传图，稚晖君官方合作](/assets/images/20221231FinalSummary/2022F19.avif)  
 
 这玩意是最小的卡片电脑你信吗.这来自于华为的天才少年出品.[稚晖君的B站主页](https://space.bilibili.com/20259914),喜欢的可以点开看看.全是稚晖君的出品,如果我告诉你他开源了全部硬件和原软件包含硬件的设计图纸和电路你也很难造出来你相信吗?
 
@@ -21427,7 +21423,7 @@ Published At: 2022-12-07 08:00:00 +0000
 
 先上成品看看效果
 
-![final](/assets/images/20221207RadialGradientlayer/final.avif)
+![淡紫色径向渐变矩形色块](/assets/images/20221207RadialGradientlayer/final.avif)
 
 # 深入CAGradientLayer 
 
@@ -21552,7 +21548,7 @@ gradientLayer.colors =
 ```
 
 下图是演示关键渐变的位置设置
-![locations](/assets/images/20221207RadialGradientlayer/locations.avif)  
+![彩虹渐变色带](/assets/images/20221207RadialGradientlayer/locations.avif)  
 
 位置设置代码如下
 
@@ -21624,7 +21620,7 @@ gradientLayer.endPoint = CGPoint(x: 0, y: 0.75)
 
 > 锥形渐变仅支持`@available(iOS 12.0, *)`
 
-![conic](/assets/images/20221207RadialGradientlayer/conic.avif)
+![锥形渐变色环图，标注起点与终点](/assets/images/20221207RadialGradientlayer/conic.avif)
 
 注意观察开始点和结束点位置
 
@@ -21767,7 +21763,7 @@ self.backgroundView.layer.masksToBounds = true //超出屏幕截掉
 
 下面看下做完的效果
 
-![final](/assets/images/20221207RadialGradientlayer/final.avif)
+![淡紫色径向渐变矩形色块](/assets/images/20221207RadialGradientlayer/final.avif)
 
 ## 总结
 
@@ -22213,11 +22209,11 @@ NSLog(@"%@", retainCycles);
 
 ## 如何使用
 
-![retain Cycle](/assets/images/20220916FBMemoryCheckTool/retainCycle1.avif)
+![Facebook 开源项目列表页面](/assets/images/20220916FBMemoryCheckTool/retainCycle1.avif)
 
 示例场景分析
 
-![retain Cycle](/assets/images/20220916FBMemoryCheckTool/retainCycle2.avif)
+![LLDB 中 target 到 timer 的引用链调试](/assets/images/20220916FBMemoryCheckTool/retainCycle2.avif)
 
 示例代码
 
@@ -22828,7 +22824,7 @@ Published At: 2022-07-11 01:53:00 +0000
 
 所以，当在应用中启用`NSZombie`而不是让应用直接崩溃时，一个错误的内存访问就会变成一条无法识别的消息发送给僵尸对象。僵尸对象会显示接收到的消息，然后跳入调试器，这样你就可以查看到底哪时出了问题。 可以在`Xcode`的`scheme`页面中设置`NSZombieEnabled`环境变量。点击`Product`的`Edit Scheme`打开该页面，然后勾选`Enable Zombie Objects`复选框，如图所示：
 
-![image](/assets/images/20220711iOSCrashType/1.avif)
+![Xcode scheme 编辑界面的 Build 配置项，红框标注](/assets/images/20220711iOSCrashType/1.avif)
 
 僵尸在RAC出现以前作用很大。但自从有了ARC，如果你在对象的所有权方面比较注意，那么通常不会碰到内存相关的崩溃。
 
@@ -22884,7 +22880,7 @@ Published At: 2022-07-05 00:12:00 +0000
 
 # iOS寻找两个UIView的最近的公共父类
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -22942,7 +22938,7 @@ Published At: 2022-07-04 09:58:00 +0000
 
 # 二叉树的前、中、后序遍历
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -22955,7 +22951,7 @@ Published At: 2022-07-04 09:58:00 +0000
 
 #### 示例1
 
-![image](/assets/images/20220704BinaryTreeOrder/1.avif)
+![三个节点 1-2-3 连成的链状二叉树示意图](/assets/images/20220704BinaryTreeOrder/1.avif)
 
 ``` sh 
 输入：root = [1,null,2,3]
@@ -23031,7 +23027,7 @@ Published At: 2022-07-04 09:50:00 +0000
 
 # 岛屿数量
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -23120,7 +23116,7 @@ Published At: 2022-07-04 09:41:00 +0000
 
 # 最长回文子串
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -23191,7 +23187,7 @@ Published At: 2022-07-04 09:25:00 +0000
 
 # 合并两个有序数组
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -23262,7 +23258,7 @@ Published At: 2022-07-04 09:12:00 +0000
 
 # 二叉树的最近公共祖先
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -23276,7 +23272,7 @@ Published At: 2022-07-04 09:12:00 +0000
 
 #### 示例1
 
-![image](/assets/images/20220704CommonAncestor/1.avif)
+![二叉树最近公共祖先示意图，根 3 及左右子树](/assets/images/20220704CommonAncestor/1.avif)
 
 ``` sh 
 输入：root = [3,5,1,6,2,0,8,null,null,7,4], p = 5, q = 1
@@ -23287,7 +23283,7 @@ Published At: 2022-07-04 09:12:00 +0000
 
 #### 示例2
 
-![image](/assets/images/20220704CommonAncestor/2.avif)
+![二叉树最近公共祖先示意图，根 3 及左右子树](/assets/images/20220704CommonAncestor/2.avif)
 
 ``` sh 
 输入：root = [3,5,1,6,2,0,8,null,null,7,4], p = 5, q = 4
@@ -23361,7 +23357,7 @@ Published At: 2022-07-04 06:53:00 +0000
 
 # 搜索旋转排序数组
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -23447,7 +23443,7 @@ Published At: 2022-07-04 06:19:00 +0000
 
 # 二叉树的锯齿形层序遍历
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -23460,7 +23456,7 @@ Published At: 2022-07-04 06:19:00 +0000
 
 #### 示例1
 
-![image](/assets/images/20220704ZigzagLeveOrder/1.avif)
+![二叉树锯齿形层序遍历示意图，节点 3/9/20/15/7](/assets/images/20220704ZigzagLeveOrder/1.avif)
 
 ``` sh 
 输入：root = [3,9,20,null,null,15,7]
@@ -23539,7 +23535,7 @@ Published At: 2022-07-04 06:09:00 +0000
 
 # 环形链表
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -23557,7 +23553,7 @@ Published At: 2022-07-04 06:09:00 +0000
 
 #### 示例1
 
-![image](/assets/images/20220704CycleLinkTable/1.avif)
+![环形链表示意图：3→2→0→-4 指回 2 形成环](/assets/images/20220704CycleLinkTable/1.avif)
 
 ``` sh 
 输入：head = [3,2,0,-4], pos = 1
@@ -23567,7 +23563,7 @@ Published At: 2022-07-04 06:09:00 +0000
 
 #### 示例2
 
-![image](/assets/images/20220704CycleLinkTable/2.avif)
+![两节点环形链表示意图：1→2 指回 1](/assets/images/20220704CycleLinkTable/2.avif)
 
 ``` sh 
 输入：head = [1,2], pos = 0
@@ -23577,7 +23573,7 @@ Published At: 2022-07-04 06:09:00 +0000
 
 #### 示例3
 
-![image](/assets/images/20220704CycleLinkTable/3.avif)
+![单节点自环链表示意图：节点 1 指回自己](/assets/images/20220704CycleLinkTable/3.avif)
 
 ``` sh 
 输入：head = [1], pos = -1
@@ -23622,7 +23618,7 @@ Published At: 2022-07-04 02:10:00 +0000
 
 # 二叉树的层序遍历
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -23635,7 +23631,7 @@ Published At: 2022-07-04 02:10:00 +0000
 
 #### 示例1
 
-![image](/assets/images/20220704BinaryTreeLevelOrder/1.avif)
+![二叉树层序遍历示意图，节点 3/9/20/15/7](/assets/images/20220704BinaryTreeLevelOrder/1.avif)
 
 ``` sh 
 输入：root = [3,9,20,null,null,15,7]
@@ -23708,7 +23704,7 @@ Published At: 2022-07-04 02:03:00 +0000
 
 # 两数之和
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -23776,7 +23772,7 @@ Published At: 2022-07-01 07:38:00 +0000
 
 # 合并两个有序链表
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -23848,7 +23844,7 @@ Published At: 2022-07-01 07:29:00 +0000
 
 # 最大子数组和
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -23910,7 +23906,7 @@ Published At: 2022-07-01 06:55:00 +0000
 
 # 三数之和
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -23991,7 +23987,7 @@ Published At: 2022-07-01 06:44:00 +0000
 
 # 数组中的第K个最大元素
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -24068,7 +24064,7 @@ Published At: 2022-07-01 06:35:00 +0000
 
 # LRU 缓存
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -24205,7 +24201,7 @@ Published At: 2022-07-01 05:21:00 +0000
 
 # 无重复字符的最长子串
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -24277,7 +24273,7 @@ Published At: 2022-07-01 04:36:00 +0000
 
 # 反转链表
 
-![algorithm](/assets/images/20220701ReverseList/algorithm.avif)
+![Algorithm 站点 logo：Making Technology Work](/assets/images/20220701ReverseList/algorithm.avif)
 
 # 前言
 
@@ -24286,7 +24282,7 @@ Published At: 2022-07-01 04:36:00 +0000
 # 如题
 
 给你单链表的头节点`head`，请你反转链表，并返回反转后的链表。  
-![image](/assets/images/20220701ReverseList/1.avif)
+![链表反转示意图：1→2→3→4→5 反转为 5→4→3→2→1](/assets/images/20220701ReverseList/1.avif)
 
 ``` sh
 输入：head = [1,2,3,4,5]
@@ -24333,7 +24329,7 @@ Published At: 2022-04-25 01:28:00 +0000
 
 # macos鼠标软件MOS
 
-![mos](/assets/images/20220425Mos/mos.avif)
+![Mos 应用图标：黑色圆形中的鼠标图案](/assets/images/20220425Mos/mos.avif)
 
 # 前言
 
@@ -24359,7 +24355,7 @@ Published At: 2022-04-14 00:50:00 +0000
 
 # 开发分支管理模型
 
-![git](/assets/images/20220414BranchManage/git.avif)
+![Git logo：橙色图标与 git 字样](/assets/images/20220414BranchManage/git.avif)
 
 # 前言
 
@@ -24440,7 +24436,7 @@ Published At: 2022-04-13 01:50:00 +0000
 * 添加新window 并在window上覆盖了 Blur模糊和容器,以及封装的仪表盘菜单视图
 * 滑动过程中改动菜单视图(仪表盘菜单)的m34动画属性实现 倾斜滑动.
 
-![内部变量](/assets/images/20220413YZ3DMenu/3DMenuDemo3.avif) 
+![3D 菜单「热门搜索」红色圆形界面](/assets/images/20220413YZ3DMenu/3DMenuDemo3.avif) 
 
 下面是框架的代码结构设计
 
@@ -24473,7 +24469,7 @@ Published At: 2022-04-06 01:50:00 +0000
 
 # 深入理解CVPixelBufferRef
 
-![Cover](/assets/images/20220406CVPixelBufferRef/Cover.avif)
+![CVPixelBuffer 裁剪区域示意图：cropX0/cropY0/cropWidth](/assets/images/20220406CVPixelBufferRef/Cover.avif)
 
 在iOS里，我们经常能看到`CVPixelBufferRef`这个类型，在`Camera`采集返回的数据里得到一个`CMSampleBufferRef`,而每个`CMSampleBufferRef`里则包含一个`CVPixelBufferRef`,在视频硬解码的返回数据里也是一个`CVPixelBufferRef`。
 
@@ -24608,7 +24604,7 @@ Published At: 2021-12-26 00:00:00 +0000
 
 # 2021年终总结
 
-![2021F](/assets/images/20211231FinalSummary/2021F1.avif)
+![黑色大众迈腾车尾特写，可见TSI标识与红色尾灯](/assets/images/20211231FinalSummary/2021F1.avif)
 
 <button type="button" class="btn btn-info" data-toggle="popover" title="Magotan1990" data-content="2021-7-7 去齐齐哈尔扎龙自然保护区的路上被追尾后,修复完的状态">新一代农民工的至暗时刻</button>
 
@@ -24652,7 +24648,7 @@ Published At: 2021-12-26 00:00:00 +0000
 后疫情时代的挽歌依然不停地持续发酵,我的生活也随着疫情的波动起起伏伏从未稳定.回家后的我变得沉默寡言,对技术的热爱从未因环境的变化而衰减.
 
 
-![2021F](/assets/images/20211231FinalSummary/2021F2.avif)
+![科兴新冠灭活疫苗包装与注射器](/assets/images/20211231FinalSummary/2021F2.avif)
 
 为了应对疫情,国家免费接种疫苗,截止本文撰写时间截止,我已经全部完成了3针的疫苗接种.保护了自身和家人的安全.
 
@@ -24660,33 +24656,33 @@ Published At: 2021-12-26 00:00:00 +0000
 
 今年最开心的事莫过于拿到新房的房本
 
-![2021F](/assets/images/20211231FinalSummary/2021F3.avif)
+![中华人民共和国不动产权证书红色封面，烫金国徽](/assets/images/20211231FinalSummary/2021F3.avif)
 
 
 
 下班后衣服一扔沙发开始做晚饭, 我没想到厨房是我度过时光最多的地方.
 
-![2021F](/assets/images/20211231FinalSummary/2021F5.avif)
+![客厅灰色皮质沙发与茶几，背景是落地窗夜景](/assets/images/20211231FinalSummary/2021F5.avif)
 
 我搞的跟炼金术师一样,添油加醋,油温,烹饪.
 
-![2021F](/assets/images/20211231FinalSummary/2021F4.avif)
+![厨房调料架，上排按压瓶装油醋酱油，下排罐装糖盐淀粉](/assets/images/20211231FinalSummary/2021F4.avif)
 
 吃完晚饭我会去家门口哈西站广场遛弯,思考一下人生.
 
-![2021F](/assets/images/20211231FinalSummary/2021F9.avif)
+![成都东站夜景，橙红色建筑立面亮着霓虹灯](/assets/images/20211231FinalSummary/2021F9.avif)
 
 至于烹饪的事情还是挺佩服大学李月辉老师,我即便如何尝试也未曾学会摆盘儿,每次都看到老师逢年过节下厨,最后朋友圈share一下,高端操作.以后有机会我当面请教请教.
 
 7月的时候去了一趟齐齐哈尔扎龙自然保护区,看一看我女朋友家亲戚的别墅.
 
-![2021F](/assets/images/20211231FinalSummary/2021F6.avif)
+![小区楼下菜园，种着番茄青菜葱等蔬菜](/assets/images/20211231FinalSummary/2021F6.avif)
 
 别墅是好呀,菜园子成了点缀别墅的点睛之笔.
 
 重点是看仙鹤哈
 
-![2021F](/assets/images/20211231FinalSummary/2021F10.avif)
+![草原湖泊风光，一群白鸟飞过草坡倒映水面](/assets/images/20211231FinalSummary/2021F10.avif)
 
 我分享一下大概 路线和路途方便兄弟们去自驾
 
@@ -24723,7 +24719,7 @@ Published At: 2021-12-26 00:00:00 +0000
 
 为了感受一下大家经常讨论的公考我做了一次尝试、结果可想而知这东西需要经常的锻炼、不是一朝一夕就能行的.但是收获很多, 例如:申论中针对社会现象的描述以及给出相应合理可被公众所接受且务实可行的方案. 虽然我们有时候站在一个老百姓的角度考虑问题可以肆无忌惮,但是站在一个公务人员的角度考虑问题需要遵守`永远为人民服务`为第一原则,阐述和写出可行性措施和最优解.并且要求公务人员的文字书写能力,逻辑组织能力都是很大的挑战.几乎可以说`千里挑一`.我们生活中所看到的官方通知,或者其它类似的文本消息.这些都是需要经过专业的训练和语言组织能力训练斟酌N遍.review N遍后 第一时间发出的.所以我们看到的时候才挑不出任何问题.那大家有没有想过谁来撰写这些内容呢！是公务科员类的人员, 大家虽然觉得是动动嘴就搞定的事,其实不知道的是为了动动嘴付出了多少努力.就训练写一篇声明稿件 我反复练习10+次,也依然不能完美写好!(可能是我不擅长干文职类的工作). 说真的自从高中高考毕业到我考试答申论作文,我已经十几年没再写过1200字以上的作文了.至于章法、文字功底、写作手法早已经随着互联网的发展交给百度去完成了. 不过考后我发现我对自己的申论总体来说还是很满意的虽然3类文,但是得了57分已经超出了我对自己的预期了.
 
-![2021F](/assets/images/20211231FinalSummary/2021F7.avif)
+![手写的一段关于扎根的话，每个优秀的人都有段沉默的时光](/assets/images/20211231FinalSummary/2021F7.avif)
 
 
 ## 关于工作
@@ -24732,7 +24728,7 @@ Published At: 2021-12-26 00:00:00 +0000
 
 在快手工作的时候申请的专利终于在2021年公示了
 
-![2021F](/assets/images/20211231FinalSummary/2021F8.avif)
+![快手颁发的发明专利证书，发明人孙亚洲](/assets/images/20211231FinalSummary/2021F8.avif)
 
 #### 回北京继续打拼
 
@@ -24772,7 +24768,7 @@ Published At: 2021-12-26 00:00:00 +0000
 
 这一年其实总的来看在工作内容和方向上自己需要有所改变和提升,最重要的是行胜于言,不能每年都墨迹XX要提升结果第二年年终总结还是待提升,要务实去做,实际行动起来才行.要`求真务实,实事求是`.禁止摸鱼
 
-![Ban Touch Fish](/assets/images/20211231FinalSummary/BanTouchFish.avif)
+![戴口罩男子站在金色装饰门前](/assets/images/20211231FinalSummary/BanTouchFish.avif)
 
 
 
@@ -25042,7 +25038,7 @@ PS5我不能再错过了,有能力就下手吧,刚好公积金按月支取到账
 
 ## 总结
 
-![final](/assets/images/20211231FinalSummary/final.avif)
+![湖畔日落，夕阳贴近远山金色波光倒映湖面](/assets/images/20211231FinalSummary/final.avif)
 
 年终总结很零碎,也没啥技术含量,这一年过得很麻木,学习内容较少,其实我还私下里学习了一遍java发现还是不能形成学习体系并在工作中使用它,争取后续学习完其它框架后做点东西.回家的经历改变了我的看法,也教育了我应该继续扎根在北京继续成为一名`新一代的农民工`,从0~1的努力工作才能好好的生活.
 
@@ -25094,7 +25090,7 @@ iOS 开发者需要掌握的整个基础知识，按照 App 的开发流程（�
 
 ### 汇总
 
-![final](/assets/images/20210722iOSLessonsStudyNotes1/final.avif)
+![iOS 类继承关系树状图](/assets/images/20210722iOSLessonsStudyNotes1/final.avif)
 
 # 总结
 
@@ -25452,7 +25448,7 @@ Published At: 2021-04-06 10:58:36 +0000
 
 # WCDB实践记录
 
-![wcdb](/assets/images/20210406WCDBPractice/wcdb.avif)
+![WCDB（WeChat Database）绿色 logo](/assets/images/20210406WCDBPractice/wcdb.avif)
 
 # 前言
 
@@ -25556,7 +25552,7 @@ Published At: 2021-02-21 10:40:31 +0000
 
 # UTIs苹果官方的文件扩展名全集
 
-![UT Is](/assets/images/20210221UTIsOfficalFileExtensionName/UTIs.avif)
+![macOS 系统设置中 public.unix-executable 的 UTI 配置](/assets/images/20210221UTIsOfficalFileExtensionName/UTIs.avif)
 
 # 前言
 
@@ -26200,7 +26196,7 @@ Published At: 2020-12-30 23:30:00 +0000
 
 干活的时候是这样的
 
-![New Years Day](/assets/images/20201231FinalSummary/NewYearsDay.avif)
+![咖啡店中的手冲咖啡](/assets/images/20201231FinalSummary/NewYearsDay.avif)
 
 最后元旦还算比较成功
 
@@ -26211,8 +26207,8 @@ Published At: 2020-12-30 23:30:00 +0000
 ### 卖摩托车
 
 在北京工作这么多年我是一路换了N辆电动车,要么是电动车总坏,要么是充电比较费事.导致我最后下决心买一辆好的摩托车代步来缓解北漂生活的压抑感.  
-![motor](/assets/images/20201231FinalSummary/motor1.avif)  
-![motor](/assets/images/20201231FinalSummary/motor2.avif)  
+![白色五羊本田踏板摩托停在树下](/assets/images/20201231FinalSummary/motor1.avif)  
+![白蓝配色五羊本田踏板摩托停在路边](/assets/images/20201231FinalSummary/motor2.avif)  
 这辆摩托车是我买过最好的一辆没有之一,无奈只骑了3000多公里后卖了.因为老家不允许摩托车上路.没办法把它带回去.不过还好最后成交价没赔多少.自己也算对它有个交代.
 
 ### 离职结束北漂
@@ -26237,7 +26233,7 @@ Published At: 2020-12-30 23:30:00 +0000
 
 沿着京哈高速, 开着我的战车,一路向祖国的东北方向.
 
-![route](/assets/images/20201231FinalSummary/route1.avif)
+![沿湖的绿色骑行路线地图](/assets/images/20201231FinalSummary/route1.avif)
 
 回家行程前段目的地是辽宁省沈阳市铁西区北大营附近的同学家,经过这一年的疫情防控,全国的小区控制比较严格,严禁外地人员流动,我出发前计划问好了小区可以进出,才动身出发. 辽宁省真的是风光无限.路过 绥中、兴城、塔山等服务区的时候 我记录下了这一路的美好记忆,最后在盘锦服务区休息时拍下了下面这张照片. 路过塔山服务区,那座双塔造型的建筑横跨京哈高速也许是这一路唯一一座地标吧!
 
@@ -26245,7 +26241,7 @@ Published At: 2020-12-30 23:30:00 +0000
 
 回家行程后段路程需要从吉林方向绕行,走吉黑高速,舒兰、五常 然后回冰城哈尔滨. 中途路过 开源、铁岭服务区很好、服务区建设的很现代化,如果大家有自驾经过的话一定要到这两个服务区看一看.
 
-![route](/assets/images/20201231FinalSummary/route2.avif)
+![城市间的绿色骑行路线地图](/assets/images/20201231FinalSummary/route2.avif)
 
 这中途会路过美丽的长白山脚下**雾凇岛**,风景很好.以后有机会了一定自驾去仔细看看.
 
@@ -26320,7 +26316,7 @@ Published At: 2020-12-30 23:30:00 +0000
 
 ![autobulb](/assets/images/20201231FinalSummary/autobulb.avif)
 
-![magotan](/assets/images/20201231FinalSummary/magotan1990.avif)
+![黑色迈腾车头停在雪地树林前，引擎盖覆落叶](/assets/images/20201231FinalSummary/magotan1990.avif)
 
 升级灯光绝对是出于不得已为之的操作,这辆战车虽然老旧一些,也陪我两次往返老家和北京.在长达6000+公里零事故的安全驾驶区间确实没有把我扔到路上我对此感到很欣慰.今年五一换了4只马牌轮胎,和一个mib 682E的车机,希望它未来照顾好这辆战车的主人.
 
@@ -26678,7 +26674,7 @@ Published At: 2020-10-10 07:52:18 +0000
 
 # Pod spec集成第三framework和.a工作记录
 
-![cocoapods](/assets/images/20201010PodSpec/cocoapods.avif)
+![CocoaPods 官方红色 logo](/assets/images/20201010PodSpec/cocoapods.avif)
 
 # 前言
 
@@ -26740,7 +26736,7 @@ end
 
 最后工程就变成了我们想要的样子
 
-![cocoapods](/assets/images/20201010PodSpec/cocoapods1.avif)
+![Xcode 中的 Podspec 配置文件代码](/assets/images/20201010PodSpec/cocoapods1.avif)
 
 
 # 总结
@@ -26980,7 +26976,7 @@ Published At: 2020-09-20 11:40:47 +0000
 
 下面是[WWDC2018 High Performance Auto Layout](https://developer.apple.com/videos/play/wwdc2018/220/)中对比的iOS12和iOS11下分别使用自动布局的性能对比现场.
 
-![High Performance Auto Layouti OS11i OS12Compare](/assets/images/20200920UIViewGraphic/HighPerformanceAutoLayoutiOS11iOS12Compare.avif)
+![巴黎圣母院火灾夜景](/assets/images/20200920UIViewGraphic/HighPerformanceAutoLayoutiOS11iOS12Compare.avif)
 
 经过实验得出如下图标结论:
 
@@ -29079,7 +29075,7 @@ objc_object::setHasAssociatedObjects()
 
 它会将`isa`结构体中的标记位`has_assoc`标记为`true`，也就是表示当前对象有关联对象，如下图`isa`中的各个标记位都是干什么的.
 
-![isa](/assets/images/20200808iOSinterviewAnswers/isa.avif)
+![Objective-C isa_t 联合体的位域结构图](/assets/images/20200808iOSinterviewAnswers/isa.avif)
 
 ##### `objc_getAssociatedObject()`
 
@@ -29309,9 +29305,7 @@ void *context = objc_autoreleasePoolPush();
 
 `AutoreleasePoolPage`是个C++的类
 
-![autoreleasepoolpage](/assets/images/20200808iOSinterviewAnswers/autoreleasepoolpage.avif)
-
-* **AutoreleasePool**并没有单独的结构,而是由若干个`AutoreleasePoolPage`以`双向链表`的形式组合成的,根据上图可以看出,这个双向链表有`前驱parent `和`后继child `.
+![autoreleasepoolpage](/assets/images/20200808iOSinterviewAnswers/autoreleasepoolpage.avif)*AutoreleasePool**并没有单独的结构,而是由若干个`AutoreleasePoolPage`以`双向链表`的形式组合成的,根据上图可以看出,这个双向链表有`前驱parent `和`后继child `.
 *  **AutoreleasePool**是按`线程`一一对应的(thread 成员变量)
 *  **AutoreleasePoolPage**就是自动释放池存储对象的数据结构每个Page占用`4KB`内存，本身的成员变量占用`56`字节，剩下的空间用来存放调用了`autorelease`方法的对象地址,同时将一个哨兵插入到Page中，这个哨兵其实就是一个空地址
 *  当一个page被占满以后会新建一个新的`AutoreleasePoolPage`对象,并插入哨兵标记. 
@@ -31192,7 +31186,7 @@ Published At: 2019-12-30 23:30:00 +0000
 
 # 2019年终总结
 
-![Alan Turing](/assets/images/20191231FinalSummary/AlanTuring.avif)
+![英格兰银行图灵纪念纸币概念设计](/assets/images/20191231FinalSummary/AlanTuring.avif)
 
 2019年 [阿兰图灵](https://baike.baidu.com/item/%E8%89%BE%E4%BC%A6%C2%B7%E9%BA%A6%E5%B8%AD%E6%A3%AE%C2%B7%E5%9B%BE%E7%81%B5/3940576?fromtitle=%E9%98%BF%E5%85%B0%C2%B7%E5%9B%BE%E7%81%B5&fromid=10961384)(计算机的先驱缔造者)将出现在未来的50英镑纸币的封面,这将是计算机发展史上的里程碑,是他破解了德国的著名密码系统Enigma，帮助盟军取得了二战的胜利.没有他就没有今天的计算机.
 
@@ -31231,8 +31225,8 @@ Published At: 2019-12-30 23:30:00 +0000
 
 今年有一件愉快的事情是我分享的一下AVAudioSesion相关文章,给个奖励,激励我不断学习专研技术.
 
-![share](/assets/images/20191231FinalSummary/share1.avif)
-![share](/assets/images/20191231FinalSummary/share2.avif)
+![装框的奖状证书挂在展示架上](/assets/images/20191231FinalSummary/share1.avif)
+![快手联名礼盒，内含橙色笔记本与文具](/assets/images/20191231FinalSummary/share2.avif)
 
 > 感谢我手官方,如此关怀备至.
 
@@ -31246,7 +31240,7 @@ __快手是我在北京的最后一家公司,没有哪家能像它一样接地�
 
 就在我写这篇文章的时候,我参与开发的`快手极速版`已经登上了App Store top1.
 
-![nebula](/assets/images/20191231FinalSummary/nebula.avif)
+![App Store 免费应用排行榜截图](/assets/images/20191231FinalSummary/nebula.avif)
 
 我2019年的年终OKR就是要把快手极速版送上App Store top1的宝座,今天实现了.
 
@@ -31258,11 +31252,11 @@ __快手是我在北京的最后一家公司,没有哪家能像它一样接地�
 
 
 下图是装完最后上理石包口的场景.   
-![decoration](/assets/images/20191231FinalSummary/decoration1.avif)  
-![decoration](/assets/images/20191231FinalSummary/decoration2.avif)
+![装修中的房间，白色墙面与落地窗](/assets/images/20191231FinalSummary/decoration1.avif)  
+![装修中的房间，窗户透进城市景观](/assets/images/20191231FinalSummary/decoration2.avif)
 
 下面是装修完最后的一张图  
-![decoration](/assets/images/20191231FinalSummary/decoration3.avif)
+![装修中的室内立柱与窗户](/assets/images/20191231FinalSummary/decoration3.avif)
 
 具体的装修套路我大概了解一二供后续装修的各位参考:
 
@@ -31299,102 +31293,102 @@ __快手是我在北京的最后一家公司,没有哪家能像它一样接地�
 
 北京首都国际机场直飞日本东京羽田机场
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel1.avif)
+![车载导航屏显示日本关西地区地图](/assets/images/20191231FinalSummary/japen_travel1.avif)
 
 > 出乎我意料的是这飞机是沿着朝鲜和韩国的38线飞过去的.
 
 到达东京坐大巴,日本的车牌让我震惊了
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel2.avif)
+![日本街头停放的两辆汽车](/assets/images/20191231FinalSummary/japen_travel2.avif)
 
 简单几个数字就能代表一个车牌.
 
 上车后 我发现一下非常实用的设计 大巴的杯架
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel4.avif)
+![汽车导航地图上的方向盘视角](/assets/images/20191231FinalSummary/japen_travel4.avif)
 
 不说咱崇洋媚外,就说这玩意为啥国内公交车没有吧!这玩意又没技术含量,这么人性化设计简直太难得了.
 
 
 东京湾的港口以及工厂基本说明了,日本之所以发达的原因
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel5.avif)
+![雨雾中的跨海大桥](/assets/images/20191231FinalSummary/japen_travel5.avif)
 
 日本属于英联邦国家,道路左侧通行,一辆辆卡车擦的锃亮.
 
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel6.avif)
+![日本旅行中大巴驾驶座视角](/assets/images/20191231FinalSummary/japen_travel6.avif)
 
 右舵的司机位置, 我只听过 日本司机戴白手套,这回见到了. 我还见到了 这司机把相同颜色的行李箱分组摆放,这点真是不一样,方便色盲的游客快速找到自己的行李箱.
 
 
 去的第一个景点是`平和公园`,没有拍照可惜了,空气湿度很好. 从随处可见的蝴蝶就能看出来,环境不错.
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel7.avif)
+![阴天下日本街道与加油站](/assets/images/20191231FinalSummary/japen_travel7.avif)
 
 到达`山梨县`温泉酒店 
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel9.avif)
+![傍晚日本街道上的车流与路灯](/assets/images/20191231FinalSummary/japen_travel9.avif)
 
 这个小县里的药妆店
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel10.avif)
+![日本街头的黄色出租车与霓虹夜景](/assets/images/20191231FinalSummary/japen_travel10.avif)
 
 让我感到资本主义落后社会主义兴盛的唯一客观特征是`电线杆子`在日本随处可见.
 
 日本山梨县交警队
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel8.avif)
+![夜晚日本街边的五右卫门日式餐厅](/assets/images/20191231FinalSummary/japen_travel8.avif)
 
 
 日本的送餐摩托车
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel11.avif)
+![日本街边停放的 POST 邮政三轮车](/assets/images/20191231FinalSummary/japen_travel11.avif)
 
 看这整齐的车队,比起国内的送餐车除了不环保以外,其实还是很板正的. 啥时候国内能这样整齐的配备送餐工具车那我的祖国基本已经进入了发达国家的行列.这种车在日本被成为`大脚摩托`.前面还是分体式独立悬挂设计.备箱至少能送超过20人的餐食吧,一箱油200公里.  简直就是发达国家的标配.
 
 日式温泉酒店
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel12.avif)
+![日本旅行入住的酒店客房与行李](/assets/images/20191231FinalSummary/japen_travel12.avif)
 
 被子叠起来就桌子一放就能吃饭 ，省空间 省地方,是挺方便.
 
 第二天去富士山,富士山掠影
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel13.avif)
+![树林间远眺富士山](/assets/images/20191231FinalSummary/japen_travel13.avif)
 
 回来的路上,看到每家房前屋后都有几罐燃气.
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel14.avif)
+![日本乡间的白色两层民居](/assets/images/20191231FinalSummary/japen_travel14.avif)
 
 日本的居民用车`K-CAR` 它不能超过660cc排量.小到非常实用.
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel15.avif)
+![日本街头停放的白色大发汽车](/assets/images/20191231FinalSummary/japen_travel15.avif)
 
 忍野八海 清澈的池塘,让我不禁想起 毛爷爷的那句**鹰击长空鱼翔浅底**
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel20.avif)
+![京都寺院池塘与木桥](/assets/images/20191231FinalSummary/japen_travel20.avif)
 
 下午我们抵达东京  去 天皇皇居外面参观
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel16.avif)
+![日本城市广场的雕像与高楼](/assets/images/20191231FinalSummary/japen_travel16.avif)
 
 > 他叫[楠木正成](https://baike.baidu.com/item/%E6%A5%A0%E6%9C%A8%E6%AD%A3%E6%88%90),相当于日本的诸葛亮. 日本也有类似我们的三国时期被称为[战国时代](https://baike.baidu.com/item/%E6%A5%A0%E6%9C%A8%E6%AD%A3%E6%88%90)1467—1585年或1615年,也就是 丰臣秀吉、织田信长、德川家康 ,最后以德川幕府取得最终的胜利建立今天的日本天皇时代.
 
 
 行程的第三天我们自由行 来到的  日本东京繁华的接头`新宿`
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel19.avif)
+![日本商业街行人过马路](/assets/images/20191231FinalSummary/japen_travel19.avif)
 
 日本的街头  人行横道原来是 横向 竖向 对角都可以.
 
 第三天我们自由行 晚上去了`六本目之丘`,俯瞰东京塔和繁华的东京夜景
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel18.avif)
+![东京塔夜景与城市灯火](/assets/images/20191231FinalSummary/japen_travel18.avif)
 
 最后一天 去东京港 看一看 曾经日本在美国军舰密苏里号上签字宣布无条件投降的东京湾.
 
-![japen_travel](/assets/images/20191231FinalSummary/japen_travel17.avif)
+![从高处远眺跨海大桥与海港](/assets/images/20191231FinalSummary/japen_travel17.avif)
 
 由于篇幅较长 这里简短的介绍到这里.
 
@@ -31451,8 +31445,8 @@ __快手是我在北京的最后一家公司,没有哪家能像它一样接地�
 
 2019年北京出了限制性政策,说不符合标准的电动车2年后禁止上路,于是我把我的小牛N1s卖了,换了一辆摩托车代步,为了摩托又现去海淀驾校增驾的摩托车.
 
-![motocycle](/assets/images/20191231FinalSummary/motocycle1.avif)
-![motocycle](/assets/images/20191231FinalSummary/motocycle2.avif)
+![白色本田踏板摩托车停在树下](/assets/images/20191231FinalSummary/motocycle1.avif)
+![白蓝配色本田踏板摩托车停在路边](/assets/images/20191231FinalSummary/motocycle2.avif)
 
 买个踏板就够用了, 这摩托叫 django 150(姜戈) ,是济南轻骑制造.目前安全骑行3000公里,没有任何问题,价格2w+.买车的时候正好赶上国家执行150cc以下排量的摩托车免税.这辆车希望能骑回哈尔滨.用以纪念北京工作的这几年.
 
@@ -31461,10 +31455,10 @@ __快手是我在北京的最后一家公司,没有哪家能像它一样接地�
 为了增驾摩托车,又从科目一考到科目四,从报考到练车再到拿本用时11天.非常到位,不过夏天练摩托车是真热
 
 摩托车(2轮)科目二 练习  
-![drivin_license_exam](/assets/images/20191231FinalSummary/drivin_license_exam1.avif)
+![摩托车驾照考试训练场，骑手绕桩练习](/assets/images/20191231FinalSummary/drivin_license_exam1.avif)
 
 摩托车(3轮)科目二 练习  
-![drivin_license_exam](/assets/images/20191231FinalSummary/drivin_license_exam2.avif)
+![摩托车驾照考试路口训练场景](/assets/images/20191231FinalSummary/drivin_license_exam2.avif)
 
 ##### 摩托车考试流程
 
@@ -31498,20 +31492,20 @@ __快手是我在北京的最后一家公司,没有哪家能像它一样接地�
 
 对于一个拿驾照2年多的我还从未尝试正经开过车,没有车练习怕以后用到的时候手足无措,今年没想到经过同学介绍碰到了一个合适的二手车,车况不错.于是坐飞机回去就买了.
 
-![magotan](/assets/images/20191231FinalSummary/magotan1.avif)
-![magotan](/assets/images/20191231FinalSummary/magotan2.avif)
-![magotan](/assets/images/20191231FinalSummary/magotan3.avif)
-![magotan](/assets/images/20191231FinalSummary/magotan4.avif)
+![大众迈腾车门内饰，灰色门板](/assets/images/20191231FinalSummary/magotan1.avif)
+![迈腾中控台与格纹座椅，挡把旁放着票据](/assets/images/20191231FinalSummary/magotan2.avif)
+![迈腾全液晶仪表盘特写](/assets/images/20191231FinalSummary/magotan3.avif)
+![迈腾方向盘与中控台全景](/assets/images/20191231FinalSummary/magotan4.avif)
 
 他叫`迈腾`B7L,2013年12月左右出厂的第7代迈腾(目前最新出的是迈腾B8.5后边带字母)我接手前 这车实表跑了8w左右.全车4s店保养,没出过大毛病.迈腾2013豪华版2.0TSI,我以10.5w买下. 办理牌照和保险以及保养全部搞完11w左右.
 
 买到手第一件事加装倒车翻标摄像头,也就是大众车标翻盖伸出来一个摄像头用于倒车影像.
 
-![magotan](/assets/images/20191231FinalSummary/magotan5.avif)
+![黑色迈腾轿车停在冬季街边](/assets/images/20191231FinalSummary/magotan5.avif)
 
 开到北京周末闲暇的时候洗洗车打打蜡跟新的一样.
 
-![magotan](/assets/images/20191231FinalSummary/magotan6.avif)
+![黑色迈腾停在路边锥桶旁](/assets/images/20191231FinalSummary/magotan6.avif)
 
 说说买车的过程吧, 原车主一开始以为我不会买他的车也就没当回事,后来发现我连车都不看直接交易这个过程就有点认真了回去直接把全部证件都拿来了,下午4点办理完各种保险 第二天把车一顿保养,上100w的商保,开车回北京,期间感谢同学姚志强,一路办牌照压牌等等手续都板正的帮我整利索了,我这初中同学是在哈尔滨平房一个叫诚杰一汽大众4s店工作,所以在有人办事真快真方便.他在4s店我买车没理由不选择大众.原来的车主小伙送了我一套雪地胎很棒.
 
@@ -31792,7 +31786,7 @@ Published At: 2019-12-06 11:09:25 +0000
 
 # 简单了解LLDB调试工具chisel
 
-![lldb](/assets/images/20191206Chisel/lldb1.avif)
+![LLDB 调试器窗口，显示 lldb 提示符](/assets/images/20191206Chisel/lldb1.avif)
 
 
 # 前言
@@ -31835,7 +31829,7 @@ open .lldbinit
 
 我贴一下我的添加方法.
 
-![lldb](/assets/images/20191206Chisel/lldb2.avif)
+![Xcode 中多面板调试视图](/assets/images/20191206Chisel/lldb2.avif)
 
 这是我用本地电脑安装完成之后的路径图
 
@@ -31918,7 +31912,7 @@ Published At: 2019-12-04 18:12:58 +0000
 
 # 图形示意绘制工具
 
-![Math Graphic](/assets/images/20191204MathGraphicTool/MathGraphic.avif)
+![Metal 数学图形演示：3D 锥体投影与函数曲线](/assets/images/20191204MathGraphicTool/MathGraphic.avif)
 
 # 前言
 
@@ -31937,7 +31931,7 @@ Published At: 2019-12-04 18:12:58 +0000
 
 这里数学上用的东西都是可以直接拿来使用的,比如画个坐标系 表述一下 动画运动轨迹等
 
-![Math Graphic Over View](/assets/images/20191204MathGraphicTool/MathGraphicOverView.avif)
+![Grafica 图形计算器 App 界面](/assets/images/20191204MathGraphicTool/MathGraphicOverView.avif)
 
 
 
@@ -32999,7 +32993,7 @@ PE工具箱制作
 
 下载地址:链接：[http://www.usbrun.com/](http://www.usbrun.com/)
 
-![image](/assets/images/20190424WindowsResources/1.avif)
+![U盘魔术师官网下载页，红框标出「下载精简版」按钮](/assets/images/20190424WindowsResources/1.avif)
 
 下载精简版本好后 先把杀毒软件关掉 ！！  双击安装一下此软件到电脑上 ，安装好软件后打开  ，如果软件提示更新，可以忽略，不需要更新！！
  
@@ -33009,7 +33003,7 @@ PE工具箱制作
 
 要是看不到设备的话， 把U盘重新插一下
 
-![image](/assets/images/20190424WindowsResources/2.avif)
+![U盘魔术师一键制作启动U盘界面，标注设备与启动模式](/assets/images/20190424WindowsResources/2.avif)
 
 点一键制作然后等制作完成就OK！！ 制作完成之后 点一下模拟启动看下U盘能不能启动，能的话就OK。关掉即可
 
@@ -33020,9 +33014,9 @@ PE工具箱制作
 WIN7 64位（B360B450锐龙二代CPU主板不支持）
 系统下载连接：链接(技术员纯净版)
 
-![image](/assets/images/20190424WindowsResources/3.avif)
+![技术员 Ghost Win7 SP1 x64 纯净版系统镜像下载页](/assets/images/20190424WindowsResources/3.avif)
 
-![image](/assets/images/20190424WindowsResources/4.avif)
+![系统镜像下载地址列表，红框标出迅雷下载入口](/assets/images/20190424WindowsResources/4.avif)
 
 ## WIN7~10 64位
 
@@ -33034,11 +33028,11 @@ ed2k://|file|cn_windows_10_business_edition_version_1803_updated_sep_2018_x64_dv
 
 下载参考：
 
-![image](/assets/images/20190424WindowsResources/5.avif)
+![MSDN 我告诉你网站，Windows 10 企业版 1803 x64 的 ed2k 下载链接](/assets/images/20190424WindowsResources/5.avif)
 
 下载好的系统直接拷贝到您刚刚制作好的的U盘里，随便放什么位置都可以。
 
-![image](/assets/images/20190424WindowsResources/6.avif)
+![文件资源管理器中U盘里下载好的 Windows 10 ISO 镜像文件](/assets/images/20190424WindowsResources/6.avif)
 
 ## 设置U盘启动步骤
 
@@ -33051,11 +33045,11 @@ ed2k://|file|cn_windows_10_business_edition_version_1803_updated_sep_2018_x64_dv
 
 >（注意：选择不带UEFI的选项）
 
-![image](/assets/images/20190424WindowsResources/7.avif)
+![华硕主板 BIOS 启动设备菜单，红框标出不带 UEFI 的U盘选项](/assets/images/20190424WindowsResources/7.avif)
 
 出现U盘启动界面 如下图选择  启动WIN10 PE X 64 ，别的不用去选择。 
 
-![image](/assets/images/20190424WindowsResources/8.avif)
+![U盘魔术师 PE 启动菜单，红框标出「启动 WIN10 PE X64」](/assets/images/20190424WindowsResources/8.avif)
 
 ## 分区安装系统步骤
 
@@ -33069,17 +33063,17 @@ AHCI模式是主板自带的 新主板都支持 ，如果有的老的主板是ID
 
  就要首先打开DG分区工具箱进行分区处理 ，如下图
  
-![image](/assets/images/20190424WindowsResources/9.avif)
+![PE 桌面，红圈标出 DiskGenius 分区工具图标](/assets/images/20190424WindowsResources/9.avif)
  
 点击分区工具 之后 会看到您的硬盘  这时候 可以选择您的新硬盘之后 点击上面的快速分区 如下图 
  
-![image](/assets/images/20190424WindowsResources/10.avif)
+![DiskGenius 选中三星 120GB 固态硬盘，红框标出「快速分区」按钮](/assets/images/20190424WindowsResources/10.avif)
 
 在新的页面中 你可以选择分几个区  多少容量 都可以自行填写 别的不需要去改变 ，另外右下角 就是4K对齐，只许勾选即可，如下图
 
 > 注：固态硬盘需要选择4K，机械硬盘不用现在 ，选择了会导致进不了系统
 
-![image](/assets/images/20190424WindowsResources/11.avif)
+![DiskGenius 快速分区对话框，设置分区数量与 4K 对齐](/assets/images/20190424WindowsResources/11.avif)
 
 分区好后关闭分区接口窗口看下一步操作
 
@@ -33091,11 +33085,11 @@ AHCI模式是主板自带的 新主板都支持 ，如果有的老的主板是ID
 * ②选择需要安装系统的分区。[可以根据分区容量格式信息来判断分区]
 * ③点击执行按钮等待系统安装完成后重启拔掉U盘。
 
-![image](/assets/images/20190424WindowsResources/12.avif)
-![image](/assets/images/20190424WindowsResources/13.avif)
-![image](/assets/images/20190424WindowsResources/15.avif)
-![image](/assets/images/20190424WindowsResources/16.avif)
-![image](/assets/images/20190424WindowsResources/17.avif)
+![PE 桌面，红箭头指向「映像总裁」装系统工具图标](/assets/images/20190424WindowsResources/12.avif)
+![映像总裁系统安装界面，自动识别U盘中的 Windows 10 ISO 镜像](/assets/images/20190424WindowsResources/13.avif)
+![映像总裁镜像版本列表，勾选「Windows 10 专业版」（红框标注）](/assets/images/20190424WindowsResources/15.avif)
+![映像总裁选择安装盘符 C:，背景可见已分好的 C 盘与 E 盘](/assets/images/20190424WindowsResources/16.avif)
+![映像总裁正在安装 Windows，进度条显示完成 8%](/assets/images/20190424WindowsResources/17.avif)
 
 > PS：等进度条走完了  提示重启的时候一定要拔掉U盘   再重启哦！！之后就可以正常进入安装系统过程了，等待大概5-10分钟左右装好重启即可正常使用了  
 
@@ -33133,7 +33127,7 @@ Published At: 2019-04-17 15:19:52 +0000
 
 # AVRoutePickerView
 
-![cover_album](/assets/images/20190417AVRoutePickerView/cover_album.avif)
+![WWDC「Add an AirPlay Picker」演示页，配 iPhone 界面](/assets/images/20190417AVRoutePickerView/cover_album.avif)
 
 
 # 前言
@@ -33235,14 +33229,14 @@ Published At: 2019-03-21 09:50:20 +0000
 
 # iOS抖音滚动字幕
 
-![CA Gradient Cover](/assets/images/20190321UIScrollTextDemo/CAGradientCover.avif)
+![渐变坐标系示意图，标注起点与终点坐标](/assets/images/20190321UIScrollTextDemo/CAGradientCover.avif)
 
 # 前言
 
 很久没更新博客了(家里事情比较多时间太紧迫加上工作时间有限),今天给大家带来的是抖音得滚动字幕,也就是音乐专辑的专辑名称 废话不多说上图
 
 抖音如下  
-![scrolltextdemo](/assets/images/20190321UIScrollTextDemo/scrolltextdemo0.avif)
+![短视频 App 中「拍到起风的瞬间」配文界面](/assets/images/20190321UIScrollTextDemo/scrolltextdemo0.avif)
 
 系统的滚动字幕如下
 
@@ -33545,7 +33539,7 @@ Published At: 2019-02-15 10:40:15 +0000
 
 没当没有网络的时候 或者拿到新mac的时候由于没有什么软件截屏,不得不用QQ或者微信自带的截屏.这就逼着我不得不安装这两个app，有了Snipaste 跟截屏说再见吧
 
-![snipaste](/assets/images/20190215Tools/snipaste.avif)
+![Snipaste 截图贴图工具的功能介绍页](/assets/images/20190215Tools/snipaste.avif)
 
 Snipaste是一个小巧强大的截图软件，可以直接对截图进行打码、标注、分享，而不用先保存到本地.
 
@@ -33557,7 +33551,7 @@ Snipaste是一个小巧强大的截图软件，可以直接对截图进行打码
 
 CheatSheet可以快速调出当前软件支持的快捷键，长按command即可，简单实用。
 
-![Cheat Sheet](/assets/images/20190215Tools/CheatSheet.avif)
+![Alfred 工作流 Cheat Sheet 速查表界面](/assets/images/20190215Tools/CheatSheet.avif)
 
 > 使用之前必须在隐藏策略和安全性那个地方给这个加上访问权限才可以 具体有图片提示按照图片操作即可
 
@@ -33567,7 +33561,7 @@ CheatSheet可以快速调出当前软件支持的快捷键，长按command即可
 
 迅雷的替代品，支持BT下载，遇到迅雷无法下载的资源时，可以尝试一下Folx，免费版就可以满足基本需求
 
-![Folx](/assets/images/20190215Tools/Folx.avif)
+![Folx 下载器界面，列出多个 mp4 下载任务](/assets/images/20190215Tools/Folx.avif)
 
 对于一个曾经在百度网盘搬过砖的程序员 文件上传下载这种最基础的业务必须玩的很溜,当年迅雷有意让我去面试被我拒绝,主要是公司距离住的地方太远,但是从文件下载限速的策略上我觉得是迅雷还是不足以驱动互联网前进的方向,这种第三方的folx完全彻底取代了迅雷.
 
@@ -33577,7 +33571,7 @@ CheatSheet可以快速调出当前软件支持的快捷键，长按command即可
 
 IINA被很多人认为是Mac端的最强视频播放器，简洁无广告，并且功能强大，支持在线字幕的功能，值得尝试
 
-![IINA](/assets/images/20190215Tools/IINA.avif)
+![IINA 播放器播放带韩语字幕的视频](/assets/images/20190215Tools/IINA.avif)
 
 各种使用还行 
 
@@ -33587,7 +33581,7 @@ IINA被很多人认为是Mac端的最强视频播放器，简洁无广告，并�
 
 Mactracker提供了苹果全系列产品的所有信息，包括性能参数、售价等。可以进行检索，还有发布的时间顺序，方便查看。这个软件也有iOS版。
 
-![Mactracker](/assets/images/20190215Tools/Mactracker.avif)
+![Mac 设备信息工具 Mactracker 的 iPhone 详情页](/assets/images/20190215Tools/Mactracker.avif)
 
 作为一个iOS开发者,如果不能实时了解水果公司的各种产品的积极动向我觉得是一种不积极的工作表现,这个软件可以实时地查看苹果目前的所有发布过的型号等等info.
 
@@ -33597,7 +33591,7 @@ Mactracker提供了苹果全系列产品的所有信息，包括性能参数、�
 
 PhotoBulk可以对图片进行批量处理，比如批量加水印，只要设置好了固定的水印内容、大小、位置，就可以一键生成带水印的图片，十分方便。
 
-![Photo Bulk](/assets/images/20190215Tools/PhotoBulk.avif)
+![文本编辑器的查找替换设置界面](/assets/images/20190215Tools/PhotoBulk.avif)
 
 [下载地址(收费软件)](https://itunes.apple.com/cn/app/photobulk-watermark-in-batch/id537211143?mt=12)
 
@@ -33605,7 +33599,7 @@ PhotoBulk可以对图片进行批量处理，比如批量加水印，只要设�
 
 Mac对压缩文件的格式支持不足，只支持zip，借助The Unarchiver可以补足这个缺陷，它支持常见的zip、rar、7z等常见格式，可以完成压缩、解压等工作
 
-![The Unarchiver](/assets/images/20190215Tools/TheUnarchiver.avif)
+![The Unarchiver 解压软件的文件类型关联设置](/assets/images/20190215Tools/TheUnarchiver.avif)
 
 [下载地址](https://itunes.apple.com/cn/app/the-unarchiver/id425424353?mt=12)
 
@@ -33613,7 +33607,7 @@ Mac对压缩文件的格式支持不足，只支持zip，借助The Unarchiver可
 
 锤子科技出品的文件管理软件，用于在Mac电脑上管理Android手机内容，功能强大，可以互传文件、分类管理。
 
-![Hand Shaker](/assets/images/20190215Tools/HandShaker.avif)
+![HandShaker 中 Android 设备的文件管理界面](/assets/images/20190215Tools/HandShaker.avif)
 
 [下载地址](https://www.smartisan.com/apps/#/handshaker)
 
@@ -33621,7 +33615,7 @@ Mac对压缩文件的格式支持不足，只支持zip，借助The Unarchiver可
 
 Mac上最强大的GIF图处理工具，可以将视频转为GIF，对尺寸、大小、起止点等进行设置，之前是付费软件，现在免费提供。
 
-![GIF Brewery](/assets/images/20190215Tools/GIFBrewery3.avif)
+![GIF Brewery 视频转 GIF 编辑界面](/assets/images/20190215Tools/GIFBrewery3.avif)
 
 > 这个软件不错 我经常写博客配图就是录制成mov转成gif 
 
@@ -33631,7 +33625,7 @@ Mac上最强大的GIF图处理工具，可以将视频转为GIF，对尺寸、�
 
 Background Music的功能非常简单，在MacBook中分别控制不同软件的音量，就像Android手机和Windows电脑一样。
 
-![Background Music](/assets/images/20190215Tools/BackgroundMusic.avif)
+![macOS 声音输出设备选择菜单](/assets/images/20190215Tools/BackgroundMusic.avif)
 
 我经常用企业IM 但总是因为聊天软件的声音太大 影响体验,没想到还有这种细致入微的app专门解决了这个痛点.
 
@@ -33641,7 +33635,7 @@ Background Music的功能非常简单，在MacBook中分别控制不同软件的
 
 第三方的网易云音乐播放器，界面经过重新设计，喜欢的朋友可以尝试一下。
 
-![iease Music](/assets/images/20190215Tools/ieaseMusic.avif)
+![音乐 App 中 Imagine Dragons 乐队页面](/assets/images/20190215Tools/ieaseMusic.avif)
 
 这个第三方的过于花哨 不实用,不如不装.
 
@@ -33661,7 +33655,7 @@ Published At: 2018-12-28 23:04:41 +0000
 
 # 2018年终总结
 
-![banner](/assets/images/20181231FinalSummary/banner.avif)
+![作者坐在石阶前的个人照片](/assets/images/20181231FinalSummary/banner.avif)
 
 # 前言
 
@@ -33670,7 +33664,7 @@ Published At: 2018-12-28 23:04:41 +0000
 **仿佛回到一三年,北京站前望着天.**  
 **北漂掘金那刻起,人生已无再少年.**
 
-![yingxiongbense](/assets/images/20181231FinalSummary/yingxiongbense.avif)
+![电影《英雄本色》周润发剧照](/assets/images/20181231FinalSummary/yingxiongbense.avif)
 
 _我要是能像你那么潇洒就好了,有时候你能做的事情我却做不到,我相信正义,可是没人相信我..._
 
@@ -33738,7 +33732,7 @@ __这一年过的像网速一样快,看着年末又到了,我依然得墨守陈�
 
 __杭州之旅我路过了钱塘江__
 
-![qiantangriver](/assets/images/20181231FinalSummary/qiantangriver.avif)
+![雾中的钱塘江大桥](/assets/images/20181231FinalSummary/qiantangriver.avif)
 
 这一幕让我不禁的想起初一时候清晨背诵的一首白居易的《钱塘湖春行》
 
@@ -33748,7 +33742,7 @@ __杭州之旅我路过了钱塘江__
 
 今年晚些时候, 快手征求全公司员工意见,为一部分员工的家乡树立广告牌,我很幸运,成为了其中之一
 
-![kwaihometown](/assets/images/20181231FinalSummary/kwaihometown.avif)
+![朝阳大悦城商圈的德克士餐厅门面](/assets/images/20181231FinalSummary/kwaihometown.avif)
 
 我也从未想过有一天我能登上海伦的京都广告牌,成为快手的形象代言人之一,这要是在百度估计即便升到T8也未曾有如此这般的待遇吧! 真的很感谢快手,__这是一家有人文主义精神和艺术气质的公司.__
 
@@ -33768,7 +33762,7 @@ __杭州之旅我路过了钱塘江__
 
 我记得第一次听伍佰的歌的时候是2000年左右,那时候我寄人篱下在我舅家东胜村,去双胜去上初中初一,有一次去一个叫镇东的地方全班同学都去听文艺演出,我坐在拖拉机的后车斗上,唱着伍佰的《白鸽》那时候还不知道MP3是什么东西,能听上这首录用磁带已经很满足了
 
-![opentheshow](/assets/images/20181231FinalSummary/opentheshow.avif)
+![夜晚的演唱会现场，观众举起荧光棒](/assets/images/20181231FinalSummary/opentheshow.avif)
 
 
 在伍佰的演唱会上开场的第二首想起的就是这首《白鸽》,唱出我的初中回忆,那个时候很穷,后来才知道还有一首成名曲叫《挪威的森林》.
@@ -33785,29 +33779,29 @@ __杭州之旅我路过了钱塘江__
 这一年严格意义上来说我的眼睛很疼,每天至少14小时对着显示器,所以我列举了一些今年连看带听的书籍.
 
 《晚清的最后十八年4》  
-![wanqing](/assets/images/20181231FinalSummary/wanqing.avif)
+![《晚清最后十八年》第4册书封](/assets/images/20181231FinalSummary/wanqing.avif)
 
 《曾国藩》   
-![zengguofan](/assets/images/20181231FinalSummary/zengguofan.avif)  
+![《曾国藩传》书封](/assets/images/20181231FinalSummary/zengguofan.avif)  
 
 《晚清重臣李鸿章》    
-![lepetit](/assets/images/20181231FinalSummary/lepetit.avif)
+![《李鸿章传》书封与李鸿章老照片](/assets/images/20181231FinalSummary/lepetit.avif)
 
 
 《毛泽东传》  
-![maozedong](/assets/images/20181231FinalSummary/maozedong.avif)
+![《毛泽东传》名著珍藏版书封](/assets/images/20181231FinalSummary/maozedong.avif)
 
 《周总理的最后600天》  
-![zhouzongli](/assets/images/20181231FinalSummary/zhouzongli.avif)
+![《周恩来最后600天》书封](/assets/images/20181231FinalSummary/zhouzongli.avif)
  
 《普京传记》  
-![pujing](/assets/images/20181231FinalSummary/pujing.avif)
+![《普京传：为俄罗斯而生的硬汉总统》书封](/assets/images/20181231FinalSummary/pujing.avif)
 
 《习近平的七年知青岁月》  
 ![xijinping](/assets/images/20181231FinalSummary/xijinping.avif)
 
 《乔布斯传》  
-![jobs](/assets/images/20181231FinalSummary/jobs.avif)
+![乔布斯、巴菲特、德鲁克人物传记套装](/assets/images/20181231FinalSummary/jobs.avif)
 
 《货币战争1~5部》   
 ![currency Wars](/assets/images/20181231FinalSummary/currencyWars.avif)
@@ -33816,7 +33810,7 @@ __杭州之旅我路过了钱塘江__
 ![Napoleon Bonaparte](/assets/images/20181231FinalSummary/NapoleonBonaparte.avif)
 
 《李嘉诚传》  
-![superlee](/assets/images/20181231FinalSummary/superlee.avif)
+![《李嘉诚传：荣耀》书封与作者照片](/assets/images/20181231FinalSummary/superlee.avif)
 
 
 #### 晚清的最后十八年 第4部
@@ -33827,7 +33821,7 @@ __杭州之旅我路过了钱塘江__
 
 如果非要我写出推荐的理由,那我只能拿一张照片说明一下:
 
-![Krupp](/assets/images/20181231FinalSummary/Krupp.avif)
+![军事博物馆展出的克虏伯大炮车轮特写](/assets/images/20181231FinalSummary/Krupp.avif)
 
 这是我今年10月份去天津市津南区小镇站 小站练兵园(袁世凯曾经练兵的地方)拍摄的德国克虏伯公司1860左右生产的野炮.
 
@@ -33839,18 +33833,18 @@ __杭州之旅我路过了钱塘江__
 
 所以为了表达我对曾大人的尊重我送曾大人一副对联:
 
-![zengguofan](/assets/images/20181231FinalSummary/zengguofan1.avif)
+![清代官员蜡像馆内景](/assets/images/20181231FinalSummary/zengguofan1.avif)
 
 __求忠臣必于孝子之门__  
 __凡秀才当以天下为任__
 
 #### 晚清重臣李鸿章
 
-![lepetit](/assets/images/20181231FinalSummary/lepetit1.avif)
+![李鸿章身着官服的老照片](/assets/images/20181231FinalSummary/lepetit1.avif)
 
 这位慈祥的老人,改变了中国近代史,被西方人誉为"东方的脾斯麦",中国第一位登上美国时代周刊封面人物,中国历史上第一位欧洲考察的人,第一位... 总计创造 了 47个 中国第一.
 
-![lepetit](/assets/images/20181231FinalSummary/lepetit2.avif)
+![李鸿章与外国使节的合影老照片](/assets/images/20181231FinalSummary/lepetit2.avif)
 > 访问香港的李鸿章与香港总督卜力会面，站与李鸿章右侧者为刘学询，1900年7月。
 
 ![Chinese Minister Li%20Hongzhang And Prince Bismarck](/assets/images/20181231FinalSummary/ChineseMinisterLi%20HongzhangAndPrinceBismarck.avif)
@@ -33888,7 +33882,7 @@ __凡秀才当以天下为任__
 我们再来看看今天的我们,我们心目中按照王阳明的《知行合一》大家也都佩服有实力的人吧.  
 如果你觉得一个富二代 爹妈在一线二线城市给他买套房 帮他摆平了他需要的一切,这个人还没个正经工作,每天都过着养尊处优的生活你会佩服他吗？这不就是我们身边的一些人嘛? 我相信你一定不佩服他,你佩服他的是他有如此有正事的父母.
 
-![5Years Plan](/assets/images/20181231FinalSummary/5YearsPlan.avif)
+![第一个五年计划宣传素描画](/assets/images/20181231FinalSummary/5YearsPlan.avif)
 
 我从2013年开始制定自己的第一个五年计划,现在2018年了,我没有给自己一个满意的答卷,看着我的五年计划 勉强完成70%的程度,我很惭愧. 我承认我说了大话,我向那些看到我制定五年计划的各位,以及我的高中老师,深表歉意. 我确实在富二代的面前抬不起头,我的父亲没有正事,一切需要我自己白手起家.
 
@@ -33942,7 +33936,7 @@ _图片引用自百度百科_
 
 乔布斯的一生是不是传奇我不知道,我觉得至少我通过苹果的这副键盘敲出了一栋100w+楼房.
 
-![applekeyboard](/assets/images/20181231FinalSummary/applekeyboard.avif)
+![白色 Apple Magic Keyboard 无线键盘](/assets/images/20181231FinalSummary/applekeyboard.avif)
 
 是的 我是一个Apple iOS Developer,这位伟人不为人知的一面的值得学习.
 
@@ -33964,7 +33958,7 @@ _图片引用自百度百科_
 
 这里要说一下这个怡和置地,它的前身是[怡和洋行](https://baike.baidu.com/item/%E6%80%A1%E5%92%8C%E6%B4%8B%E8%A1%8C/5039743?fr=aladdin)(英资企业)由两名苏格兰裔英国人威廉·渣甸（William Jardine，1784年～1843年）及詹姆士·马地臣（James Matheson，一译“孖地臣”，1796年～1878年）在中国广州创办,就是当年林则徐虎门销烟,捣毁东印度公司的鸦片,实际上背后是怡和洋行在掌控,因为林则徐侵犯了怡和洋行的利益在华利益,这位渣甸老板在英国女皇面前游说,挑起了1840年的鸦片战争.
 
-![yihe](/assets/images/20181231FinalSummary/yihe.avif)
+![北京颐和园东宫门建筑](/assets/images/20181231FinalSummary/yihe.avif)
 
 怡和洋行旧址 _图片引自百度百科_
 
@@ -34003,13 +33997,13 @@ _图片引用自百度百科_
 
 __机械键盘__
 
-![keyboard](/assets/images/20181231FinalSummary/keyboard.avif)
+![黑色机械键盘放在布面上](/assets/images/20181231FinalSummary/keyboard.avif)
 
 > 这机械键盘,确实很好,周末在家写代码非常流畅顺手.￥519
 
 __iPhone X 256G 美版__
 
-![i Phone X](/assets/images/20181231FinalSummary/iPhoneX.avif)
+![iPhone X 放在浅蓝色布面上](/assets/images/20181231FinalSummary/iPhoneX.avif)
 > 同事去美国帮忙代购的,作为一个iOS developer,我也是忍受了4年iPhone6,确实卡的不行了,￥8000
 
 __Apple Watch 3__
@@ -34020,19 +34014,19 @@ __Apple Watch 3__
 
 __PC__
 
-![PC](/assets/images/20181231FinalSummary/PC.avif)
+![红色主题的DIY电脑主机内部，可见水冷与机箱风扇](/assets/images/20181231FinalSummary/PC.avif)
 > 为了学习机器学习买了个1050Ti,很久没DIY了,整套自己的买的装的.16G DDR4 2400内存,240G+120G两块三星固态硬盘,i5 8400 CPU, 技嘉Z370主板 总造价 ￥5547.  
 > 我已经把旧的那个200+贱卖了.
 
 __BOSE 降噪耳机__
 
-![bose](/assets/images/20181231FinalSummary/bose.avif)
+![黑色Bose头戴式降噪耳机放在布面上](/assets/images/20181231FinalSummary/bose.avif)
 > 双11 打算买个程序员梦想中的耳机 ￥1888
 
 
 __小牛 N1s 动力版__
 
-![n1s](/assets/images/20181231FinalSummary/n1s.avif)
+![银色九号电动踏板车停在街头](/assets/images/20181231FinalSummary/n1s.avif)
 > 上班的代步工具.￥7399
 
 今年败家花了 ￥26541. 
@@ -34113,7 +34107,7 @@ __小牛 N1s 动力版__
 
 今年的十一假期我去了阔别11年的天津,去看看07年去过的身影,11年前还没有GPS定位的地图,我却依然能找到方向.
 
-![sun](/assets/images/20181231FinalSummary/sun.avif)
+![五张泛黄的老黑白全家福照片](/assets/images/20181231FinalSummary/sun.avif)
 
 这是我在天津找到家族百年以来唯一留下仅存的几张照片,我曾祖父,曾祖母,我的父亲和姑姑.现在看到这显得无比珍贵.
 
@@ -34181,7 +34175,7 @@ Published At: 2018-12-21 10:12:07 +0000
 
 这几天比较忙,今天给大家带来的是抖音的转场动画实现 废话不多说上图
 
-![transition](/assets/images/20181221AwemeTransition/transition.avif)
+![彩色方块网格组成的转场动画](/assets/images/20181221AwemeTransition/transition.avif)
 
 这里需要用到前一篇文章的上下滑[demo](https://github.com/sunyazhou13/AwemeDemo)
 
@@ -34780,7 +34774,7 @@ hi 大家好 又跟大家见面了,今天给大家分享的是抖音的点赞动
 
 结束的时候大概是这样的
 
-![like Animation](/assets/images/20181127LikeAnimation/likeAnimation5.avif)
+![贝塞尔曲线上各点坐标计算示意图](/assets/images/20181127LikeAnimation/likeAnimation5.avif)
 
 结束的时候实际上是一个从 上一次动画执行完成的path向 一条线上三个点的path过渡的过程,直到最后隐藏消失.
 
@@ -34892,7 +34886,7 @@ pathAnim.duration = duration * 0.8f;
 
 下图是从开始到结束点过渡的动画.
 
-![like Animation](/assets/images/20181127LikeAnimation/likeAnimation5.avif)
+![贝塞尔曲线上各点坐标计算示意图](/assets/images/20181127LikeAnimation/likeAnimation5.avif)
 
 剩余的工作就是做个普通的动画的 基本没什么了.
 
@@ -35314,7 +35308,7 @@ Published At: 2018-11-08 11:52:06 +0000
 
 上图看下
 
-![final](/assets/images/20181108AwemeAlbumAnimation/final.avif)
+![黑胶唱片旋转并飘出音符的专辑动画最终效果](/assets/images/20181108AwemeAlbumAnimation/final.avif)
 
 再看下抖音的
 
@@ -35330,7 +35324,7 @@ Published At: 2018-11-08 11:52:06 +0000
 2. Background Layer 
 3. Album (UIImageView)
 
-![album](/assets/images/20181108AwemeAlbumAnimation/album1.avif)
+![唱片动画图层结构：容器视图、黑胶背景层与封面 ImageView](/assets/images/20181108AwemeAlbumAnimation/album1.avif)
 
 我们首先写个 `MusicAlbumView` 继承自UIView
 
@@ -35438,7 +35432,7 @@ self.album.layer.masksToBounds = YES;
 
 加完效果是这样的
 
-![album](/assets/images/20181108AwemeAlbumAnimation/album2.avif)
+![黑胶唱片旋转动画，中央显示歌手头像封面](/assets/images/20181108AwemeAlbumAnimation/album2.avif)
 
 
 #### 如何实现弧度动画
@@ -35447,7 +35441,7 @@ self.album.layer.masksToBounds = YES;
 
 现仔细观察一下动画的音符
 
-![album](/assets/images/20181108AwemeAlbumAnimation/album3.avif)
+![唱片动画播放中，黑胶唱片移入视图并出现音符](/assets/images/20181108AwemeAlbumAnimation/album3.avif)
 
 
 这是一张音符动画 它的运动轨迹大概是这样的
@@ -35555,7 +35549,7 @@ layer.frame = CGRectMake(beginPoint.x, beginPoint.y, 10, 10);
 
 我们来看下 简单一个音符 沿着贝塞尔曲线运动
 
-![album](/assets/images/20181108AwemeAlbumAnimation/album4.avif)
+![唱片动画的空白过渡帧](/assets/images/20181108AwemeAlbumAnimation/album4.avif)
 
 好下面的工作就是 加旋转 透明 缩放动画
 
@@ -35702,7 +35696,7 @@ animationGroup.beginTime = CACurrentMediaTime() + delayTime;
 完成之后 就是这样了
 
 
-![final](/assets/images/20181108AwemeAlbumAnimation/final.avif)
+![黑胶唱片旋转并飘出音符的专辑动画最终效果](/assets/images/20181108AwemeAlbumAnimation/final.avif)
 
 
 # 总结
@@ -35761,7 +35755,7 @@ _tableView.contentInset = UIEdgeInsetsMake(SCREEN_HEIGHT, 0, SCREEN_HEIGHT * 3, 
 
 我画个图演示一下.
 
-![Aweme Demo](/assets/images/20181106AwemeTopBottomScrollDemo/AwemeDemo2.avif)
+![TableView 内容范围与显示范围示意图](/assets/images/20181106AwemeTopBottomScrollDemo/AwemeDemo2.avif)
 
 
 
@@ -35929,7 +35923,7 @@ Published At: 2018-10-29 18:13:15 +0000
 
 写了一个简单的利用 透明度和 缩放 实现的 数字倍数动画 
 
-![demo](/assets/images/20181029LabelDanceAnimation/danceLabel.avif)
+![白色背景上的字符与蓝色方块的 Label 动画](/assets/images/20181029LabelDanceAnimation/danceLabel.avif)
 
 
 # 实现思路
@@ -36403,7 +36397,7 @@ Published At: 2018-09-02 12:12:51 +0000
 
 # 前言
 
-![beacon](/assets/images/20180902Beacon/beacon.avif)
+![海边日落时的白色灯塔](/assets/images/20180902Beacon/beacon.avif)
 
 
 荷兰🇳🇱被称为"海上马车夫"，今天讲述的故事与海上马车夫的有关的爱情故事，但它属于东方，属于中国。
@@ -36477,7 +36471,7 @@ Published At: 2018-08-17 17:19:23 +0000
 
 * build setting中开启符号表
 
-![enable Dysm](/assets/images/20180817CPUThreadDebug/enableDysm.avif)
+![项目中启用 dSYM 的配置界面](/assets/images/20180817CPUThreadDebug/enableDysm.avif)
 
 
 
@@ -36521,20 +36515,20 @@ for (int i = 0; i < count; i++) {
 
 然后看下控制台 过滤一下 ASLR我们log中的键入内容
 
-![consolo Debug](/assets/images/20180817CPUThreadDebug/consoloDebug.avif)
+![终端中的调试错误日志，红框标出关键行](/assets/images/20180817CPUThreadDebug/consoloDebug.avif)
 
 
 然后 点击 工程中的Product 
 
-![products](/assets/images/20180817CPUThreadDebug/products.avif)
+![Finder 中的 Products 目录，com_kwai_gif.app 被选中](/assets/images/20180817CPUThreadDebug/products.avif)
 
 右键 show in finder
 
-![product Dir](/assets/images/20180817CPUThreadDebug/productDir.avif)
+![Finder 中的 Debug symbols 文件列表](/assets/images/20180817CPUThreadDebug/productDir.avif)
 
 下一步骤 打开终端 cd 到这这个目录(可以打开终端 输入 cd 空格 拖拽那个文件夹)
 
-![dir Final](/assets/images/20180817CPUThreadDebug/dirFinal.avif)
+![Mac 终端中的工具目录列表](/assets/images/20180817CPUThreadDebug/dirFinal.avif)
 
 然后 `pwd`一下 看看
 
@@ -36543,7 +36537,7 @@ for (int i = 0; i < count; i++) {
 
 找到我们第一条首地址
 
-![importent](/assets/images/20180817CPUThreadDebug/importent.avif)
+![终端中的重要提示信息](/assets/images/20180817CPUThreadDebug/importent.avif)
 
 > 注意:__这一步非常重要 如果不好使,请重试几次.__
 
@@ -36559,32 +36553,32 @@ atos -arch arm64 -o com_kwai_gif.app.dSYM/Contents/Resources/DWARF/com_kwai_gif 
 
 首先在控制台顶部的面板点击
 
-![breakpoint](/assets/images/20180817CPUThreadDebug/breakpoint1.avif)
+![Xcode 调试工具栏，红框标出暂停按钮](/assets/images/20180817CPUThreadDebug/breakpoint1.avif)
 
 
 然后 在 consolo中输入 `bt` 
 
-![main](/assets/images/20180817CPUThreadDebug/main.avif)
+![终端中 LLDB 调试命令输出](/assets/images/20180817CPUThreadDebug/main.avif)
 
 
 
 如果看到 如下内容说明已经成功.
 
-![main Result](/assets/images/20180817CPUThreadDebug/mainResult.avif)
+![main 函数对应的汇编代码](/assets/images/20180817CPUThreadDebug/mainResult.avif)
 
 ## 4.真机运行 找出未知线程
 
 首先点击Xcode工程中的Profile运行`instruments`,我这里是运行工程之后 Xcode9.4可以无缝转换到`instruments`
 
-![instruments](/assets/images/20180817CPUThreadDebug/instruments0.avif)
+![Instruments 性能分析工具的 CPU 仪表盘（17%）](/assets/images/20180817CPUThreadDebug/instruments0.avif)
 
 我们找到相关线程 没有名称也不知道对象叫什么 就一个十六进制地址
 
-![instruments](/assets/images/20180817CPUThreadDebug/instruments2.avif)
+![Instruments 中的符号地址列表](/assets/images/20180817CPUThreadDebug/instruments2.avif)
 
 我们随便找个地址 在终端中输入 
 
-![instruments](/assets/images/20180817CPUThreadDebug/instruments3.avif)
+![崩溃日志中的 MGF_shutdown 地址信息](/assets/images/20180817CPUThreadDebug/instruments3.avif)
 
 
 好了 如果有问题 请删除product和符号表重新编译
@@ -36643,7 +36637,7 @@ iOS10 引入了一种新的、产生触觉反馈的方式， 帮助用户认识�
 
 > 下图开启 声音与触感
 > 手机 -- 设置 -- 声音与触感 -- 系统触感反馈(打开)
-> ![setting](/assets/images/20180813TapticEngineFeedback/setting.avif)
+> ![iOS 设置的声音与触感页面，多个开关开启](/assets/images/20180813TapticEngineFeedback/setting.avif)
  
 
 ### 调用相关振动代码实现振动功能
@@ -36787,7 +36781,7 @@ Published At: 2018-07-23 18:22:05 +0000
 
 # 利用UIToolBar做高斯模糊背景
 
-![blur](/assets/images/20180723ToolBarBlur/blur.avif)
+![iOS 工具栏毛玻璃模糊效果](/assets/images/20180723ToolBarBlur/blur.avif)
 
 ``` objc
 - (UIView *)containerBackgroundView {
@@ -37056,12 +37050,12 @@ Published At: 2018-06-15 10:10:58 +0000
 
 # 使用NSAttributeString实现不同颜色大小显示
 
-![richtext](/assets/images/20180615NSAttributeString/richtext.avif)
+![字体排版术语标注图：ascender、cap height、baseline、descender](/assets/images/20180615NSAttributeString/richtext.avif)
 # 前言
 
 最近开发需求遇到一个比较简单但又棘手的问题.先看需求
 
-![NS Attribute String](/assets/images/20180615NSAttributeString/NSAttributeString1.avif)
+![NSAttributedString 演示：红色文字「2分12秒」](/assets/images/20180615NSAttributeString/NSAttributeString1.avif)
 
 一个`UILabel`显示不同大小颜色的字符串,当然我们首先的想到属性字符串,但是注意: 我们这里要处理国际化完成的字符串也就是说：
 
@@ -37148,7 +37142,7 @@ Published At: 2018-06-15 10:10:58 +0000
 
 看下显示结果
 
-![arrtributestring](/assets/images/20180615NSAttributeString/arrtributestring1.avif)
+![iPhone 屏幕上红色文字「2秒13秒」](/assets/images/20180615NSAttributeString/arrtributestring1.avif)
 
 > 是不是看上去很好
 
@@ -37167,7 +37161,7 @@ if (@available(iOS 9.0, *)) {
 
 但是这么实现有个Bug 当遇到同样字符串的时候就会匹配错位, 如图
 
-![NS Attribute String Bug](/assets/images/20180615NSAttributeString/NSAttributeStringBug1.avif)
+![界面显示「0分0秒」的 NSAttributedString 演示](/assets/images/20180615NSAttributeString/NSAttributeStringBug1.avif)
 
 错误的原因显然大家都了解
 
@@ -37226,7 +37220,7 @@ if (@available(iOS 9.0, *)) {
 
 看下显示结果
 
-![attributestring](/assets/images/20180615NSAttributeString/attributestring2.avif)
+![iPhone 屏幕上红色文字「2秒13秒」的另一处演示](/assets/images/20180615NSAttributeString/attributestring2.avif)
 
 完美实现
 
@@ -38098,7 +38092,7 @@ Published At: 2018-05-07 14:59:41 +0000
 声音变声一般都是发生在 一端采集录制另一端播放音频, 忽略中间的转码过程,在输入输出的中间过程中进行相应的音频参数就实现了变声. 
 
 下图是AVAudioSession的工作流
-![ASPG Intro](/assets/images/20180507AudioUnit/ASPGIntro.avif)
+![Audio Session 架构图：输入设备、App 与输出](/assets/images/20180507AudioUnit/ASPGIntro.avif)
 
 大家常用的变声方案有很多:
 
@@ -38119,7 +38113,7 @@ Published At: 2018-05-07 14:59:41 +0000
 
 下图是KX 驱动连线图 windows平台 
 
-![kx](/assets/images/20180507AudioUnit/kx.avif)
+![Audio Unit 组件连接图（Complex Graph）](/assets/images/20180507AudioUnit/kx.avif)
 
 ## AudioUnit介绍
 
@@ -39033,7 +39027,7 @@ int CFRunLoopRunSpecific(runloop, modeName, seconds, stopAfterHandle) {
 
 从上面代码可以看到，`RunLoop` 的核心是基于 `mach port` 的，其进入休眠时调用的函数是 `mach_msg()`。为了解释这个逻辑，下面稍微介绍一下 `OSX/iOS` 的系统架构。
 
-![Run Loop](/assets/images/20180402RunLoop/RunLoop3.avif)
+![iOS 系统分层图：应用层、应用框架层、核心框架层与 Darwin](/assets/images/20180402RunLoop/RunLoop3.avif)
 
 苹果官方将整个系统大致划分为上述4个层次：
 应用层包括用户能接触到的图形应用，例如 `Spotlight`、`Aqua`、`SpringBoard` 等。
@@ -39043,7 +39037,7 @@ int CFRunLoopRunSpecific(runloop, modeName, seconds, stopAfterHandle) {
 
 __我们在深入看一下 Darwin 这个核心的架构：__
 
-![Run Loop](/assets/images/20180402RunLoop/RunLoop4.avif)
+![Darwin 架构图：libSystem、内核态、BSD、Mach 与硬件](/assets/images/20180402RunLoop/RunLoop4.avif)
 
 其中，在硬件层上面的三个组成部分：`Mach`、`BSD`、`IOKit` (还包括一些上面没标注的内容)，共同组成了 `XNU` 内核。
 `XNU` 内核的内环被称作 `Mach`，其作为一个微内核，仅提供了诸如处理器调度、`IPC` (进程间通信)等非常少量的基础服务。  
@@ -39085,7 +39079,7 @@ mach_msg_return_t mach_msg(
 
 为了实现消息的发送和接收，`mach_msg()` 函数实际上是调用了一个 `Mach` 陷阱 `(trap)`，即函数`mach_msg_trap()`，陷阱这个概念在 `Mach` 中等同于系统调用。当你在用户态调用`mach_msg_trap()` 时会触发陷阱机制，切换到内核态；内核态中内核实现的 `mach_msg()` 函数会完成实际的工作，如下图：
 
-![Run Loop](/assets/images/20180402RunLoop/RunLoop5.avif)
+![用户态与内核态的系统调用流程图](/assets/images/20180402RunLoop/RunLoop5.avif)
 
 这些概念可以参考维基百科: [System_call](http://en.wikipedia.org/wiki/System_call)、[Trap_(computing)](http://en.wikipedia.org/wiki/Trap_(computing))。
 
@@ -39533,7 +39527,7 @@ Published At: 2018-03-08 11:14:12 +0000
 
 # 什么是符号表?
 
-![home Page Log](/assets/images/20180308WhatIsThedSYM/homePageLog.avif)
+![iOS 符号还原工具介绍：atos、lbmacho、bitcode、demangle](/assets/images/20180308WhatIsThedSYM/homePageLog.avif)
 
 # 前言
 
@@ -39557,7 +39551,7 @@ iOS 开发中经常回定位 bug 通过崩溃堆栈,此时我们需要借助符�
 
 举一个例子：
 
-![stack Symbol](/assets/images/20180308WhatIsThedSYM/stackSymbol.avif)
+![崩溃堆栈符号化前后对比](/assets/images/20180308WhatIsThedSYM/stackSymbol.avif)
 
 上图是我们通过符号表来解析出来崩溃堆栈的调用
 
@@ -39565,7 +39559,7 @@ iOS 开发中经常回定位 bug 通过崩溃堆栈,此时我们需要借助符�
 
 iOS平台中，`dSYM`文件是指具有调试信息的目标文件，文件名通常为： `com.公司名.dSYM`。如下图所示：
 
-![testd SYM](/assets/images/20180308WhatIsThedSYM/testdSYM.avif)
+![dSYM 文件夹内的 Test.app.dSYM 文件，红箭头标注](/assets/images/20180308WhatIsThedSYM/testdSYM.avif)
 
 一般都是和Xcode 工程名的 aget一样的名字
 
@@ -39575,9 +39569,9 @@ iOS平台中，`dSYM`文件是指具有调试信息的目标文件，文件名�
 
 一般情况下，项目编译完`dSYM`文件跟`app`文件在同一个目录下，下面以`XCode`作为IDE详细说明定位`dSYM`文件
 
-![d SYM](/assets/images/20180308WhatIsThedSYM/dSYM1.avif)
+![Xcode 导航器右键 App，红框标出 Show in Finder](/assets/images/20180308WhatIsThedSYM/dSYM1.avif)
 
-![d SYM](/assets/images/20180308WhatIsThedSYM/dSYM2.avif)
+![Finder 中 Release-iphoneos 目录下的 .dSYM 文件](/assets/images/20180308WhatIsThedSYM/dSYM2.avif)
 
 > 这里用 release 模式做的测试 
 
@@ -39592,21 +39586,21 @@ XCode在 `Release`编译环境下默认会生成`dSYM`文件，而`Debug`编译�
 `XCode -> Build Settings -> Code Generation -> Generate Debug Symbols -> Yes`  
 `XCode -> Build Settings -> Build Option -> Debug Information Format -> DWARF with dSYM File`
 
-![d SYM](/assets/images/20180308WhatIsThedSYM/dSYM3.avif)  
-![d SYM](/assets/images/20180308WhatIsThedSYM/dSYM4.avif)
+![Xcode Build Settings 中 Debug Information Format 设为 DWARF with dSYM File](/assets/images/20180308WhatIsThedSYM/dSYM3.avif)  
+![Xcode Build Settings 中 Generate Debug Symbols 设为 Yes](/assets/images/20180308WhatIsThedSYM/dSYM4.avif)
 
 #### 开启Bitcode之后需要注意哪些问题?
 
 * 在点`Upload to App Store`上传到`App Store`服务器的时候需要声明符号文件(`dSYM`文件)的生成:
 
-![d SYM](/assets/images/20180308WhatIsThedSYM/dSYM5.avif)
+![Xcode 导出 IPA 时勾选包含 app symbols 以符号化崩溃日志](/assets/images/20180308WhatIsThedSYM/dSYM5.avif)
 
 * 在配置符号表文件之前，需要从App Store中把该版本对应的dSYM文件下载回本地,然后用符号表工具生成和上传符号表文件。
 
 这里找回`ipa`版本对应的dSYM文件有两种方式
 
 1. 通过Xcode的归档文件找回dSYM,打开`Xcode` 顶部菜单栏 -> `Window` -> `Organizer` 窗口,如下图:
-	![Bitcoded SYM](/assets/images/20180308WhatIsThedSYM/BitcodedSYM2.avif)  
+	![Xcode 的 Window 菜单，Organizer 项被选中](/assets/images/20180308WhatIsThedSYM/BitcodedSYM2.avif)  
 	打开 `Xcode` 顶部菜单栏，选择`Archive` 标签:   
 	![Bitcoded SYM](/assets/images/20180308WhatIsThedSYM/BitcodedSYM3.avif)  
 	找到发布的归档包，右键点击对应归档包，选择`Show in Finder`操作:  
@@ -39618,7 +39612,7 @@ XCode在 `Release`编译环境下默认会生成`dSYM`文件，而`Debug`编译�
 	
 2. 通过[iTunes Connect](https://itunesconnect.apple.com/)找回
 	
-	![itunes Connect](/assets/images/20180308WhatIsThedSYM/itunesConnect.avif)
+	![iTunes Connect 构建版本页面，红框标出构建版本](/assets/images/20180308WhatIsThedSYM/itunesConnect.avif)
 	
 	在“所有构件版本（All Builds）”中选择某一个版本，点“下载`dSYM`（Download dSYM）”下载dSYM文件.
 	
@@ -39718,7 +39712,7 @@ Published At: 2018-03-05 12:11:41 +0000
 * 着色指定：当座标系统生成出带座标的绘图数据后就需要送入着色器，着色器指定了这些线框的填充颜色或纹理。
 * 渲染：着色器将绘图数据加上着色数据后就被送入渲染器，渲染器根据绘图数据描述，将像素填充到描述的线框组里并送入帧缓存，然后然后送入显示器，显示器获取到帧缓存的数据后再根据数据的描述来绘图到屏幕上。
 
-![render](/assets/images/20180305ComputerGraphicsRenderingProcess/render1.avif)
+![渲染流程图，展示颜色指定、渲染与屏幕输出](/assets/images/20180305ComputerGraphicsRenderingProcess/render1.avif)
 
 
 ## 像素与点（point）与点（dot）
@@ -39748,7 +39742,7 @@ HiDPI是苹果的一项绘图技术，结合这种技术，计算机座标系统
 由于像素是一组色彩数据，所以绘图数据在经过着色器后才包含了它。举个例子，绘图数据在送入着色器前是描述一个100x100的矩形，经过着色器指定色彩属性后会被送入一个HiDPI系统，这个系统将200x200个像素的数据添加到绘图数据里。在经过渲染器后，相当于将200x200个像素填充进100x100这个矩形线框。
 
 
-![render](/assets/images/20180305ComputerGraphicsRenderingProcess/render2.avif)
+![渐变色卡对照：0到1红色渐变与小方块](/assets/images/20180305ComputerGraphicsRenderingProcess/render2.avif)
 
 ## 帧缓存与显示器屏幕
 
@@ -39776,7 +39770,7 @@ Published At: 2018-03-04 16:56:06 +0000
 
 # Learning AV Foundation(五)播放视频
 
-![5k Airplay](/assets/images/20180304LearningAVFoundationPlayingVideo/5kAirplay.avif)
+![iTunes 中将视频投屏到 Apple TV 的界面](/assets/images/20180304LearningAVFoundationPlayingVideo/5kAirplay.avif)
 
 # 前言
 
@@ -39822,15 +39816,15 @@ Published At: 2018-03-04 16:56:06 +0000
 如下图:
 
 __AVLayerVideoGravityResizeAspect__保持缩放比例
-![AV Layer Video Gravity Resize Aspect](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResizeAspect.avif)
+![视频填充模式 ResizeAspect：保持比例留黑边示意](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResizeAspect.avif)
 
 __AVLayerVideoGravityResizeAspectFill__填充
-![AV Layer Video Gravity Resize Aspect Fill](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResizeAspectFill.avif)
+![视频填充模式 ResizeAspectFill：保持比例裁剪填充示意](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResizeAspectFill.avif)
 
 
 __AVLayerVideoGravityResize__拉伸
 
-![AV Layer Video Gravity Resize](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResize.avif)
+![视频填充模式 Resize：铺满屏幕示意](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResize.avif)
 
 
 
@@ -40462,7 +40456,7 @@ Published At: 2018-02-04 12:24:30 +0000
 
 # NLP分词WordEmbeding
 
-![wordembeding](/assets/images/20180204WordEmbeding/wordembeding.avif)
+![word2vec 词向量关系图（深色背景）](/assets/images/20180204WordEmbeding/wordembeding.avif)
 
 # 前言
 
@@ -40559,17 +40553,17 @@ Published At: 2018-01-13 22:27:18 +0000
 
 我这里用`MAMP`举例说明一下
 
-![mamp](/assets/images/20180113PythonMySQL/mamp1.avif)
+![MAMP 官网首页，展示 MAMP 免费版与 PRO 版下载入口](/assets/images/20180113PythonMySQL/mamp1.avif)
 
 打开之后  
-![mamp](/assets/images/20180113PythonMySQL/mamp2.avif)
+![MAMP 应用主窗口，含偏好设置、WebStart 与停止服务器按钮](/assets/images/20180113PythonMySQL/mamp2.avif)
 
 #### Web服务启动中相关配置
 
 开启`Apatch Server`和`MySQL Server`服务(右上角).
 然后点击`Perferences`,进行本地端口配置.
 
-![mamp](/assets/images/20180113PythonMySQL/mamp3.avif)
+![MAMP 偏好设置 Ports 标签页，显示 Apache/Nginx/MySQL 端口配置](/assets/images/20180113PythonMySQL/mamp3.avif)
 
 这里有两种默认配置(红色框选部分) 
 
@@ -40579,31 +40573,31 @@ Published At: 2018-01-13 22:27:18 +0000
 `8888`是服务的端口
 
 下面这张图可以选择文件根目录
-![mamp](/assets/images/20180113PythonMySQL/mamp4.avif)
+![MAMP 偏好设置 Web Server 标签页，选 Apache 并设置 Document Root](/assets/images/20180113PythonMySQL/mamp4.avif)
 
 什么意思呢?
 
 就是你把网页的相关文件放到 这个文件夹的话
 就会在浏览器上直接浏览.
 
-![mamp](/assets/images/20180113PythonMySQL/mamp2.avif)
+![MAMP 应用主窗口，含偏好设置、WebStart 与停止服务器按钮](/assets/images/20180113PythonMySQL/mamp2.avif)
 
 这张图中间的`Open Start Page`. 
 
-![sql](/assets/images/20180113PythonMySQL/sql1.avif)
+![MAMP 安装成功欢迎页，红框标出 MySQL 连接参数](/assets/images/20180113PythonMySQL/sql1.avif)
 
 
 进入到数据库配置相关
 
 配置数据库名称
-![sql](/assets/images/20180113PythonMySQL/sql2.avif)
+![phpMyAdmin 数据库列表页，红框标出创建数据库输入框](/assets/images/20180113PythonMySQL/sql2.avif)
 
 输入表名
 
-![sql](/assets/images/20180113PythonMySQL/sql3.avif)
+![phpMyAdmin 中选中 test 数据库并准备创建数据表](/assets/images/20180113PythonMySQL/sql3.avif)
 
 配置数据库表
-![sql](/assets/images/20180113PythonMySQL/sql4.avif)
+![phpMyAdmin 建表界面，填写 person 表名与字段](/assets/images/20180113PythonMySQL/sql4.avif)
 
 配置完右侧完成
 
@@ -40647,7 +40641,7 @@ brew install mysql-python
 
 在shell中输入`python`
 
-![pythonshell](/assets/images/20180113PythonMySQL/pythonshell1.avif)
+![终端中的 python 与 sql 命令行操作](/assets/images/20180113PythonMySQL/pythonshell1.avif)
 
 执行
 
@@ -40662,14 +40656,14 @@ import MySQLdb
 #### Navicat 数据的导出导入
 
 这个数据库可视化操作软件大家自行下载吧  
-![navicat](/assets/images/20180113PythonMySQL/navicat1.avif)
+![Navicat Premium 数据库管理工具 logo](/assets/images/20180113PythonMySQL/navicat1.avif)
 
 
 打开之后点击左上角点击新建connect 选择MySQL
-![navicat](/assets/images/20180113PythonMySQL/navicat2.avif)
+![Navicat 中新建连接的菜单](/assets/images/20180113PythonMySQL/navicat2.avif)
 
 接着配置数据库的信息
-![navicat](/assets/images/20180113PythonMySQL/navicat3.avif)
+![Navicat 的 MySQL 新建连接设置对话框](/assets/images/20180113PythonMySQL/navicat3.avif)
 
 这里的名称就是__数据库名称__
 `host`地方本地,如果是远程的话,填写`ip`或者`url`  
@@ -40679,12 +40673,12 @@ import MySQLdb
 
 下面就是连接数据库
 
-![navicat](/assets/images/20180113PythonMySQL/navicat4.avif)
+![Navicat 中展开的数据库连接与数据表列表](/assets/images/20180113PythonMySQL/navicat4.avif)
 
 
 下面这张图就是
 
-![navicat](/assets/images/20180113PythonMySQL/navicat5.avif)
+![Navicat 的导出向导菜单](/assets/images/20180113PythonMySQL/navicat5.avif)
 
 __数据库导出和导入,当然也可以导出导入数据表.__
 
@@ -40786,7 +40780,7 @@ fr.close()
 ![Pythoncode](/assets/images/20180113PythonMySQL/Pythoncode2.avif)
 
 来看下结果
-![sqlresult](/assets/images/20180113PythonMySQL/sqlresult.avif)
+![Navicat 中的数据表结构设计界面](/assets/images/20180113PythonMySQL/sqlresult.avif)
 
 
 #### 更新数据
@@ -41306,7 +41300,7 @@ Published At: 2017-12-31 10:46:20 +0000
 
 从年初我搭建博客开始至今已发表整整45篇.
 
-![blog](/assets/images/20171230FinalSummary/2017FinalSummaryBlog1.avif)
+![2017年度博客文章列表截图，三列展示全年文章](/assets/images/20171230FinalSummary/2017FinalSummaryBlog1.avif)
 
 正如我的**关于**页面说的,我并没有对它的品质太过于苛求,尽量记录一下容易忘记的技术和生活经验. 虽然大家看到这些并没有太过留意,但我自己确觉得如数家珍,毕竟这是一笔财富.当我几年后会看这篇年终总结的时候,希望自己**没有因为虚度年华而悔恨,也没有因为碌碌无为而羞耻**.
 
@@ -41648,7 +41642,7 @@ __他当年高考的时候,数学打了`149`分(150满分),让涛兄很不能释
 
 这一年买了两只毛笔花了大概200多
 
-![Brush](/assets/images/20171230FinalSummary/Brush.avif)
+![礼盒装的红木毛笔，放在键盘旁](/assets/images/20171230FinalSummary/Brush.avif)
 
 
 不过用起来确实很好,好马配好鞍,好笔配毛毡.
@@ -41657,7 +41651,7 @@ __他当年高考的时候,数学打了`149`分(150满分),让涛兄很不能释
 
 有幸在百度碰到书法高手-老乡`潘旭`,这个绥棱人真是干啥啥行,写代码飞驰电掣.还有一手好书法.让我这个海伦人很佩服.
 
-![Linzexu](/assets/images/20171230FinalSummary/Linzexu.avif)
+![毛笔书法作品](/assets/images/20171230FinalSummary/Linzexu.avif)
 
 这是林则徐当年写给皇帝的虎门销烟奏折.是我学习书法的最终目标.
 
@@ -41670,18 +41664,18 @@ __他当年高考的时候,数学打了`149`分(150满分),让涛兄很不能释
 
 * 《卑鄙的圣人曹操》1~10部全听完 
 
-![Novel](/assets/images/20171230FinalSummary/Novel1.avif)
+![《卑鄙的圣人曹操》全套装书籍封面](/assets/images/20171230FinalSummary/Novel1.avif)
 
 * 《知行合一 王阳明 》
 
-![Novel](/assets/images/20171230FinalSummary/Novel2.avif)
+![《知行合一王阳明》书籍封面](/assets/images/20171230FinalSummary/Novel2.avif)
 
 * 《大清相国》 陈廷敬   
-![Novel](/assets/images/20171230FinalSummary/Novel3.avif)
+![《大清相国》有声书封面](/assets/images/20171230FinalSummary/Novel3.avif)
 
 * 《晚清的最后十八年》1~3部
 
-![Novel](/assets/images/20171230FinalSummary/Novel4.avif)
+![《晚清最后十八年》全四册书籍封面](/assets/images/20171230FinalSummary/Novel4.avif)
 
 * 《Learn AV Foundation》
 
@@ -41743,7 +41737,7 @@ __他当年高考的时候,数学打了`149`分(150满分),让涛兄很不能释
 
 
 来张海淀驾校的照片.   
-![Driving Licence](/assets/images/20171230FinalSummary/DrivingLicence.avif)
+![作者站在一辆老式拉达轿车前](/assets/images/20171230FinalSummary/DrivingLicence.avif)
 
 说一下考驾照的感触
 
@@ -42376,7 +42370,7 @@ Published At: 2017-10-31 11:32:17 +0000
 不是这个问题不行就那个问题不能满足 
 
 
-![demo](/assets/images/20171031ElegantPresentTransition/demo1.avif)
+![蓝色背景上的绿色方块转场动画演示](/assets/images/20171031ElegantPresentTransition/demo1.avif)
 
 
 根据`Raywenderrich`的教程 我翻译成了 OC 版本 并加了一些小改动 
@@ -42457,7 +42451,7 @@ Published At: 2017-10-25 16:10:35 +0000
 
 比如:
 
-![喵神文章中的](/assets/images/20171025MarkdownSkill/MarkdownSkill.avif)
+![Markdown 错误日志：Figure 4 Logic failure](/assets/images/20171025MarkdownSkill/MarkdownSkill.avif)
 
 
 第一眼我震撼了 原来 markdown 里面还能嵌入这么多好玩的 就这个问题 问了一下喵神
@@ -42535,7 +42529,7 @@ Published At: 2017-10-16 13:00:30 +0000
 
 # 理解UIView的绘制
 
-![UIView渲染](/assets/images/20171016UIViewRendering/UIViewRendering.avif)
+![iPhone 相机取景界面](/assets/images/20171016UIViewRendering/UIViewRendering.avif)
 
 # 前言
 
@@ -42580,7 +42574,7 @@ Published At: 2017-10-16 13:00:30 +0000
 
 上面提到的从`CPU`到`GPU`的过程可用下图表示:
 
-![CPU To GPU](/assets/images/20171016UIViewRendering/CPUToGPU.avif)
+![Core Animation 等图形框架分层图](/assets/images/20171016UIViewRendering/CPUToGPU.avif)
 
 
 下面具体来讨论下这个过程
@@ -42603,7 +42597,7 @@ label.text = @"test";
 
 类似这个样子:
 
-![Draw Rect](/assets/images/20171016UIViewRendering/DrawRect.avif)
+![UIView 与 CALayer 的层次结构图](/assets/images/20171016UIViewRendering/DrawRect.avif)
 
 
 
@@ -42625,7 +42619,7 @@ label.text = @"test";
 在`begin`和`commit`之间做的事情是将`view`增加到`view hierarchy`中，这个时候也不会发生任何绘制的操作。
 当`[CATransaction commit]`执行完后，`CPU`开始绘制这个`view`:
 
-![CPU绘制图](/assets/images/20171016UIViewRendering/CATransactionCommit.avif)
+![UIView 与 CALayer 绘制层次结构图](/assets/images/20171016UIViewRendering/CATransactionCommit.avif)
 
 
 首先`CPU`会为`layer`分配一块内存用来绘制`bitmap`，叫做__`backing store`__  
@@ -42756,7 +42750,7 @@ label.layer.rasterizationScale = label.layer.contentsScale;
 简单的说，这是一种`cache`机制。  
 同样`GPU`的性能也可以通过`instrument`去衡量：
 
-![Rendering Result](/assets/images/20171016UIViewRendering/RenderingResult.avif)
+![绿色界面中带红色对勾的渲染结果](/assets/images/20171016UIViewRendering/RenderingResult.avif)
 
 红色代表`GPU`需要做额外的工作来渲染`View`，绿色代表`GPU`无需做额外的工作来处理`bitmap`。
 
@@ -42961,7 +42955,7 @@ Published At: 2017-09-29 18:01:08 +0000
 
 # 前言
 
-![table](/assets/images/20170929MarkdownTable/table.avif)
+![Markdown 表格语法与对齐示例对照](/assets/images/20170929MarkdownTable/table.avif)
 
 以前总用 markdown 插入表格不成功 这篇分享一下 markdown 如何插入表格
 
@@ -43123,7 +43117,7 @@ __必须到 通用->关于本机->证书信任设置__去信任 证书
 
 最后放上一张截获成功的图 (支付宝的接口)
 
-![Result](/assets/images/20170901CharlesCaptureHttps/Result.avif)
+![Charles 抓包 HTTPS 界面，红框标出证书与请求详情](/assets/images/20170901CharlesCaptureHttps/Result.avif)
 
 全文完
 
@@ -43995,7 +43989,7 @@ typedef NS_ENUM(NSInteger, ARTrackingStateReason) {
 
 #### ARKit捕捉平地
 
-![Plane Detective](/assets/images/20170830ARKit/PlaneDetective.avif)
+![印有 Git 标志的马克杯放在纸上](/assets/images/20170830ARKit/PlaneDetective.avif)
 
 [探测平地demo](https://github.com/sunyazhou13/ARDemos/blob/master/ARDemoPlaneDetective.zip)
 
@@ -44431,7 +44425,7 @@ typedef void(^CompletionHandler)(BOOL complete);
 
 数字音频使用的标准风格最初来自 MP3. ID3 规范定义了80个默认的风格类型及 另外46个 WinAmp 扩展,共计 126个风格. 不过这些都不属于正式格式. 由于 mp3风格的主导地位比较明显, iTunes 没有另造轮子,而是基本遵循 ID3 的风格分类,不过做了点小变化。**iTunes 音乐风格的标号比响应的 ID3标识符大 `1` .**
 
-![gener](/assets/images/20170807LearningAVFoundationAVAssetSenior/gener.avif)
+![音乐风格枚举表：Blues/Rock/Country/Dance/Disco](/assets/images/20170807LearningAVFoundationAVAssetSenior/gener.avif)
 
 虽然 iTunes 使用了 ID3集合中的预定义音乐风格, 不过 iTunes 对电视、电影和有声读物等定义了自己的风格集. Apple's Genre IDs Appendix
 
@@ -44573,7 +44567,7 @@ class API_AVAILABLE(ios(11.0), macos(10.13)) XXXClassA;
 
 如果就工程想使用这种llvm新版特性的话 需要修改 `buid setting`里面的 `Unguarded availability`  如下图:
 
-![availability](/assets/images/20170713ios11NewSkills/availability.avif)
+![Xcode Build Settings 中的 Apple LLVM 语言与安全设置](/assets/images/20170713ios11NewSkills/availability.avif)
 
 ## 静态分析
 
@@ -44585,12 +44579,12 @@ class API_AVAILABLE(ios(11.0), macos(10.13)) XXXClassA;
 
 当我们错误的判断 NSNumber时  静态分析 则给出了提示 
 
-![error](/assets/images/20170713ios11NewSkills/error.avif)
+![Swift 代码中 NSString 相关的编译错误提示](/assets/images/20170713ios11NewSkills/error.avif)
  
 
 在Xcode9 中可以直接把这种倍忽视 的问题改成 当错误处理
 
-![static](/assets/images/20170713ios11NewSkills/static.avif)
+![Xcode Build Settings 中的安全与代码签名选项](/assets/images/20170713ios11NewSkills/static.avif)
 
 ## 开启 LTO 并设置为 Incremental 模式 
 
@@ -44600,13 +44594,13 @@ class API_AVAILABLE(ios(11.0), macos(10.13)) XXXClassA;
 
 对于 LTO，Xcode 9 做出的改进主要是在进一步优化了编译速度。 苹果演示的例子是以某个大型 C++ 工程为参考，对于一次完整链接，Xcode 9 比 Xcode 8 提升了 35%；对于一次增量链接，Xcode 9 比 Xcode 8 提升了近 60%。
 
-![lto](/assets/images/20170713ios11NewSkills/lto1.avif)
+![大型 C++ 项目 Clean Link 耗时对比图表](/assets/images/20170713ios11NewSkills/lto1.avif)
 
-![lto](/assets/images/20170713ios11NewSkills/lto2.avif)
+![Xcode 8 与 9 增量链接耗时对比图表](/assets/images/20170713ios11NewSkills/lto2.avif)
 
 开启LTO
 
-![LTO](/assets/images/20170713ios11NewSkills/LTO.avif)
+![Xcode Build Settings 中 Link-Time Optimization 设为 Incremental](/assets/images/20170713ios11NewSkills/LTO.avif)
 
 据说对包大小和运行时速度有 10% 左右的优化
 
@@ -44652,7 +44646,7 @@ HSV即Hue, Saturation, Value.
 什么意思呢？
 先看一张图
 
-![hsv](/assets/images/20170704Arc4RandomColor/hsv.avif)
+![HSV 色彩空间圆柱模型图](/assets/images/20170704Arc4RandomColor/hsv.avif)
 
 HSV这个color space可以用上图的圆柱体来表示。
 Hue代表从0°到360°的不同颜色.
@@ -45389,7 +45383,7 @@ Published At: 2017-06-20 15:07:33 +0000
 
 # Xcode开启静态分析器
 
-![static](/assets/images/20170620EnableStaticAnalyer/static.avif)
+![音频频谱分析图（Spectrum Analyzer）](/assets/images/20170620EnableStaticAnalyer/static.avif)
 
 
 
@@ -45455,7 +45449,7 @@ __attribute__((deprecated("此方法已弃用,请使用xxxxx:方法")));
 
 这样调用的时候就直接显示警告了 告诉当前方法传入URL被弃用
 
-![code](/assets/images/20170616HowToDeprecatedAMothodInObjC/code.avif)
+![Objective-C 中标记方法废弃的代码片段](/assets/images/20170616HowToDeprecatedAMothodInObjC/code.avif)
 
 
 
@@ -45481,18 +45475,18 @@ Published At: 2017-06-16 11:07:46 +0000
 今天小伙伴(王可成)发现Xcode有个很方便的功能 可以真机无线调试运行
 
 看一张图  
-![debug](/assets/images/20170616XcodeDebugViaWireless/debug.avif)
+![Xcode 无线调试设备界面，手机放在键盘上](/assets/images/20170616XcodeDebugViaWireless/debug.avif)
 
 
 ### 配置
 
 第一步 选择设备选项
 
-![setting](/assets/images/20170616XcodeDebugViaWireless/setting1.avif)
+![Xcode scheme 的 Build 菜单，显示 Build Succeeded](/assets/images/20170616XcodeDebugViaWireless/setting1.avif)
 
 第二步 点勾选 via network
 
-![setting](/assets/images/20170616XcodeDebugViaWireless/setting2.avif)
+![iPhone 模拟器的应用安装确认对话框](/assets/images/20170616XcodeDebugViaWireless/setting2.avif)
 
 剩下的工作就是拔掉那个我们非常讨厌而且有不得不用还死贵且总折头处的白色数据线了
 
@@ -45516,7 +45510,7 @@ Published At: 2017-06-16 10:11:19 +0000
 
 # Learning AV Foundation(四)AVAsset元数据(基础篇)
 
-![Album Detail](/assets/images/20170616LearningAVFoundationAVAssetBasic/AlbumDetail.avif)
+![App Store 中的应用详情页](/assets/images/20170616LearningAVFoundationAVAssetBasic/AlbumDetail.avif)
 
 # 前言
 本篇讲述的`AVAsset`元数据(可以简单理解成 比如一个mp3音频格式的model信息. title:xxxx, art:刘德华, album:专辑 爱你一万年.... 等这些数据的来源). 当然这种意义上的字段信息 属于`AVAsset`的一个属性。`AV Foundation`通过`AVAsset`封装来处理各种音频的元数据, __比如从mp3文件中解析出来封面图(artwork)__等。 本章的具体内容如下:
@@ -45758,7 +45752,7 @@ typedef enum AVKeyValueStatus : NSInteger {
 	`QuickTime`是苹果自己开发的一种跨平台媒体架构, 其中一部分是Quick File Format规范, 定义了 .mov文件的内部结构.`QuickTime`文件由一种称为`atom`的数据结构组成. 一般规则是这样的:
 	一个`atom`包含了描述媒体资源的某一方面的数据, 或者嵌套包含其它`atom`,但不能两者都包含.有时候苹果自己的方法实现可能会违背这一规则.`atom`以一种复杂的树状结构组合在一起, 详细的对布局、音频样本格式、视频帧信息乃至需要呈现的元数据信息(作者,版权等)做了描述.   
 
-	![atom](/assets/images/20170616LearningAVFoundationAVAssetBasic/atom.avif)
+	![铁臂阿童木卡通形象](/assets/images/20170616LearningAVFoundationAVAssetBasic/atom.avif)
 	*为了能记住`atom`我把它戏称为`阿童木`哈哈-跟阿童木压根没啥关系*.  
 	
 	了解`QuickTime`的一个好办法是用十六进制编辑器中打开一个.mov格式的文件.(常见的十六进制编辑器有Hex Fiend或Synalyze It! Pro).典型的十六进制工具会将一个真实的`QuickTime`文件的数据显示出来,但其中的结构和`atom`间的关系不是很直观能理解,推荐苹果有一个`Atom Inspector`工具.这个工具将atom结构以`NSOutlineView`(树形UI控件类似UITableView)方式显示.所以`atom`的树形瓜西会很清晰的看到,这个工具还提供一个小型的十六进制查看器,可以从中查看到__实际字节布局__.
@@ -45771,8 +45765,6 @@ typedef enum AVKeyValueStatus : NSInteger {
 	下图就是atom格式
 	![Quick Time Atom Structure New](/assets/images/20170616LearningAVFoundationAVAssetBasic/QuickTimeAtomStructureNew.avif)
 	
-	*atom格式*
-	
 	__`QuickTime`文件最少包含三个高级的`atom`__
 	
 	* __用于描述文件类型和兼容类型的`fypy`__
@@ -45781,7 +45773,6 @@ typedef enum AVKeyValueStatus : NSInteger {
 	
 	下图是我实际测试一个mov文件的atom
 	![Quick Time Atom Structure Real](/assets/images/20170616LearningAVFoundationAVAssetBasic/QuickTimeAtomStructureReal.avif)
-	*实测*
 	
 	当处理QuickTime电影时会遇到两种类型的元数据. 标准的`QuickTime`元数据由`Final Cut Pro X`这样的工具编写, 位于/moov/meta/plist中, 它的key几乎都具有com.apple.quicktime前缀. 其它类型的数据被认为是`QuickTime`用户数据, 保存在/moov/udta/中.`QuickTime`用户数据可以包含播放器需要查找的标准数据,eg: 歌曲的演唱者或版权信息, 除此之外还可以包含任何对应用程序有帮助的信息.  上述两种元数据类型在	`AV Foundation`中都是可以读写的.  
 	如果想了解更多`QuickTime`细节可以查看[Quick Time Format Specification](https://developer.apple.com/library/content/documentation/QuickTime/QTFF/QTFFPreface/qtffPreface.html)官方文档(400多页).  
@@ -45791,10 +45782,8 @@ typedef enum AVKeyValueStatus : NSInteger {
 
 	MPEG-4 Part 14是定义MP4文件格式的规范. `MP4`直接派生自`QuickTime`文件格式,所以`MP4`文件格式与`QuickTime`文件结构很类似. 其实有时候能解析一种文件类型的工具也适用于其它文件类型.`MP4`文件也由成为`atom`的数据结构组成.技术上讲,`MPEG-4`规范将这些称为`boxes`,因为其大部分来自于`QuickTime`所以大家都还是把它成为`atom`.  
 	![mp4Atom Book](/assets/images/20170616LearningAVFoundationAVAssetBasic/mp4AtomBook.avif)
-	*MPEG-4 atom结构*
 	
 	![mp4Atom](/assets/images/20170616LearningAVFoundationAVAssetBasic/mp4Atom.avif)
-	*MPEG-4 atom结构 实测结果*
 	
 	`MPEG-4`文件的元数据保存在`/moov/udat/meta/ilst`中. 对于`atom`中使用key没有标准, 大家都墨守成规的遵循苹果尚未发布的iTunes元数据规范中对key的定义. 虽然没有正式的发布,但iTunes元数据格式的相关文档已经在网上广为人知了(我就很纳闷 这算是发了版本还是没发,发了怎么还是尚未公布,没发怎么又广为人知...). 可以参考mp4v2库文档了解更多mp4内容.
 	
@@ -45810,8 +45799,7 @@ typedef enum AVKeyValueStatus : NSInteger {
 	
 	`MP3`文件和`MPEG-4 (.mp4)`、`QuickTime(.mov)`有显著区别,`MP3`不使用容器格式,而使用__编码音频数据__,文件开头通常包含可选元数据的结构块.`mp3`文件使用一种称为ID3v2的格式来保存关于音频内容的描述信息,包含: artist(艺术家)、演唱者、album(所属专辑)、音乐风格等.  
 	`ID3`数据很easy,`mp3`前10个字节带有嵌入的元数据, 这10个字节定义了`ID3`块的头部.10个字节中的前三个字节始终为'49 44 33'(ID3,用于表示一个`ID3v2标签`,后面两个字姐用于定义主版本信息,既`2、3、4`和版本号.剩余字节用于定义标志集合及ID3快的大小.
-	![ID3Header](/assets/images/20170616LearningAVFoundationAVAssetBasic/ID3Header.avif)
-	*ID3 header*
+	![ID3 Header 结构表格：Version/Revision/Flags/Size](/assets/images/20170616LearningAVFoundationAVAssetBasic/ID3Header.avif)
 	
 	`ID3`块中剩下的数据都是用于描述不同元数据的的key-value键值对的帧.每一帧都有一个__实际标签名称的10字节的头__,之后的4字节表示尺寸,再之后的两个字节用来定义选项标志.
 
@@ -45821,8 +45809,7 @@ typedef enum AVKeyValueStatus : NSInteger {
 	帧剩下的字节包含了实际的元数据值.如果值是文本类型tag中的第一个字节包含了实际的元数据值.如果值是文本类型,tag中的第一个字节用来定义编码类型. eg:Ox00, 代表:`ISO-8859=1`,也支持其它类型的编码。如下图ID3结构示意图.
 	__`AV Foundation`支持读取`ID3v2`标签的的所有版本, 但不支持写入.MP3格式收到专利限制.所以`AV Foundation`无法支持对MP3或ID3数据进行编码.__ 不过最近听说德国的MP3专利研究所说专利打算撤销因为`AAC`格式将有更好的效果相对于MP3而言.看看后续苹果API变动会不会增加修改MP3的数据吧.
 	
-	![ID3Structure](/assets/images/20170616LearningAVFoundationAVAssetBasic/ID3Structure.avif)
-	*ID3v2 结构图*
+	![MP3 文件的 ID3v2 结构图](/assets/images/20170616LearningAVFoundationAVAssetBasic/ID3Structure.avif)
 	
 > `AV Foundation`支持所有`ID3v2`标签格式的读取操作,但是`ID3v2`是要加星号的.`ID3v2.2`的布局和`ID3v2.3`及之后版本的布局不同. 需要注意:有些标签由3个字符组成,而不是4个字符, 比如一首歌曲的标注信息, 当标签为`ID3v2.2`时,是被保存到COM帧中,但当同一首歌使用`ID3v2.3`标签或更新版本的标签时,歌曲的标注信息会被保存在COMM帧中,框架定义的字符常量只适用于`ID3v2.3`及以后版本,后续demo中我们通过代码演示如何向前兼容`ID3v2.2`.
 
@@ -45835,7 +45822,7 @@ typedef enum AVKeyValueStatus : NSInteger {
 
 读取具体资源元数据的接口可以使用`AVMetadataItem`类提供的方法访问`QuickTime`、`MPEG-4 atom`和`ID3`帧中的元数据进行访问. 
 `AVAsset`和`AVAssetTrack`提供了两种方法可以获取相关元数据.但是有各自的适用范围.了解适用范围之前首先要知道 __键空间__(key space)的含义. `AV Foundation`使用__键空间(key space)__作为将相关键组合在一起的方法, 可以实现对`AVMetadataItem`实例集合的筛选.每个资源至少包含两个键空间,以便从中获取元数据.
-![keyspace](/assets/images/20170616LearningAVFoundationAVAssetBasic/keyspace.avif)
+![iTunes、QuickTime、ID3 元数据 key space 对照表](/assets/images/20170616LearningAVFoundationAVAssetBasic/keyspace.avif)
 
 `Common`键空间用来定义所有支持媒体类型的键, 包括: 曲名、歌手、插图信息等常见元素. 这提供了一种对所有支持的媒体格式进行一定级别的元数据标准化过程.我们可以从`Common`键空间查询 资源或者曲目的`commonMetadata`属性来获取元数据 这个属性会返回一个包含所有可用元数据的数组
 
@@ -45962,7 +45949,7 @@ Published At: 2017-05-30 20:32:33 +0000
 # OpenGL编程语言-glsl基础
 
 # 前言  
-![Opengl Vbo Shader Glsl Vao GPU](/assets/images/20170530OpenGLglslLanguage/OpenglVboShaderGlslVaoGPU.avif)
+![标注 GPU、MEMORY、PROCESSOR 的电路板特写](/assets/images/20170530OpenGLglslLanguage/OpenglVboShaderGlslVaoGPU.avif)
 
 最近在研究OpenGL 被各种陌生的名词虐成狗,所以记录下来一些学习知识点供学习和参考.
 
@@ -46386,7 +46373,7 @@ Published At: 2017-05-09 17:41:17 +0000
 
 # 如何在macOS/MAC OS X上创建替身文件
 
-![symboliclink](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/symboliclink.avif)
+![蓝光下的服务器机房](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/symboliclink.avif)
 
 ### 前言
 
@@ -46412,11 +46399,11 @@ Published At: 2017-05-09 17:41:17 +0000
 
 
 如下图:
-![step](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step1.avif)
+![Xcode 中创建符号链接的代码，红框标注路径参数](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step1.avif)
 
 本想把它直接copy过去, 但可能存在以后升级问题,后续判断各种版本 删除旧的版本逻辑处理比较麻烦,于是想到用替身的方式实现
 
-![step](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step2.avif)
+![终端中执行 swift 命令创建符号链接](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step2.avif)
 
 使用这种方式创建替身:
 
@@ -46435,7 +46422,7 @@ Published At: 2017-05-09 17:41:17 +0000
 *注意:`createSymbolicLinkAtPath:withDestinationPath:error:`方法 第一个参数`LinkAtPath`是`desc`,它是放替身文件的位置. 第二个参数`DestinationPath`是`homePath`代表本地文件的原始路径,这里用工程目录的文件是为了方便,切记不要和 copyItem方法搞混*
 
 
-![step](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step3.avif)
+![Finder 中显示的 sin-1.0.0.pkg 安装包](/assets/images/20170509HowToCreateSymbolicLinkOnMacosInCode/step3.avif)
 
 
 ### 总结
@@ -46455,7 +46442,7 @@ Published At: 2017-04-29 09:15:21 +0000
 
 # 向往计算机科学相关专业的必学经典
 
-![album](/assets/images/20170429CmputerScienceAndTechnologyClassic/album.avif)
+![青海西海镇草原上的蒸汽火车](/assets/images/20170429CmputerScienceAndTechnologyClassic/album.avif)
 
 # 前言
 > 无论是何时毕业,何时参加工作,我的这篇文章将是大家迈进大学校门之前或者过程中荐举之章. __学习好一定要坚持下去,学习不好并不代表以后没有机会__, 如果你大学想学的是计算机相关专业,我可以把我之所学和必备的一些学习装备合盘托出毫无保留的告诉你, 并切能节省大部分学习开支.
@@ -46463,7 +46450,7 @@ Published At: 2017-04-29 09:15:21 +0000
 # 计算机专业学习路线
 
 [计算机专业学习路线](https://hackway.org/docs/cs/intro)  
-![learn CS Line](/assets/images/20170429CmputerScienceAndTechnologyClassic/learnCSLine.avif)
+![蓝桥云课的计算机专业学习路线网页](/assets/images/20170429CmputerScienceAndTechnologyClassic/learnCSLine.avif)
 
 据说站长是北大学生，参考美国名校的计算机培养方案，整理的计算机专业学习路线。
 
@@ -46485,7 +46472,7 @@ Published At: 2017-04-29 09:15:21 +0000
 ![Data Structure](/assets/images/20170429CmputerScienceAndTechnologyClassic/DataStructure.avif)
 
 * [鸟哥的Linux私房菜 （基础学习篇 第三版）](https://item.jd.com/10064429.html) __必学__  
-![linux](/assets/images/20170429CmputerScienceAndTechnologyClassic/linux.avif) 
+![《鸟哥的 Linux 私房菜 基础学习篇》书封](/assets/images/20170429CmputerScienceAndTechnologyClassic/linux.avif) 
 
 *[Linux Torvalds博客](https://github.com/torvalds)*
 
@@ -46493,7 +46480,7 @@ Published At: 2017-04-29 09:15:21 +0000
 ![Cplusplus](/assets/images/20170429CmputerScienceAndTechnologyClassic/Cplusplus.avif)
 
 * Git   
-![git](/assets/images/20170429CmputerScienceAndTechnologyClassic/git.avif)
+![《Git 版本控制管理》O'Reilly 中文版书封](/assets/images/20170429CmputerScienceAndTechnologyClassic/git.avif)
 
 * 数据库  
 ![sqlite](/assets/images/20170429CmputerScienceAndTechnologyClassic/sqlite.avif)  
@@ -46519,7 +46506,7 @@ Published At: 2017-04-29 09:15:21 +0000
 * [唐巧博客](http://blog.devtang.com/2014/07/27/ios-levelup-tips/)
 
 下图是我的reeder  
-![Reeder Detail](/assets/images/20170429CmputerScienceAndTechnologyClassic/ReederDetail.avif)
+![备忘录中的 iOS 开发知识点积累笔记](/assets/images/20170429CmputerScienceAndTechnologyClassic/ReederDetail.avif)
 
  
 ### 装备
@@ -46626,7 +46613,7 @@ Published At: 2017-04-20 16:35:42 +0000
 
 # 如何在iOS/macOS系统中创建文件时创建唯一的文件名
 
-![Stock Photo](/assets/images/20170420UniqueFilenameInSystem/StockPhoto.avif)
+![木桌上的三张彩色软盘](/assets/images/20170420UniqueFilenameInSystem/StockPhoto.avif)
 
 ## 前言
 
@@ -46655,10 +46642,10 @@ Published At: 2017-04-20 16:35:42 +0000
 ![before](/assets/images/20170420UniqueFilenameInSystem/before.avif)
 
 过程中
-![after](/assets/images/20170420UniqueFilenameInSystem/after.avif)
+![Objective-C 录音代码：创建并配置 AVAudioRecorder](/assets/images/20170420UniqueFilenameInSystem/after.avif)
 
 完成之后
-![done](/assets/images/20170420UniqueFilenameInSystem/done.avif)
+![Objective-C 录音代码：audioRecorder 初始化参数](/assets/images/20170420UniqueFilenameInSystem/done.avif)
 
 *__切记文件后缀需要 加上 `XXXXXX`__* 几个`X`就代表几位`数字+字母`混合 
 *注意*:最好是6个X或者6个以上 [参考Linux](http://man7.org/linux/man-pages/man3/mkstemp.3.html)
@@ -46682,7 +46669,7 @@ Published At: 2017-04-06 10:36:30 +0000
 
 # Xcode快捷键
 
-![shortcuts](/assets/images/20170406XcodeShortcuts/cover.avif)
+![白色苹果 Magic Keyboard 无线键盘](/assets/images/20170406XcodeShortcuts/cover.avif)
 
 
 前言
@@ -46692,7 +46679,7 @@ Published At: 2017-04-06 10:36:30 +0000
 隐藏左侧面板
 --
 
-![Command](/assets/images/20170406XcodeShortcuts/Command0.avif)
+![Xcode 导航器与终端中的编译报错](/assets/images/20170406XcodeShortcuts/Command0.avif)
 
 > **command+0**=显示/隐藏左侧面板
 
@@ -46706,7 +46693,7 @@ Published At: 2017-04-06 10:36:30 +0000
 隐藏debug区域
 --
 
-![Command Shift Y](/assets/images/20170406XcodeShortcuts/CommandShiftY.avif)
+![终端中的 Swift 编译错误信息](/assets/images/20170406XcodeShortcuts/CommandShiftY.avif)
 
 > **command+shift+y**=显示/隐藏底部控制等调试区域
 
@@ -46903,7 +46890,7 @@ Published At: 2017-03-28 09:40:18 +0000
 
 # Learning AV Foundation(三)AVAudioRecorder
 
-![cover](/assets/images/20170328LearningAVFoundationAVAudioRecorder/cover.avif)
+![录音室电容麦克风特写](/assets/images/20170328LearningAVFoundationAVAudioRecorder/cover.avif)
 
 前言
 --
@@ -47071,15 +47058,13 @@ CF_ENUM(AudioFormatID)
 __音频队列服务分为3个部分:__
 > * 3个缓冲器
 > * 1个缓冲队列
-> * 1个回调
-
-**1. 下面是录音的音频队列服务的工作原理:**
+> * 1个回调1. 下面是录音的音频队列服务的工作原理:**
 
 ![Queue Service Record](/assets/images/20170328LearningAVFoundationAVAudioRecorder/QueueServiceRecord.avif)
 
 **2. 下面是播放音频的音频队列服务的工作原理;**
 
-![Queue Service Play](/assets/images/20170328LearningAVFoundationAVAudioRecorder/QueueServicePlay.avif)
+![音频队列服务（Audio Queue Services）架构图](/assets/images/20170328LearningAVFoundationAVAudioRecorder/QueueServicePlay.avif)
 
 当然处理这些不需要我们自己去写C语言函数实现 有个开源库[FreeStreamer](https://github.com/sunyazhou13/FreeStreamer)
 
@@ -47149,10 +47134,10 @@ FreeStreamer使用
 
 下一步 配置 plist文件访问权限信息 可以参考[Access privacy-sensitive data](https://www.sunyazhou.com/2017/03/AccessPrivacySensitive/)这篇文章把访问权限需要的 信息填充上.
 
-![plist1](/assets/images/20170328LearningAVFoundationAVAudioRecorder/FillInfo.avif)
+![Xcode 中添加自定义 Build Setting](/assets/images/20170328LearningAVFoundationAVAudioRecorder/FillInfo.avif)
 
 然后选择SourceCode 
-![plist2](/assets/images/20170328LearningAVFoundationAVAudioRecorder/SourceCode.avif)
+![代码中设置音频文件路径的代码片段](/assets/images/20170328LearningAVFoundationAVAudioRecorder/SourceCode.avif)
 
 填写上
 
@@ -48093,7 +48078,7 @@ Published At: 2017-03-17 10:26:06 +0000
 
 # Learning AV Foundation(二)AVAudioPlayer
 
-![AVAudioPlayer](/assets/images/20170317LearningAVFoundationAVAudioPlayer/cover.avif)
+![木质底座上的黑胶唱机](/assets/images/20170317LearningAVFoundationAVAudioPlayer/cover.avif)
 
 开篇
 --
@@ -48157,8 +48142,6 @@ Published At: 2017-03-17 10:26:06 +0000
 * 协调你的app的音频播放和系统以及其他app行为（例如有电话时需要打断，电话结束时需要恢复，按下静音按钮时是否歌曲也要静音等）
 
 ![aspg intro](https://developer.apple.com/library/content/documentation/Audio/Conceptual/AudioSessionProgrammingGuide/Art/aspg_intro_2x.png)
-
-*注：AVAudioSession iOS6以后使用 以前叫AudioSession*
 
 如何使用`AVAudioPlayer`
 --
@@ -48536,7 +48519,7 @@ typedef NS_ENUM(NSUInteger, AVAudioSessionRouteChangeReason)
 
 下面我介绍一些好玩的
 
-![demo](/assets/images/20170317LearningAVFoundationAVAudioPlayer/demo.avif)
+![iPhone 音乐播放器 App 播放界面截图](/assets/images/20170317LearningAVFoundationAVAudioPlayer/demo.avif)
 
 前面说的一些后台设置信息显示的内容就是上图所示 在锁屏的时候显示
 
@@ -48616,7 +48599,7 @@ Published At: 2017-03-11 12:38:53 +0000
 
 # Learning AV Foundation(一)汉字语音朗读
 
-![AVSpeechSynthesizer](/assets/images/20170311LearningAVFoundationAVSpeechSynthesizer/Cover.avif)
+![《Learning AV Foundation》书封](/assets/images/20170311LearningAVFoundationAVSpeechSynthesizer/Cover.avif)
 
 前言
 
@@ -48633,10 +48616,10 @@ AVFoundation整体架构
 
 研究这个功能之前先介绍一下`AV Foundation`整体架构
 
-![iOS](/assets/images/20170311LearningAVFoundationAVSpeechSynthesizer/frameworksBlockDiagram.avif)  
+![iOS 音视频框架分层架构图](/assets/images/20170311LearningAVFoundationAVSpeechSynthesizer/frameworksBlockDiagram.avif)  
 这是iOS上的架构设计 (上图)  
 
-![iOS](/assets/images/20170311LearningAVFoundationAVSpeechSynthesizer/frameworksBlockDiagramOSX.avif)  
+![macOS 音视频框架分层架构图](/assets/images/20170311LearningAVFoundationAVSpeechSynthesizer/frameworksBlockDiagramOSX.avif)  
 这是macOS上的架构设计(上图)
 
 
@@ -48880,7 +48863,7 @@ Published At: 2017-02-22 16:17:00 +0000
 
 # macOS上模拟发送键盘事件
 
-![Cover](/assets/images/20170222macOSsimulateKeyboradNSEvent/Cover.avif)
+![深空灰 MacBook Pro 正面，屏幕显示橙色壁纸](/assets/images/20170222macOSsimulateKeyboradNSEvent/Cover.avif)
 
 
 
@@ -49206,9 +49189,9 @@ Published At: 2017-02-17 10:01:19 +0000
 修改scheme切换启动语言
 --
 
-![图1](/assets/images/20170217iOSInternationalizationLanguageSkills/AppleLanguages1.avif)
+![Xcode 项目 Localizations 本地化配置界面](/assets/images/20170217iOSInternationalizationLanguageSkills/AppleLanguages1.avif)
 
-![图2](/assets/images/20170217iOSInternationalizationLanguageSkills/AppleLanguages2.avif)
+![Xcode 的 App Information 与 Localizations 设置](/assets/images/20170217iOSInternationalizationLanguageSkills/AppleLanguages2.avif)
 
 > `-AppleLanguages (zh-Hans)` 代表简体中文  
 > `-AppleLanguages (zh-Hant)` 代表繁体中文  
@@ -49300,7 +49283,7 @@ DFS需求背景
 	3. 如何处理根层文件夹没有文件那么文件目录也需要创建
 	
 举例例子
-![DFS](/assets/images/20170210DFSAlgorithm/DFS1.avif)
+![Finder 目录树，展示文件系统层级结构](/assets/images/20170210DFSAlgorithm/DFS1.avif)
 
 这种文件夹如何 `此文件夹为空且是叶子结点` 走上传逻辑(就是发个 http请求 create一下 dir就行了) 我们要的结果是 过滤出这个路径走上传逻辑 创建一下这个最深处目录 那么下次再遇到它的父目录 `/1/` 的话应该就不用创建了.
 
@@ -49336,7 +49319,7 @@ DFS需求背景
     }];
 }
 ```
-![DFS](/assets/images/20170210DFSAlgorithm/DFS2.avif)
+![DFS 演示应用窗口，中央有上传按钮](/assets/images/20170210DFSAlgorithm/DFS2.avif)
 
 然后  
 
@@ -49443,9 +49426,9 @@ DFS需求背景
 > talk is cheap, show me the result.  
 
 下面是我扫描本地`下载`目录的结果
-![DFS](/assets/images/20170210DFSAlgorithm/DFS3.avif)
+![文件扫描结果表格，列出路径、大小与耗时](/assets/images/20170210DFSAlgorithm/DFS3.avif)
 
-![Result](/assets/images/20170210DFSAlgorithm/Result.avif)
+![终端输出的文件上传命令行日志](/assets/images/20170210DFSAlgorithm/Result.avif)
 
 结果还是比较快的 
 
@@ -49468,7 +49451,7 @@ Published At: 2017-02-09 19:35:45 +0000
 
 # 如何使用git管理代码
 
-![guide](/assets/images/20170209HowToUseGitManageCode/guide.avif)
+![Git 常用命令速查表（彩色分类表格）](/assets/images/20170209HowToUseGitManageCode/guide.avif)
 
 
 # 全局配置git
@@ -50002,7 +49985,7 @@ Published At: 2017-01-13 11:38:30 +0000
 
 ## 开发总结
 
-![macOS icon](/assets/images/20170113LearningmacOSdevelopmentShortcut/CocoaProgrammingForOSX.avif)
+![《Cocoa Programming for OSX》书封（The Big Nerd Ranch Guide）](/assets/images/20170113LearningmacOSdevelopmentShortcut/CocoaProgrammingForOSX.avif)
 
 1. 学习完所有__[raywenderlich](https://www.raywenderlich.com/category/macos)__的__macOS__开发教程
 2. __[Cocoa Programming for OS X (5th Edition)](https://pan.baidu.com/s/1nuMnePj)__必看(英文版没有中文)

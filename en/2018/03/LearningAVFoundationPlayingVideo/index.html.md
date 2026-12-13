@@ -10,7 +10,7 @@ mermaid: false
 
 ---
 
-![5k Airplay](/assets/images/20180304LearningAVFoundationPlayingVideo/5kAirplay.avif)
+![iTunes interface for AirPlaying video to Apple TV](/assets/images/20180304LearningAVFoundationPlayingVideo/5kAirplay.avif)
 
 # Preface
 
@@ -56,15 +56,15 @@ To create an `AVPlayerLayer`, you instantiate an `AVPlayer` object. `AVPlayerLay
 As shown below:
 
 __AVLayerVideoGravityResizeAspect__ maintains the aspect ratio
-![AV Layer Video Gravity Resize Aspect](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResizeAspect.avif)
+![Video gravity ResizeAspect: keeping aspect ratio with letterbox](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResizeAspect.avif)
 
 __AVLayerVideoGravityResizeAspectFill__ fills the frame
-![AV Layer Video Gravity Resize Aspect Fill](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResizeAspectFill.avif)
+![Video gravity ResizeAspectFill: filling with aspect ratio and cropping](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResizeAspectFill.avif)
 
 
 __AVLayerVideoGravityResize__ stretches
 
-![AV Layer Video Gravity Resize](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResize.avif)
+![Video gravity Resize: filling the screen illustration](/assets/images/20180304LearningAVFoundationPlayingVideo/AVLayerVideoGravityResize.avif)
 
 
 

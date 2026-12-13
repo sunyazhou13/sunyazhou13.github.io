@@ -9,7 +9,7 @@ math: false
 mermaid: true
 ---
 
-![cover](/assets/images/20260828LocalLLMMarkdownTranslator/cover.avif)
+![本地 LLM Markdown 翻译器配图：用 Ollama 翻译博客，完全免费断网可用](/assets/images/20260828LocalLLMMarkdownTranslator/cover.avif)
 
 # 前言
 

@@ -57,7 +57,7 @@ hi 大家好 又跟大家见面了,今天给大家分享的是抖音的点赞动
 
 结束的时候大概是这样的
 
-![like Animation](/assets/images/20181127LikeAnimation/likeAnimation5.avif)
+![贝塞尔曲线上各点坐标计算示意图](/assets/images/20181127LikeAnimation/likeAnimation5.avif)
 
 结束的时候实际上是一个从 上一次动画执行完成的path向 一条线上三个点的path过渡的过程,直到最后隐藏消失.
 
@@ -169,7 +169,7 @@ pathAnim.duration = duration * 0.8f;
 
 下图是从开始到结束点过渡的动画.
 
-![like Animation](/assets/images/20181127LikeAnimation/likeAnimation5.avif)
+![贝塞尔曲线上各点坐标计算示意图](/assets/images/20181127LikeAnimation/likeAnimation5.avif)
 
 剩余的工作就是做个普通的动画的 基本没什么了.
 

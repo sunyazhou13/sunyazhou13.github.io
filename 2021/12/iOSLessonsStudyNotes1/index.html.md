@@ -49,7 +49,7 @@ iOS 开发者需要掌握的整个基础知识，按照 App 的开发流程（�
 
 ### 汇总
 
-![final](/assets/images/20210722iOSLessonsStudyNotes1/final.avif)
+![iOS 类继承关系树状图](/assets/images/20210722iOSLessonsStudyNotes1/final.avif)
 
 # 总结
 
