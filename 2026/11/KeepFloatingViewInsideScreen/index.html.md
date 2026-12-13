@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "让浮动窗口拖不出屏幕：macOS 与 iOS 的边界夹取"
+title: 让浮动窗口拖不出屏幕：macOS 与 iOS 的边界夹取
 description: "从被拖到屏幕外的悬浮工具条说起：用 visibleFrame 做每帧四边夹取，用绝对增量替代逐帧累加，再把这套办法搬到 iOS 的父视图 bounds 与安全区。两版示意图 + 可直接抄的代码。"
 date: 2026-11-10 04:50 +0000
 categories: [iOS]

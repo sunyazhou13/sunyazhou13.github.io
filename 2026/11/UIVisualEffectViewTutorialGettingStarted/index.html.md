@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "UIVisualEffectView 教程：从入门开始"
+title: UIVisualEffectView 教程：从入门开始
 description: "从像素层面讲清模糊（Gaussian blur）的原理与设计取舍，再用一个童话阅读 App 一步步给界面加上 UIBlurEffect、UIVibrancyEffect 鲜活效果，并处理「减弱透明度」无障碍设置。"
 date: 2026-11-17 08:22 +0000
 categories: [iOS]

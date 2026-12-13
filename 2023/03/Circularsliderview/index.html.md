@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  使用SwiftUI绘制环形 Slider
+title: 使用SwiftUI绘制环形 Slider
 date: 2023-03-17 20:38 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

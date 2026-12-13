@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "RealityKit 三维重建：Object Capture 从拍摄到 USDZ"
+title: RealityKit 三维重建：Object Capture 从拍摄到 USDZ
 description: "Apple 平台的多视角建模方案 RealityKit Object Capture。完整梳理 ObjectCaptureSession 与 PhotogrammetrySession 的属性、配置、状态机与异步回调，并实测三份官方 Demo：iOS LiDAR 扫描、macOS 图片重建、命令行工具。"
 date: 2026-12-11 11:24 +0000
 categories: [iOS]
