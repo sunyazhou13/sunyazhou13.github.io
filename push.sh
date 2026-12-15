@@ -8,8 +8,7 @@ case $input in
         echo "继续提交"
         git add -A
         git commit -m "[sunyazhou][update]1.更新 by shell"
-        git push origin master
-                    exit 1
+        git push origin master && exit 0 || exit 1
         ;;
 
     [nN][oO]|[nN])
@@ -19,5 +18,6 @@ case $input in
 
     *)
     echo "输入错误，请重新输入"
+    exit 1
     ;;
 esac
