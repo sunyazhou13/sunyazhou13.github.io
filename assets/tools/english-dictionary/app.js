@@ -55,6 +55,7 @@
       downloaded: '词库已下载，重新下载',
       downloadPrepare: '准备中…',
       downloadFetching: '下载 ',
+      downloadPart: '部分 {a}-{b}',
       downloadComplete: '全部完成',
       downloadError: '下载中断，请点击重试',
       downloadInterrupted: '下载中断：成功 {ok}/{total}，失败分片: {list}',
@@ -108,6 +109,7 @@
       downloaded: 'Downloaded, re-download',
       downloadPrepare: 'Preparing…',
       downloadFetching: 'Downloading ',
+      downloadPart: 'part {a}-{b}',
       downloadComplete: 'Complete',
       downloadError: 'Download interrupted, click to retry',
       downloadInterrupted: 'Download interrupted: {ok}/{total} done, failed shards: {list}',
@@ -148,16 +150,17 @@
   // ⚠️ CORS 说明：GitHub Releases 下载会 302 重定向到 objects.githubusercontent.com，
   //    该域名不发送 CORS 头，浏览器 fetch 直接报 "Failed to fetch"。
   //    因此必须使用支持 CORS 的源，按优先级排列：
+  // ⚠️ 只保留真正独立的源：sunyazhou13.github.io 因 CNAME 指向 www.sunyazhou.com，
+  //    会 302 回主站，与源 1 共用同一条跨境带宽；并发竞速时反而多占连接、平分限速，
+  //    已移除。三个源按可用性排序，配合错峰启动，避免多连接抢带宽。
   const SHARD_SOURCES = [
     // 1. 站点同源资源目录（词库已归档到本站 assets/tools/english-dictionary/data/）—
-    //    www.sunyazhou.com 实测 3.8MB/s，且与工具页完全同源，无 CORS 无劫持
+    //    与工具页完全同源，无 CORS 无劫持；GitHub Pages 香港/新加坡边缘，慢速时段 ~30-50KB/s
     'https://www.sunyazhou.com/assets/tools/english-dictionary/data/',
-    // 2. GitHub Pages 裸域兜底 — 实测 2MB/s，CORS Access-Control-Allow-Origin: *
-    'https://sunyazhou13.github.io/assets/tools/english-dictionary/data/',
-    // 3. jsDelivr 主域名（独立数据仓 @main）— 兜底，实测 6MB/s
-    'https://cdn.jsdelivr.net/gh/sunyazhou13/english-dictionary-data@main/',
-    // 4. jsDelivr Gcore 节点 — 兜底，与主域缓存独立互备
+    // 2. jsDelivr Gcore 节点（独立数据仓 @main）— 与主域缓存独立互备
     'https://gcore.jsdelivr.net/gh/sunyazhou13/english-dictionary-data@main/',
+    // 3. jsDelivr 主域名（独立数据仓 @main）— 境内常不可达，作为最后兜底
+    'https://cdn.jsdelivr.net/gh/sunyazhou13/english-dictionary-data@main/',
   ];
   const LETTERS = 'abcdefghijklmnopqrstuvwxyz'.split('');
 
@@ -323,8 +326,8 @@
    * init 为透传的 fetch 选项（如 Range 请求头）；超时即 abort，body 读取随之
    * 中断，调用方 catch 后按该源失败处理。
    */
-  async function fetchWithTimeout(url, timeoutMs, sessionSignal, init, asBuffer) {
-    const ctrl = new AbortController();
+  async function fetchWithTimeout(url, timeoutMs, sessionSignal, init, asBuffer, outerCtrl) {
+    const ctrl = outerCtrl || new AbortController();
     linkAbort(sessionSignal, ctrl);
     const timer = setTimeout(() => ctrl.abort(), timeoutMs);
     try {
@@ -360,14 +363,19 @@
     }
   }
 
-  // 单请求超时：jsDelivr 各分片压缩后仅 1.5~1.8MB，但境内慢速时段实测仅 30~50KB/s
-  //（1.6MB 需 40s+，旧 8s 只够下 320KB 必然超时失败）。放宽到 60s：四源并发竞速，
-  // 任一源先完成即返回（raw 秒断不占时），总等待 ≈ 最快源完成时间
-  const SHARD_SOURCE_TIMEOUT_MS = 60000;
-  // 大分片子文件同理：压缩后 1.6~1.9MB，慢速时段 60s 内足够完成（与普通分片同标准）
-  const BIG_SUB_TIMEOUT_MS = 60000;
+  // 单请求超时：本站为 GitHub Pages 香港/新加坡边缘，境内慢速时段实测 ~30-50KB/s。
+  // p_1.json gzip 后 2.9MB，单连接独享带宽也需 60-90s；旧 60s 在并发争抢下必然超时。
+  // 放宽到 180s，并配合错峰竞速 + 大分片串行，单连接独享带宽即可稳定完成。
+  const SHARD_SOURCE_TIMEOUT_MS = 180000;
+  // 大分片子文件同理：压缩后 2.0~2.9MB，慢速时段 180s 内足够完成
+  const BIG_SUB_TIMEOUT_MS = 180000;
   // 成功源记忆键：值为上次成功下载分片的 SHARD_SOURCES 索引
   const SHARD_FAST_SOURCE_KEY = 'ed_shard_fast_source';
+  // 源错峰启动（毫秒）：多源同时发请求会平分同一条跨境带宽，导致所有源都变慢并撞超时。
+  // 首选源独享 8s，仍无响应再依次放行备用源；任一源成功后立即中止其余源释放连接。
+  const SOURCE_STAGGER_MS = [0, 8000, 18000];
+  // 本会话内 404/403 的源负缓存（键：源索引|文件名），避免重试分片时反复撞缺失文件
+  const _deadSources = new Set();
 
   // 大分片专属通道（根治方案）：jsDelivr 对 >20MB 单文件固定返回 403（body 含 "20 MB"），
   // 仅 raw.githubusercontent.com 无此限制，但 raw 在境内对大文件动辄断流（实测 2MB Range
@@ -405,12 +413,10 @@
     } catch (e) { /* ignore */ }
   }
 
-  // 大通道分段下载（根治方案）：raw 单源经实测在境内对大文件动辄断流（2MB Range
-  // 一段 25s 内 0 字节、512KB 一段也仅 47KB/s），再长的超时也只是让用户干等；而
-  // jsDelivr 对 <20MB 文件快且稳（普通分片即证）。故在数据仓库将超限分片拆成
-  // <20MB 子文件（c → c_1/c_2，s → s_1/s_2），此处按拆分清单逐份走普通三源竞速
-  // 下载（单份 ≤13MB，1~3s 可成），再 Object.assign 拼合为一完整分片；某份失败
-  // 原样抛错入失败分片重试。进度经 onStage 上报「部分 x/y」。
+  // 大通道分段下载：数据仓库将 jsDelivr 20MB 上限的超限分片拆成 <20MB 子文件
+  // （c → c_1/c_2，p → p_1/p_2，s → s_1/s_2），此处按拆分清单逐份串行下载，
+  // 让每份独占全部跨境带宽（并发拉取会平分限速、双双撞超时），再 Object.assign
+  // 拼合为一完整分片；某份失败原样抛错入失败分片重试。进度经 onStage 上报「部分 x/y」。
   // @param {Function} [onStage] 可选：下载阶段回调 (stageText)
   const BIG_SPLIT_PARTS = { c: 2, p: 2, s: 2 }; // 大分片 → 子文件份数（与数据仓拆分约定一致）
   async function fetchBigShardSingle(letter, sessionSignal, onStage) {
@@ -420,13 +426,11 @@
       throw new Error('No big-shard split plan for: ' + letter);
     }
     let merged = {};
-    // 子文件并发拉取：c_1/c_2 同 worker 内并发（2 条连接），总耗时减半
-    if (onStage) onStage('部分 1-' + parts);
-    const subs = await Promise.all(
-      Array.from({ length: parts }, (_, i) =>
-        fetchShardJson(letter + '_' + (i + 1), BIG_SUB_TIMEOUT_MS, sessionSignal))
-    );
-    for (const part of subs) merged = Object.assign(merged, part);
+    for (let i = 1; i <= parts; i++) {
+      if (onStage) onStage(T.downloadPart.replace('{a}', String(i)).replace('{b}', String(parts)));
+      const part = await fetchShardJson(letter + '_' + i, BIG_SUB_TIMEOUT_MS, sessionSignal);
+      merged = Object.assign(merged, part);
+    }
     if (!merged || typeof merged !== 'object' || !Object.keys(merged).length) {
       throw new Error('Invalid merged big shard: ' + letter);
     }
@@ -435,19 +439,18 @@
 
   /**
    * 分片下载 —— 按字母路由到普通 / 大分片专属通道：
-   *  - 普通分片：对全部 SHARD_SOURCES 并发竞速（每源独立 8s 超时），
-   *    取第一个成功解析出有效 JSON 的源立即返回（记忆中的源优先排列），
-   *    全部失败才抛错；某源返回 403 且响应体含 "20 MB"（jsDelivr 单文件上限）
-   *    即动态识别为大分片，持久化记忆后本轮立即转入大通道重试。
-   *  - 大分片（已记忆）：避开 jsDelivr 对 >20MB 的必然 403，按拆分清单逐份拉取
-   *    <20MB 子文件（走同一三源竞速通道），Object.assign 拼合为一完整分片，
-   *    经 onStage 上报「部分 x/y」。成功写 IndexedDB 与 _shardCache 由调用方
-   *    负责，失败仍抛错进入失败分片重试。
+   *  - 普通分片：对 SHARD_SOURCES 错峰竞速（首选源独享 8s，再依次放行备用源，
+   *    每源独立 180s 超时），取第一个成功解析出有效 JSON 的源立即返回并中止
+   *    其余连接；404/403 源记入本会话负缓存，全部失败才抛错。某源返回 403 且
+   *    响应体含 "20 MB"（jsDelivr 单文件上限）即动态识别为大分片并转入大通道。
+   *  - 大分片（静态清单或已记忆）：按拆分清单逐份串行拉取 <20MB 子文件
+   *    （走同一错峰竞速通道），Object.assign 拼合为一完整分片，
+   *    经 onStage 上报「部分 x/y」。写 IndexedDB 与 _shardCache 由调用方负责。
    * timeoutMs 可覆盖普通分片默认单请求超时（大分片子文件同样受其约束）。
    * onStage：可选阶段进度回调（大分片拼合时回调「部分 x/y」）。
    * @returns {Promise<object>} 解析后的词库分片 JSON
    */
-async function fetchShardJson(letter, timeoutMs, sessionSignal, onStage) {
+  async function fetchShardJson(letter, timeoutMs, sessionSignal, onStage) {
     const t = timeoutMs || SHARD_SOURCE_TIMEOUT_MS;
     letter = String(letter).toLowerCase();
 
@@ -458,53 +461,78 @@ async function fetchShardJson(letter, timeoutMs, sessionSignal, onStage) {
       return fetchBigShardSingle(letter, sessionSignal, onStage);
     }
 
-    // 固定快源优先顺序（cdn → gcore → raw 兜底），不做成功源记忆：
-    // 双快源实测 ~6MB/s，竞速毫秒级分胜负，旧记忆只会把慢源排前拖慢
-    const order = SHARD_SOURCES.map((_, i) => i);
+    return new Promise((resolve, reject) => {
+      let settled = false;
+      let lastErr = null;
+      let bigHit = false;
+      let remaining = 0;
+      const controllers = new Set();
+      const timers = new Set();
 
-    const attempts = order.map(idx => (async () => {
-      const url = SHARD_SOURCES[idx] + letter + '.json';
-      try {
-        const { resp, text } = await fetchWithTimeout(url, t, sessionSignal);
-        if (resp.ok) {
-          try {
-            const data = JSON.parse(text);
-            if (data && typeof data === 'object') return { ok: true, idx, data };
-          } catch (e) { /* 解析失败按无效 JSON 处理 */ }
-          return { ok: false, idx, err: new Error('Invalid JSON @ ' + SHARD_SOURCES[idx]) };
+      const cleanup = () => {
+        for (const id of timers) clearTimeout(id);
+        timers.clear();
+        for (const c of controllers) { try { c.abort(); } catch (e) {} }
+        controllers.clear();
+      };
+      const finish = (data) => {
+        if (settled) return;
+        settled = true;
+        cleanup();
+        resolve(data);
+      };
+      const fail = () => {
+        if (settled) return;
+        settled = true;
+        cleanup();
+        if (bigHit) {
+          try { rememberBigShard(letter); } catch (e) {}
+          fetchBigShardSingle(letter, sessionSignal, onStage).then(resolve, reject);
+          return;
         }
-        // 403 + "20 MB" 特征 = jsDelivr 单文件 20MB 上限，动态识别为大分片并记忆
-        if (resp.status === 403 && text && text.indexOf(BIG_SHARD_MARKER_20MB) >= 0) {
-          rememberBigShard(letter);
-          return { ok: false, idx, big: true };
-        }
-        return { ok: false, idx, err: new Error('HTTP ' + resp.status + ' @ ' + SHARD_SOURCES[idx]) };
-      } catch (e) {
-        return { ok: false, idx, err: e };
-      }
-    })());
+        reject(lastErr || new Error('All shard sources failed for: ' + letter));
+      };
 
-    // 逐个取最先 settle 的结果：首个成功立即返回并更新记忆；全失败才抛错
-    let lastErr = null;
-    let bigHit = false;
-    let pending = attempts;
-    while (pending.length > 0) {
-      const settled = await Promise.race(
-        pending.map(p => p.then(v => ({ v, p }), e => ({ v: { ok: false, err: e }, p })))
-      );
-      pending = pending.filter(p => p !== settled.p);
-      if (settled.v.ok) {
-        return settled.v.data;
-      }
-      if (settled.v.big) bigHit = true;
-      if (settled.v.err) lastErr = settled.v.err;
-    }
+      SHARD_SOURCES.forEach((base, idx) => {
+        const cacheKey = idx + '|' + letter;
+        if (_deadSources.has(cacheKey)) return;
+        remaining++;
+        const delay = SOURCE_STAGGER_MS[idx] !== undefined
+          ? SOURCE_STAGGER_MS[idx]
+          : SOURCE_STAGGER_MS[SOURCE_STAGGER_MS.length - 1] + (idx - SOURCE_STAGGER_MS.length + 1) * 10000;
+        const startTimer = setTimeout(() => {
+          timers.delete(startTimer);
+          if (settled) return;
+          const ctrl = new AbortController();
+          controllers.add(ctrl);
+          const url = base + letter + '.json';
+          fetchWithTimeout(url, t, sessionSignal, null, false, ctrl).then(({ resp, text }) => {
+            if (resp.ok) {
+              try {
+                const data = JSON.parse(text);
+                if (data && typeof data === 'object') { finish(data); return; }
+              } catch (e) { /* 解析失败按无效 JSON 处理 */ }
+              lastErr = new Error('Invalid JSON @ ' + base);
+            } else if (resp.status === 403 && text && text.indexOf(BIG_SHARD_MARKER_20MB) >= 0) {
+              _deadSources.add(cacheKey);
+              bigHit = true;
+              lastErr = new Error('Big shard 403 @ ' + base);
+            } else {
+              if (resp.status === 404 || resp.status === 403) _deadSources.add(cacheKey);
+              lastErr = new Error('HTTP ' + resp.status + ' @ ' + base);
+            }
+          }).catch(e => {
+            lastErr = e;
+          }).finally(() => {
+            controllers.delete(ctrl);
+            if (!settled && --remaining === 0) fail();
+          });
+        }, delay);
+        timers.add(startTimer);
+      });
 
-    // 动态识别出的大分片：记忆已写入，本轮立即转入大通道重试
-    if (bigHit) {
-      return fetchBigShardSingle(letter, sessionSignal, onStage);
-    }
-    throw lastErr || new Error('All shard sources failed for: ' + letter);
+      if (remaining === 0) fail();
+    });
   }
 
   const _shardCache = {};
@@ -613,8 +641,9 @@ async function fetchShardJson(letter, timeoutMs, sessionSignal, onStage) {
 
       onProgress(done, TOTAL_COUNT, T.downloadPrepare);
 
-      // 6 路并行下载（浏览器对同域名允许 6 个并发连接，充分利用）
-      const CONCURRENCY = 6;
+      // 4 路并行下载：同域名 6 连接虽是浏览器上限，但跨境慢速链路下并发数过多会
+      // 平分带宽、集体逼近超时；4 路在吞吐与稳定性之间取得平衡
+      const CONCURRENCY = 4;
       let failed = [];
       // 大分片（c/s，需拆多份子文件）与普通分片分流：先独占连接快速啃完普通分片，
       // 再单独下大分片（子文件已并发），避免 2 份 ~11MB 子文件与普通分片抢连接导致超时
@@ -633,7 +662,7 @@ async function fetchShardJson(letter, timeoutMs, sessionSignal, onStage) {
           onProgress(done, TOTAL_COUNT, T.downloadFetching + letter.toUpperCase() + '.json …');
           try {
             const data = await fetchShardJson(letter, undefined, undefined, (stage) => {
-              // 大分片分段下载：段进度实时回流（如"下载 S.JSON … 段 1-2"）
+              // 大分片子文件进度实时回流（如"下载 P.JSON … 部分 1-2"）
               onProgress(done, TOTAL_COUNT, T.downloadFetching + letter.toUpperCase() + '.json … ' + stage);
             });
             _shardCache[letter] = data;
@@ -659,9 +688,10 @@ async function fetchShardJson(letter, timeoutMs, sessionSignal, onStage) {
 
       // 阶段一：普通分片全量并发
       await Promise.all(Array.from({ length: Math.min(CONCURRENCY, queue.length) }, downloadWorker));
-      // 阶段二：大分片独占连接（2 个大分片 × 内部分别并发 2 子文件 = 4 条连接，不超上限）
+      // 阶段二：大分片单通道串行（避免多个大分片同时抢 ~30-50KB/s 的跨境带宽，
+      // 每个子文件独占连接，180s 超时内可稳定完成）
       queue = [...bigList];
-      await Promise.all(Array.from({ length: Math.min(2, queue.length) }, downloadWorker));
+      await Promise.all(Array.from({ length: Math.min(1, queue.length) }, downloadWorker));
 
       // ── 收尾校验：以 IndexedDB 里真实存在的 key 为准 ──
       // 只信 fetch/dbPut 的返回值是不够的：事务可能静默回滚、配额可能在半途耗尽、

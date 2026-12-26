@@ -54,4 +54,4 @@ tool_css: /assets/tools/english-dictionary/app.css
 
 </div>
 
-<script type="module" src="/assets/tools/english-dictionary/app.js?v=20260915"></script>
+<script type="module" src="/assets/tools/english-dictionary/app.js?v=20261226a"></script>
