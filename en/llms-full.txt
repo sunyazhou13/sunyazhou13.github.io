@@ -1,7 +1,7 @@
 # llms-full.txt> Full post contents. Each entry carries a concise Markdown path (`/YYYY/MM/slug.md`) plus a legacy mirror (`index.html.md`).
 URL: https://www.sunyazhou.com/en/2026/12/FinalSummary.md
 Mirror: https://www.sunyazhou.com/en/2026/12/FinalSummary/index.html.md
-Published At: 2026-12-26 01:00:00 +0000
+Published At: 2026-12-29 03:45:00 +0000
 
 # 2026 Year-End Summary
 
@@ -402,6 +402,84 @@ That wraps up the gear section. Aside from essentials, some of these were pricey
 In 2026 the apartment was handed over and I moved in, so no more worrying about winter drafts; I patched and mended old things, turned spare time into four desktop tools, added 38 local tools plus bilingual support and image zoom to the blog, never stopped learning, and gradually shifted my direction toward 3D modeling.
 
 AI runs fast — it can do our work now, and maybe in 2027 it can earn our money too. This year was exhausting, but I certainly wasn't idle: I kept learning new things and directed AI to write code. I hope 2027 lets me stay on the road and break through on the new path.
+
+
+
+URL: https://www.sunyazhou.com/en/2026/12/WidgetKitAnimatedAgain.md
+Mirror: https://www.sunyazhou.com/en/2026/12/WidgetKitAnimatedAgain/index.html.md
+Published At: 2026-12-29 02:55:00 +0000
+Description: From _clockHandRotationEffect to ChronoArchiveKit: bypassing SwiftUI's ViewGraph evaluation to build DisplayList and .chrono-timeline archives directly, giving WidgetKit widgets and Live Activities their 60/120 fps continuous animation back — plus a walkthrough of the companion debugging tool ChronoExplorer.
+
+# Fixing Widget Rotation Animation on iOS 26 and Later
+
+![The ChronoArchive widget on an iPhone Home Screen: a record and its label keep spinning in a 60/120 fps continuous animation](/assets/images/20261229WidgetKitAnimatedAgain/chrono-archive-demo.avif)
+
+# Preface
+
+This post reflects strong personal opinions. If you feel uncomfortable while reading, please close it immediately. This article is for personal learning records only. You are welcome to repost or share it under the license terms — please respect the copyright and keep the original link. Thank you for your understanding and cooperation. If you find this site helpful, consider subscribing via RSS. Thanks for your support!
+
+---
+
+> **Original**: [ChronoArchiveKit: Making Widgets Animated Again](https://fatbobman.com/zh/weekly/issue-168/#chronoarchivekit%E8%AE%A9%E5%B0%8F%E7%BB%84%E4%BB%B6%E5%86%8D%E6%AC%A1%E5%8A%A8%E8%B5%B7%E6%9D%A5) — Issue #168 of Fatbobman's Swift Weekly (2026-12-28), by Xu Yang (Fatbobman). This post is my personal study notes.
+
+When WidgetKit first shipped, some developers noticed that an undocumented SwiftUI modifier, `_clockHandRotationEffect`, could be combined with view transforms and masks to produce continuous animation inside a widget — borrowing the rotation mechanism the system provides for clock hands. Apple has since closed that door. WidgetKit does support animation officially nowadays, but it is mostly meant for transitions when data updates, and the duration is capped at two seconds.
+
+While digging into WidgetKit's internals, Kyle Ye of the OpenSwiftUI project found that although SwiftUI imposes a lot of restrictions on animation during the archiving stage, the host process responsible for rendering those archives actually has a much richer animation vocabulary. Based on that insight, Kyle created ChronoArchiveKit. It bypasses SwiftUI's regular ViewGraph evaluation and builds the display list (DisplayList) directly, encoding it in the system's internal Protobuf format, producing the `.chrono-timeline` archives that WidgetKit consumes.
+
+This way you can get 60/120 fps continuous animation on the Home Screen — liquid metaball merging, progressive blur, 3D perspective — without reloading the timeline over and over. The project supports Live Activities as well, and offers two ways to describe a layout: a Swift DSL and plain JSON.
+
+Kyle also open-sourced a companion tool, ChronoExplorer. This native macOS app lets you open widget and Live Activity archives directly, inspect the display lists, assets and interaction regions inside them, and reproduce the rendering through OpenSwiftUI. It also supports comparing multiple timeline entries and environment configurations side by side. Even if you do not care about continuous animation, ChronoExplorer is a genuinely good tool for developing, debugging and verifying widgets and Live Activities.
+
+One caveat: while the core modules of ChronoArchiveKit rely strictly on public APIs, the extension that hands custom archives to the system touches WidgetKit internals. The author explicitly notes that this extension is intended for research, prototyping, and non-App-Store distribution only.
+
+## Running the Demo
+
+Reading the docs is never quite as convincing as running it yourself. I put together a runnable fork with the sample project at [sunyazhou13/ChronoArchiveKit](https://github.com/sunyazhou13/ChronoArchiveKit); the steps below use that repository. The upstream ChronoArchiveKit repository ships no ready-made `.xcodeproj` — its `Example` directory is an iOS sample project generated by [Tuist](https://tuist.io), so the project has to be generated before anything can be built (my demo repository also commits the generated `.xcworkspace`, so you can open it directly).
+
+The requirements are not demanding:
+
+- Xcode 27.2 (the sample targets iOS 18.0; everything worked on an iOS 27.2 simulator)
+- Tuist (`Example/mise.toml` pins the RC version `4.206.0-rc.1`)
+- An Apple Silicon Mac
+
+Once the toolchain is in place, generating the project takes a single command:
+
+```bash
+cd Example
+./setup.sh
+```
+
+The script is straightforward: if `tuist` is already on `PATH`, it runs `tuist install && tuist generate --no-open` directly; otherwise it uses [mise](https://mise.jdx.dev) to install the version pinned in `mise.toml` and then generates. Afterwards you will find `ChronoArchiveKitExample.xcworkspace` in that directory — open it in Xcode and you are set.
+
+From there it is the usual routine: pick the `ChronoArchiveKitExample` scheme and an iPhone simulator, hit `Cmd + R`. If you prefer the command line:
+
+```bash
+xcodebuild -workspace Example/ChronoArchiveKitExample.xcworkspace \
+  -scheme ChronoArchiveKitExample \
+  -destination 'platform=iOS Simulator,name=iPhone 18 Pro' build
+```
+
+![The ChronoArchive sample app running on an iPhone 18 Pro simulator: the Widgets list shows sample cards for a spinning vinyl record, hydration tracking and golden hour, from top to bottom](/assets/images/20261229WidgetKitAnimatedAgain/chrono-archive-gallery.avif)
+
+The app opens on a list of samples. Tap into one and you can switch between four preview surfaces — Small, Medium, Lock Screen and Island — and then use three buttons to verify the whole loop:
+
+1. **Use as Home Screen Widget** — writes the current document into the App Group; go back to the Home Screen, long-press to add a widget, and pick **Published Widget** from the gallery.
+2. **Start Live Activity** — the Now Playing sample is a record spinning at a continuous 60fps, while Push-Ups ships a `+10` `LiveActivityIntent` button; once started, lock the device or swipe home and the Dynamic Island comes alive.
+3. **Edit JSON** — edit the document JSON directly; hitting **Update Live Activity** then patches the running Live Activity in place, without restarting the app.
+
+### A few traps worth knowing
+
+- **Device signing**: the sample's entitlements declare the App Group `group.org.openswiftuiproject.openswiftui.chronoarchivekit.example`. On the simulator, ad-hoc signing (`Sign to Run Locally`) is enough; on a real device you need your own developer account with that App Group capability enabled, or the signing step simply fails.
+- **Works offline**: by default SwiftPM prunes the remote `OpenSwiftUI-spm` dependency (it is only needed when the `OpenSwiftUI` trait is enabled), so the build never has to reach out to GitHub.
+- **What the extension module is for**: `ChronoArchiveExtension` talks to WidgetKit's internal XPC file handles. The author has stated plainly that it is only meant for local development, prototyping and non-App-Store distribution.
+
+## Related Links
+
+- [ChronoArchiveKit](https://github.com/OpenSwiftUIProject/ChronoArchiveKit)
+- [ChronoArchiveKit Demo Repository (with a runnable Example project)](https://github.com/sunyazhou13/ChronoArchiveKit)
+- [ChronoExplorer](https://github.com/OpenSwiftUIProject/ChronoExplorer?utm_source=Fatbobman%20Blog&utm_medium=web)
+- [Fatbobman's Swift Weekly #168: ChronoArchiveKit — Making Widgets Animated Again](https://fatbobman.com/zh/weekly/issue-168/#chronoarchivekit%E8%AE%A9%E5%B0%8F%E7%BB%84%E4%BB%B6%E5%86%8D%E6%AC%A1%E5%8A%A8%E8%B5%B7%E6%9D%A5)
+- [Kuwo Music iOS Widget Adaptation in Practice (2023, Tencent Cloud Developer Community)](https://cloud.tencent.com/developer/article/2371313)
 
 
 
