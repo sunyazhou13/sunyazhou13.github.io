@@ -14,6 +14,10 @@ mermaid: false
 
 # 前言
 
+本文具有强烈的个人感情色彩,如有观看不适,请尽快关闭. 本文仅作为个人学习记录使用,也欢迎在许可协议范围内转载或分享,请尊重版权并且保留原文链接,谢谢您的理解合作. 如果您觉得本站对您能有帮助,您可以使用RSS方式订阅本站,感谢支持!
+
+---
+
 Siri 唤醒时那颗流动的光球，大概是近两年被模仿最多的 UI 元素之一——Apple Intelligence、ChatGPT Voice Mode、各家语音助手，几乎人手一颗「球」。这类效果的实现路径大体分两条：一条是用 SwiftUI 图层堆出来（渐变圆 + blur + 旋转动画），另一条是直接上 GPU，用 shader 程序化地「算」出整个体积。
 
 最近我把两边的代表实现整理进了 [sunyazhou13/SiriRingDemo](https://github.com/sunyazhou13/SiriRingDemo) 这个演示工程，反复对比之后，[Jazzik/AIOrb](https://github.com/Jazzik/AIOrb) 这条 Metal 路线的观感明显更接近 Siri 本尊：它的光不是「贴」上去的，而是从体积里透出来的。这篇文章把 AIOrb 的源码逐层拆开，把每一处视觉背后的数学算清楚——状态机如何参数化、帧率无关的平滑怎么推、音频包络为什么要非对称、三套着色引擎各自的方程。

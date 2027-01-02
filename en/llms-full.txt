@@ -10,6 +10,10 @@ Description: From a full-screen triangle to 56-step volume integration: a deep d
 
 # Preface
 
+This post reflects strong personal opinions. If you feel uncomfortable while reading, please close it immediately. This article is for personal learning records only. You are welcome to repost or share it under the license terms — please respect the copyright and keep the original link. Thank you for your understanding and cooperation. If you find this site helpful, consider subscribing via RSS. Thanks for your support!
+
+---
+
 The fluid orb that appears when Siri wakes up is one of the most imitated UI elements of the past two years — Apple Intelligence, ChatGPT Voice Mode, and nearly every voice assistant ships with one. There are two common implementation paths: stacking SwiftUI layers (gradient circles + blur + rotation), or going straight to the GPU and computing the whole volume procedurally in a shader.
 
 I recently put both approaches side by side in the [sunyazhou13/SiriRingDemo](https://github.com/sunyazhou13/SiriRingDemo) demo project. After comparing them repeatedly, the Metal route taken by [Jazzik/AIOrb](https://github.com/Jazzik/AIOrb) clearly feels closer to the real Siri: its light is not pasted on top — it shines out of a volume. This post dissects the AIOrb source layer by layer and works out the math behind every visual: how the state machine is parameterized, how frame-rate-independent smoothing is derived, why the audio envelope is asymmetric, and the equations of each of the three shading engines.
