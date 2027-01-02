@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 如何使用jekyll发布一篇文章
+description: "给 Jekyll Chirpy 博客补上类似 hexo new 的建文命令：安装 jekyll-compose 插件并用 bundle exec jekyll post 生成文章。"
 date: 2023-02-02 10:21 +0800
 categories: [系统理论实践]
 tags: [Linux, shell]

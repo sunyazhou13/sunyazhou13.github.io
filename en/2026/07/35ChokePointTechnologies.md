@@ -1,6 +1,7 @@
 ---
 layout: post
 title: A Progress Review of the 35 "Choke Point" Technologies
+description: "A 2018–2026 progress review of 35 key technologies, split into breakthroughs and ongoing efforts, with representative companies, data and outlook."
 date: 2026-07-02 07:59 +0000
 categories: [生活纪实]
 tags: [35项「卡脖子」技术攻坚]

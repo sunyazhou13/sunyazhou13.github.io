@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Installing the iptables Firewall on CentOS7
+description: "Replacing firewalld with iptables on CentOS 7: installing the service, opening common ports, saving rules, and fixing vsftpd passive mode."
 date: 2019-05-28 10:06:24
 categories: [系统理论实践]
 tags: [Linux, shell]

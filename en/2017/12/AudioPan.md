@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Audio Pan Value for Left/Right Channel Balance
+description: "Audio pan and left/right channel balance: what the -1 to 1 pan value means, plus the equal-power formula and its Objective-C implementation."
 date: 2017-12-19 11:40:13
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, AVFoundation, 音视频]

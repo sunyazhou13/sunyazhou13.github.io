@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Swift中的do catch
+description: "Swift do-catch 错误处理基础：do 块、catch 模式匹配与简化 catch，结合 Metal 管线创建的实际示例。"
 date: 2024-08-11 01:55 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

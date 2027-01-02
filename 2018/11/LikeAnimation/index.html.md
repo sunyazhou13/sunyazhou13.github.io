@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS抖音点赞动画实现
+description: "仿抖音点赞爆炸动画：用 CAShapeLayer 与贝塞尔曲线绘制六个三角形，沿圆周旋转缩放并控制收尾动画的时间配合。"
 date: 2018-11-27 11:16:14
 categories: [iOS]
 tags: [iOS, 动画, 抖音动画系列, Objective-C, skills]

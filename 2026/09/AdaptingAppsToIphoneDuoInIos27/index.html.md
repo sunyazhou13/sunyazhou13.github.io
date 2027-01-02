@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS 27 适配 iPhone Duo：六个新 API 的 Swift / Objective-C 整理
+description: "依据苹果 iPhone Duo 技术视频整理的 iOS 27 六个折叠屏新 API：ArrangementView、ReservedRegion、铰链状态与同应用多窗口等 Swift/Objective-C 对照。"
 date: 2026-09-18 08:00 +0000
 permalink: /:year/:month/:title/
 categories: [iOS]

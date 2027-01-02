@@ -1,6 +1,7 @@
 ---
 layout: post
 title: A Complete Guide to jekyll-compose - Seven Commands You May Not Know
+description: "A source-based guide to all seven jekyll-compose 0.12.0 commands, configuration options, UTC date behavior, slug rules and hardcoded-path limitations."
 date: 2026-08-22 06:24 +0000
 categories: [iOS, Jekyll]
 tags: [Jekyll, Blog, jekyll-compose, hexo, skills]

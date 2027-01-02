@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Random Numbers in Swift 4.2"
+description: "Swift 4.2's standard-library randomness API: random(in:), random Bool values, collection sampling and shuffling, custom RNGs, and conforming your own types."
 date: 2018-06-08 09:18:03
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

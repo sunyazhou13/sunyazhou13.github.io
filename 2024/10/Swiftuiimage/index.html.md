@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SwiftUI中的Image修改器(视图修饰符)有哪些？
+description: "SwiftUI 中 Image 常用视图修改器清单：interpolation、resizable、aspectRatio、frame、clipped、renderingMode、opacity 等。"
 date: 2024-10-28 10:35 +0000
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]
 typora-root-url: ..

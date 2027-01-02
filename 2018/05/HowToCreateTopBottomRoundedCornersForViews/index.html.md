@@ -1,6 +1,7 @@
 ---
 layout: post
 title: UIView不同方向的导角
+description: "给 UIView 只圆角指定方向的两种做法：iOS 11 新 API 与 CAShapeLayer 贝塞尔曲线，并演示带动画的圆角过渡。"
 date: 2018-05-15 09:58:00
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Rounded Corners on Different Sides of a UIView
+description: "Rounding only selected corners of a UIView using the iOS 11 API or a CAShapeLayer bezier path, plus an animated radius transition."
 date: 2018-05-15 09:58:00
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

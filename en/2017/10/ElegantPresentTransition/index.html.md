@@ -1,6 +1,7 @@
 ---
 layout: post
 title: On the Self-Cultivation of an Elegant Modal Transition
+description: "An Objective-C custom modal transition built on UIPresentationController, supporting a dimming backdrop and slide-in presentation from all four directions."
 date: 2017-10-31 11:32:17
 categories: [iOS]
 tags: [iOS, Objective-C]

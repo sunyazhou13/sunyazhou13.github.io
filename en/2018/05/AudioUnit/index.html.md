@@ -1,6 +1,7 @@
 ---
 layout: post
 title: AudioUnit
+description: "Building voice effects on iOS with Audio Unit: the AUGraph workflow, unit categories, microphone stream configuration, and a reverb code snippet."
 date: 2018-05-07 14:59:41
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, AVFoundation, 音视频]

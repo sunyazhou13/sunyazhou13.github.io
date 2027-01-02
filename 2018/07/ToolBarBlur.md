@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 利用UIToolBar做高斯模糊背景
+description: "iOS 实现高斯模糊背景的几种代码片段：UIToolbar、UIBlurEffect 与 Core Image 高斯滤镜的用法与参数。"
 date: 2018-07-23 18:22:05
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

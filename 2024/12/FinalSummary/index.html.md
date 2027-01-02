@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2024年终总结
+description: "2024 年终总结：开支收紧与工作不确定性、持续学习 C++ 与 Metal、台球爱好及买房打算。"
 date: 2024-12-31 23:53 +0000
 categories: [生活纪实]
 tags: [年终总结]

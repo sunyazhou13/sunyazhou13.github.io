@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "2020 Year-End Summary"
+description: "A 2020 year-end summary: the pandemic and returning to work, Kuaishou Express, selling the motorcycle and ending years in Beijing to move home."
 date: 2020-12-30 23:30:00
 categories: [生活纪实]
 tags: [年终总结]

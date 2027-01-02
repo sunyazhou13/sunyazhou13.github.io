@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Pod spec集成第三framework和.a工作记录
+description: "编写 podspec 集成第三方 framework 与 .a 静态库的工作记录，以声网 SDK 为例说明 vendored_frameworks 与静态库链接写法。"
 date: 2020-10-10 07:52:18
 categories: [iOS, Swift]  
 tags: [iOS, Swift, Objective-C, Cocoapods,skills]

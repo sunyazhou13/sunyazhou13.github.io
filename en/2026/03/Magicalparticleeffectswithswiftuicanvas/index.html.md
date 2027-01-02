@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Creating Magical Particle Effects with SwiftUI Canvas
+description: "A translation on rendering animated particles efficiently with SwiftUI's TimelineView and Canvas, using trigonometry for motion instead of per-particle views."
 date: 2026-03-16 03:36 +0000
 categories: [iOS, SwiftUI]
 tags: [skills, iOS, Swift, Objective-C]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: CoreText渲染字体的时如何计算字体所需要的高度?
+description: "用 Core Text 的 CTFramesetterSuggestFrameSizeWithConstraints 计算多行文本渲染宽高，附行间距与换行属性设置示例。"
 date: 2024-11-06 02:25 +0000
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]
 typora-root-url: ..

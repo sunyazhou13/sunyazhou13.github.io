@@ -1,6 +1,7 @@
 ---
 layout: post
 title: OpenGL Programming Language - GLSL Basics
+description: "Notes on GLSL fundamentals for OpenGL: the SIMD execution model, data types, vectors and matrices, qualifiers, functions, and discard."
 date: 2017-05-30 20:32:33
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, OpenGL, 图形图象, 音视频]

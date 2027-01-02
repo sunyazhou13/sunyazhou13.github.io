@@ -1,6 +1,7 @@
 ---
 layout: post
 title: swiftUI中添加拟合手势MagnificationGesture
+description: "SwiftUI 拟合手势 MagnificationGesture 介绍与示例：用 @GestureState 实时记录捏合倍率并通过 scaleEffect 缩放图片。"
 date: 2024-07-27 14:29 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

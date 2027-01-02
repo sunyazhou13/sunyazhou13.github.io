@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Swift defer Keyword"
+description: "Using Swift's defer keyword for cleanup before scope exit — closing files and deallocating manual memory — plus its stack-order execution."
 date: 2023-02-01 10:10:58 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 使用 SwiftUI Canvas 实现魔幻粒子效果
+description: "译文：用 SwiftUI 的 TimelineView 与 Canvas 批量渲染动态粒子，通过三角函数控制轨迹，避开逐粒子视图的性能开销。"
 date: 2026-03-16 03:36 +0000
 categories: [iOS, SwiftUI]
 tags: [skills, iOS, Swift, Objective-C]

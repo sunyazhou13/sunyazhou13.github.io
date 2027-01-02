@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 学习如何在visionOS上开发APP
+description: "visionOS 开发学习资料梳理：空间计算的 windows / volumes / spaces、SwiftUI 与 RealityKit / ARKit、Reality Composer Pro 及现有 iPhone/iPad 应用适配。"
 date: 2023-06-09 17:08 +0800
 categories: [iOS, visionOS]
 tags: [visionOS, Swift, SwiftUI]

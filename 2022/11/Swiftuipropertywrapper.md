@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SwiftUI属性包装器:State、Binding、ObservableObject、EnvironmentObject
+description: "SwiftUI 四种数据绑定属性包装器对比：@State、@Binding、@ObservableObject 与 @EnvironmentObject 的职责、传值方式与适用场景。"
 date: 2022-11-25 18:45 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

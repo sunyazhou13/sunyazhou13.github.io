@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS扩大UIButton的点击的响应范围
+description: "不改按钮尺寸而扩大 UIButton 点击区域的两种方式：重写 hitTest: 或 point(inside:withEvent:) 并扩展命中矩形。"
 date: 2018-09-20 09:40:06
 categories: [iOS]
 tags: [iOS, Objective-C, skills]

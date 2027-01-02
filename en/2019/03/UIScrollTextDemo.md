@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS Douyin Scrolling Caption
+description: "Douyin-style scrolling album captions built with CATextLayer and a CAGradientLayer mask, supporting adjustable edge fading and attributed strings."
 date: 2019-03-21 09:50:20
 categories: [iOS]
 tags: [iOS, 动画, 抖音动画系列, Objective-C, skills]

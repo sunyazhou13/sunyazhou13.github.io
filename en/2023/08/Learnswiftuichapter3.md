@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SwiftUI Chapter 3 Study Notes
+description: "Chapter 3 SwiftUI notes: presenting detail views, managing SF Symbols with enums, Markdown in comments, and extension file naming conventions."
 date: 2023-08-05 14:13 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS, Objective-C, SwiftUI]

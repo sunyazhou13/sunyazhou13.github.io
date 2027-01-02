@@ -1,6 +1,7 @@
 ---
 layout: post
 title: NLP分词WordEmbeding
+description: "用 gensim Word2Vec 训练中文词向量并查询相似词、计算词间相似度的 Python 代码片段，附常见分词工具链接。"
 date: 2018-02-04 12:24:30
 categories: [系统理论实践]
 tags: [python]

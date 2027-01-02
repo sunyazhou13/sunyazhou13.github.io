@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Flutter的有状态StatefulWidget生命周期
+description: "Flutter StatefulWidget 与 State 的生命周期学习笔记：从构造函数、createState 到 didUpdateWidget 的调用顺序。"
 date: 2023-03-12 14:38 +0800
 categories: [iOS, Flutter]
 tags: [iOS, Dart, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: PickingInMetal
+description: "Metal 中 3D 物体拾取（Object Picking）的学习摘录：从 Metal by Tutorials 的多 pass 渲染与射线相交方案入手，附图形学参考资料。"
 date: 2024-08-12 08:55 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C]

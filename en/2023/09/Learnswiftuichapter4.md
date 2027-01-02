@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "SwiftUI Chapter 4 Study Notes"
+description: "Chapter 4 SwiftUI notes: Form controls and their UIKit counterparts, @AppStorage persistence, environment values, and Codable serialization."
 date: 2023-09-03 10:51 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS, Objective-C, SwiftUI]

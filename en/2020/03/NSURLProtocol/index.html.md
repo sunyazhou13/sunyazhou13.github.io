@@ -1,6 +1,7 @@
 ---
 layout: post
 title: (Reproduced) Deep Dive into NSURLProtocol
+description: "A reprinted deep dive into NSURLProtocol: what it is, which requests it can intercept, its core methods, and how to subclass it to modify network traffic."
 date: 2020-03-20 11:34:22
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 使用Masonry高阶方法对子视图统一布局
+description: "用 Masonry 高阶方法统一布局随机出现的入口视图：按优先级排序后调用 mas_distributeViewsAlongAxis 一次性重排子视图。"
 date: 2024-03-22 13:24 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS,iPadOS,watchOS, SwiftUI,Masonry]

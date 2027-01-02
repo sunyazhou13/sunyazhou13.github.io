@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS Video Loading Animation
+description: "Recreating the Douyin/Kuaishou video loading indicator by scaling a hairline view along transform.scale.y from its center."
 date: 2018-11-14 14:14:39
 categories: [iOS]
 tags: [iOS, 动画, 抖音动画系列, Objective-C, skills]

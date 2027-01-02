@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  Developing iOS 17 Widgets
+description: "A walkthrough of WWDC23's WidgetKit updates: content margins, removable backgrounds, dynamic layout, vibrant rendering, AppIntents and widget animations."
 date: 2023-08-04 14:56 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS,iPadOS,watchOS, SwiftUI]

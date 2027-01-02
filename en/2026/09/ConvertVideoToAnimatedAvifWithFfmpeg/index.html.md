@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Converting Video to Animated AVIF with a Single ffmpeg Command"
+description: "A single ffmpeg command for turning screen recordings into looping animated AVIF, breaking down frame extraction, scaling, libsvtav1 encoding and muxing, with real size measurements."
 date: 2026-09-18 12:04 +0000
 permalink: /:year/:month/:title/
 categories: [iOS]

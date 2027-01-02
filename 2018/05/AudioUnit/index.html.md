@@ -1,6 +1,7 @@
 ---
 layout: post
 title: AudioUnit
+description: "用 iOS Audio Unit 实现变声效果：AUGraph 工作流、Audio Unit 分类与麦克风参数配置，附混响效果代码片段。"
 date: 2018-05-07 14:59:41
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, AVFoundation, 音视频]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 手动管理UIViewController的生命周期
+description: "手动管理 childViewController 生命周期的 API 用法：addChildViewController、didMoveToParentViewController 及 transitionFrom 切换的易错点。"
 date: 2018-05-08 12:01:27
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

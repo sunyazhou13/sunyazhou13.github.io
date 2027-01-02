@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Adding Tabbed Code Blocks to Your Jekyll Blog
+description: "Adding tabbed code blocks to a Jekyll blog with the jekyll-tabs gem, custom JS/CSS, a unified copy button, and a windowed visual style."
 date: 2026-03-01 08:50 +0000
 categories: [iOS, SwiftUI]
 tags: [skills, iOS, Swift, Objective-C]

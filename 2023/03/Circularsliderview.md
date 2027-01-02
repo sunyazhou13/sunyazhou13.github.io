@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 使用SwiftUI绘制环形 Slider
+description: "用 SwiftUI 绘制环形 Slider：通过 Binding 传入进度、旋转手势与角度换算实现圆形进度调节。"
 date: 2023-03-17 20:38 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

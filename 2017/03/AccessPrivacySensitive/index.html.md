@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 隐私及敏感数据访问权限(Access privacy-sensitive data)
+description: "访问相机、相册、通讯录等隐私数据前必须在 Info.plist 配置 UsageDescription，文中汇总常用权限键与审核可用的说明文案。"
 date: 2017-03-29 10:54:40
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, AVFoundation, 音视频]

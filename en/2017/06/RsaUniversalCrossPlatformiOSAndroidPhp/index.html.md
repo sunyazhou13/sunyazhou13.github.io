@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS Android Php RSA Encryption Decryption Universal Solution
+description: "A cross-platform RSA encryption solution that works across iOS, Android and PHP: generating pkcs8 keys with openssl, implementations for each side, and Base64 compatibility pitfalls."
 date: 2017-06-26 10:42:47
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

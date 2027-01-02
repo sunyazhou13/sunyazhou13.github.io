@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SwiftUI Chapter 2 Study Summary
+description: "Chapter 2 SwiftUI notes: a custom @propertyWrapper, stack layouts, extensions for colors and transitions, @ViewBuilder, Group and Grid."
 date: 2023-06-18 18:52 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS, Objective-C, SwiftUI]

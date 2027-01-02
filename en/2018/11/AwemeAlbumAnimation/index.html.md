@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS Douyin Bottom-Right Album Animation
+description: "Recreating Douyin's bottom-right spinning album view: a MusicAlbumView encapsulating disc rotation and floating-note arc animations, with start and reset APIs."
 date: 2018-11-08 11:52:06
 categories: [iOS]
 tags: [iOS, 动画, 抖音动画系列, Objective-C, skills]

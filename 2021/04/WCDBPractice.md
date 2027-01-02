@@ -1,6 +1,7 @@
 ---
 layout: post
 title: WCDB实践记录
+description: "从 FMDB 迁移到 WCDB 的实践记录：where 条件写法踩坑、事务队列死锁风险与使用体验，附文档整理。"
 date: 2021-04-06 10:58:36
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

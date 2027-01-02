@@ -1,6 +1,7 @@
 ---
 layout: post
 title: GPU内存对齐算法
+description: "Metal GPU 资源堆中的内存对齐算法：用 size - (size & (align - 1)) + align 借助位运算替代取模，并讨论非 2 的幂对齐。"
 date: 2025-05-11 07:30 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C]

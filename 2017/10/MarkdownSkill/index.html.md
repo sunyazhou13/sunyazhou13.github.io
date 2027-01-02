@@ -1,6 +1,7 @@
 ---
 layout: post
 title: markdown嵌入折叠标签
+description: "在 Markdown 中嵌入 HTML 标签的技巧：用 details/summary 做折叠内容、插入图片，以及 font 标签调整字体颜色。"
 date: 2017-10-25 16:10:35
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 理解UIView的绘制
+description: "从 Runloop 的 16.7ms 帧预算讲清 UIView 绘制与渲染的分工：CPU 写入 backing store、GPU 合成，以及 60fps 与光栅化缓存。"
 date: 2017-10-16 13:00:30
 categories: [iOS]
 tags: [iOS, Objective-C]

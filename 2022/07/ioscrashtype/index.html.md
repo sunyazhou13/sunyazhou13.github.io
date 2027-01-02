@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS中的崩溃类型
+description: "iOS 常见崩溃类型速查：EXC_BAD_ACCESS、SIGSEGV、SIGBUS、SIGTRAP、SIGABRT、看门狗超时等的成因与 NSZombieEnabled 调试。"
 date: 2022-07-11 09:53 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Jekyll-compose完全指南:你可能不知道的七个命令
+description: "基于 jekyll-compose 0.12.0 源码梳理的七个命令完全指南：post/draft/publish/unpublish/rename 及配置项、UTC 日期与 slug 限制。"
 date: 2026-08-22 06:24 +0000
 categories: [iOS, Jekyll]
 tags: [Jekyll, Blog, jekyll-compose, hexo, skills]

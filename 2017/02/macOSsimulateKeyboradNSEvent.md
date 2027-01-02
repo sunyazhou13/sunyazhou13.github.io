@@ -1,6 +1,7 @@
 ---
 layout: post
 title: macOS上模拟发送键盘事件
+description: "macOS 远程协助中把 Windows 键盘事件映射为 NSEvent：用 CoreGraphics 创建并发送 CGEvent，附键码常量表。"
 categories: [macOS]
 tags: [iOS, macOS, Objective-C]
 date: 2017-02-22 16:17:00

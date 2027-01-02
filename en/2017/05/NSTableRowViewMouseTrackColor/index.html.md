@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 自定义NSTableRowView实现鼠标跟踪动态显示选中/非选中颜色
+description: "A custom NSTableRowView that uses NSTrackingArea and mouse-enter/exit events to switch row background colors between hover, selected, and normal states."
 date: 2017-05-10 15:24:20
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

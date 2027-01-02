@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 如何在pod中的podspec使用XCAssets
+description: "在 Pod 的 podspec 中配置 XCAssets 与 resource_bundles：编译后从对应 NSBundle 读取 @2x/@3x 图片资源的方法。"
 date: 2023-03-22 10:08 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, Cocoapods, skills]

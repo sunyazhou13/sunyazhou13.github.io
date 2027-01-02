@@ -1,6 +1,7 @@
 ---
 layout: post
 title: LRU 缓存
+description: "LeetCode 146 LRU 缓存题解：用哈希表加双向链表实现 get 与 put 的 O(1) 平均复杂度，附 C++ 代码与示例。"
 date: 2022-07-01 14:35 +0800
 categories: [系统理论实践]
 tags: [Algorithm, C++]

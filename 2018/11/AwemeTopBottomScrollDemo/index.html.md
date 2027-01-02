@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS抖音的上下滑实现
+description: "仿抖音上下滑切换的实现原理：用UITableView 的 frame 与 contentInset 制造整屏缓冲，并配合代理方法对齐页码。"
 date: 2018-11-06 17:55:09
 categories: [iOS]
 tags: [iOS, 动画, 抖音动画系列, Objective-C, skills]

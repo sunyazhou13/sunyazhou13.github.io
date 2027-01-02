@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS数字倍数动画
+description: "用透明度动画与关键帧缩放实现直播点击计数的数字跳动效果，附十连击判断思路。"
 date: 2018-10-29 18:13:15
 categories: [iOS]
 tags: [iOS, 动画, Objective-C, skills]

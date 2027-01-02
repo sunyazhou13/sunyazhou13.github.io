@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS开发中的字符串枚举
+description: "Objective-C 中用 NS_STRING_ENUM 与 FOUNDATION_EXPORT 定义类型安全的字符串常量枚举，参照苹果 CA_EXTERN 的写法。"
 date: 2022-08-22 19:23 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

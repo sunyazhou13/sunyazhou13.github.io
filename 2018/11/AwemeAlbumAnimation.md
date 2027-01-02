@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS抖音右下角专辑动画
+description: "复刻抖音右下角旋转专辑：封装 MusicAlbumView，拆分唱片旋转与音符弧线动画，并提供 startAnimation 与 resetView 接口。"
 date: 2018-11-08 11:52:06
 categories: [iOS]
 tags: [iOS, 动画, 抖音动画系列, Objective-C, skills]

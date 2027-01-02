@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Interpolating Points in iOS with UIBezierPath
+description: "Smoothly interpolating arbitrary 2D points in iOS with UIBezierPath, converting Hermite and Catmull-Rom splines into cubic Bezier curves."
 date: 2025-10-20 22:48 +0000
 permalink: /:year/:month/:title/
 categories: [iOS]

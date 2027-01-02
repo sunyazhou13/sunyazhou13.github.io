@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SwiftUI第四章学习总结
+description: "SwiftUI 第四章笔记：Form 下的 Toggle/Picker 等控件、@AppStorage 持久化、环境变量与 Codable 序列化实践。"
 date: 2023-09-03 10:51 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS, Objective-C, SwiftUI]

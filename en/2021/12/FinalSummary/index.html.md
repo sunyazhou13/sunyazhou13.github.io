@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2021 Year-End Summary
+description: "A 2021 year-end summary: a year back in Harbin before returning to Beijing, family illness and job changes, a patent, learning Java, and car repairs."
 date: 2021-12-26 00:00:00
 categories: [生活纪实]
 tags: [年终总结]

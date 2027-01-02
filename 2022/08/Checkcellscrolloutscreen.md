@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 检查Cell是否滚动出屏幕之外
+description: "在 scrollViewDidScroll 中比较 contentOffset 与 rectForRowAtIndexPath，判断 cell 是否滚出屏幕以停止播放。"
 date: 2022-08-01 22:08 +0800
 categories: [系统理论实践]
 tags: [Algorithm, C++]

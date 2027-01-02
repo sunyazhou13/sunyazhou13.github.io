@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Cocoapods清华镜像
+description: "CocoaPods 1.9.1 升级后的镜像配置方案：换用清华 TUNA 源，分别给出旧版 pod repo 与新版直接 clone master 的命令。"
 date: 2020-04-10 07:13:59
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills, Cocoapods]

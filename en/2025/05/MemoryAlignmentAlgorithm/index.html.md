@@ -1,6 +1,7 @@
 ---
 layout: post
 title: GPU Memory Alignment Algorithm
+description: "The alignment math behind Metal resource heaps: using size - (size & (align - 1)) + align as a bitmask substitute for modulo, plus non-power-of-two alignment."
 date: 2025-05-11 07:30 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C]

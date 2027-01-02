@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Shell Script to Batch Convert HEIC to PNG and WebP
+description: "Shell scripts to batch-convert HEIC photos in macOS Downloads to PNG or WebP using sips and cwebp, with install notes and full scripts."
 date: 2023-06-07 10:01 +0800
 categories: [shell]
 tags: [macOS, Xcode, skills]

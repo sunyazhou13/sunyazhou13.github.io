@@ -1,6 +1,7 @@
 ---
 layout: post
 title: How to Use weak self and strong self in Nested Blocks in Objective-C
+description: "Using weakSelf and strongSelf across nested Objective-C blocks: capturing weak references at each level and promoting to strong only in the innermost block."
 date: 2024-08-22 12:32 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

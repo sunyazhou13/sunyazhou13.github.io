@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS Implementation of Douyin's Vertical Swiping
+description: "How Douyin-style vertical swiping works: positioning a UITableView with large contentInset buffers and using scroll delegate callbacks to snap to full-screen pages."
 date: 2018-11-06 17:55:09
 categories: [iOS]
 tags: [iOS, 动画, 抖音动画系列, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: CFNotification Inter-Process Communication
+description: "Inter-process communication between an iOS app and its extensions via Darwin notifications, with a manager wrapper and UIKit/SwiftUI observers."
 date: 2024-09-02 12:08 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

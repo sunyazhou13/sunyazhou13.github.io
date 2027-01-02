@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Pod spec: Work Notes on Integrating Third-Party Frameworks and .a Libraries"
+description: "Notes on writing a podspec that vendors third-party frameworks and static .a libraries, using the Agora SDK as an example."
 date: 2020-10-10 07:52:18
 categories: [iOS, Swift]  
 tags: [iOS, Swift, Objective-C, Cocoapods,skills]

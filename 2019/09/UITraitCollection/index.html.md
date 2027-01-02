@@ -1,6 +1,7 @@
 ---
 layout: post
 title: UITraitCollection详解
+description: "UITraitCollection 详解：设备类型、Size Class、图片缩放、Force Touch、动态字体、色域、高对比度与 Dark Mode 等 trait 的读取和适配。"
 date: 2019-09-16 18:49:05
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

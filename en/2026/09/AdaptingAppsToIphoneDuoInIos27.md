@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Adapting Apps to iPhone Duo in iOS 27: Six New APIs, Swift vs. Objective-C"
+description: "Six iOS 27 APIs for the foldable iPhone Duo compiled from Apple's Tech Talks: ArrangementView, reserved regions, hinge state and multi-window support, in Swift and inferred Objective-C."
 date: 2026-09-18 08:00 +0000
 permalink: /:year/:month/:title/
 categories: [iOS]

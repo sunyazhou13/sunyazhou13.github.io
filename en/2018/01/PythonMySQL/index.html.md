@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Using Python to Operate the MySQL Database
+description: "Getting started with Python and MySQL: setting up a local stack with MAMP, basic MySQL usage and Navicat import/export, then reading and writing data from Python."
 date: 2018-01-13 22:27:18
 categories: [系统理论实践]
 tags: [python]

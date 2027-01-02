@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 运动传感器摇晃检测
+description: "解决摇一摇切歌在口袋里误触的问题：对比系统 motionEnded 事件、CMMotionManager 与 UIAccelerometer，给出队列控制与防误触的晃动算法。"
 date: 2024-02-21 06:56 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS,iPadOS,watchOS, SwiftUI]

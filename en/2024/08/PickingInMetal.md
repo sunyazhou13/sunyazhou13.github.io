@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Picking In Metal
+description: "Notes on 3D object picking in Metal, starting from Metal by Tutorials' multipass rendering and ray-intersection approaches, plus graphics study links."
 date: 2024-08-12 08:55 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C]

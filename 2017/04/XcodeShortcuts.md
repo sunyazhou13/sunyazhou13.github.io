@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Xcode快捷键
+description: "日常积累的 Xcode 快捷键清单，涵盖面板显隐、跳转行号、折叠函数、代码行移动、全工程查找与撤销重做。"
 date: 2017-04-06 10:36:30
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

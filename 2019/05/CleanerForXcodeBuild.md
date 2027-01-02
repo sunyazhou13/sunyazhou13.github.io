@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Cleaner For Xcode编译
+description: "为腾出 128G Mac 的磁盘空间，自行搭 React Native 环境编译开源工具 Cleaner For Xcode 的过程与填坑记录。"
 date: 2019-05-17 16:37:43
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

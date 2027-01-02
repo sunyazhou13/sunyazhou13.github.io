@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Using NSAttributedString to Display Different Colors and Sizes
+description: "Styling parts of a localized duration string with NSAttributedString, comparing four approaches: range matching, regex, predicates, and direct assembly."
 date: 2018-06-15 10:10:58
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

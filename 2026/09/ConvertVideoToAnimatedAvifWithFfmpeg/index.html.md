@@ -1,6 +1,7 @@
 ---
 layout: post
 title: ffmpeg 视频转动图 AVIF：一条命令讲透
+description: "一条 ffmpeg 命令把录屏转成循环动画 AVIF：抽帧缩放、libsvtav1 编码与封装参数逐条拆解，附体积对比与网页验证方法。"
 date: 2026-09-18 12:04 +0000
 permalink: /:year/:month/:title/
 categories: [iOS]

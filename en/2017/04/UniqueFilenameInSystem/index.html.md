@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How to Create Unique Filenames When Creating Files in iOS/macOS"
+description: "Generating collision-free filenames in iOS/macOS with strdup and mkstemp instead of rolling your own timestamp-plus-random scheme."
 date: 2017-04-20 16:35:42
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

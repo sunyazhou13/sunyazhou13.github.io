@@ -1,6 +1,7 @@
 ---
 layout: post
 title: CMU 15-462/662 计算机图形学：全算法与公式
+description: "CMU 15-462/662 计算机图形学全课程算法与公式整理：光栅化、变换、几何、光线追踪、蒙特卡洛、渲染方程与数值仿真。"
 date: 2026-08-20 04:16 +0000
 categories: [Graphics]
 tags: [cmu, graphics, algorithm, math, learning]

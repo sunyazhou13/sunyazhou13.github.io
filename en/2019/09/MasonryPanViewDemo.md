@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Using Masonry Constraints to Implement a Simple Advanced Draggable View
+description: "Building a draggable floating widget with Masonry constraints, using inequality constraints to keep the attached tips bubble within bounds."
 date: 2019-09-26 20:05:20
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, Masonry]

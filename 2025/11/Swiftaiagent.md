@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 揭秘 AI 编码代理：用 Swift 构建你自己的Agent
+description: "用 Swift 从零构建 AI 编码代理的译文：拆解上下文窗口、工具定义与执行、循环调度五步，实现读写文件和编辑代码的能力。"
 date: 2025-11-17 05:09 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C]

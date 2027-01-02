@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Swift4.2中的随机数
+description: "Swift 4.2 标准库随机数 API：random(in:)、Bool 随机、集合随机元素与洗牌、自定义随机数生成器及自有类型遵循协议。"
 date: 2018-06-08 09:18:03
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

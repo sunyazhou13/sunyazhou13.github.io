@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Swift中的随机数
+description: "Swift 中生成随机数的几种方式：arc4random 系列函数、模偏差问题、指定区间随机与数组乱序实践。"
 date: 2018-06-01 17:30:56
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

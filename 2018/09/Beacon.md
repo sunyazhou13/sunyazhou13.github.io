@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 船与灯塔
+description: "以一艘小船与一座移动灯塔的隐喻，讲述一段由真人故事改编的感情经历与各自的归处。"
 date: 2018-09-02 12:12:51
 categories: [生活纪实]
 tags: [系统理论实践]

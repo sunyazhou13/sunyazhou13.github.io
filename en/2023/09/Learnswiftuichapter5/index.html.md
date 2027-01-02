@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SwiftUI Chapter 5 Study Summary
+description: "Chapter 5 SwiftUI notes: fixing a transparent TabBar overlap, formatting units, and highlights from the testing and networking chapters."
 date: 2023-09-09 15:55 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS, Objective-C, SwiftUI]

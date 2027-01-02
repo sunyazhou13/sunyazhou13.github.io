@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The Basics on the Memory Layout of Swift Struct Instances
+description: "Notes on Swift struct memory layout: size, stride and alignment, measured with MemoryLayout for simple and compound types."
 date: 2025-02-23 12:17 +0000
 permalink: /:year/:month/:title/
 categories: [iOS, SwiftUI]

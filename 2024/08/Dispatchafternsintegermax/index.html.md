@@ -1,6 +1,7 @@
 ---
 layout: post
 title: NSIntegerMax整数溢出问题记录
+description: "首页角标一闪而过的根因排查：NSIntegerMax 乘 NSEC_PER_SEC 发生整数溢出变成负数，导致 dispatch_after 立即执行。"
 date: 2024-08-19 01:50 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

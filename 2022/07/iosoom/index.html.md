@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS中的OOM
+description: "iOS OOM 与 Jetsam 机制解析：内存阈值、Clean/Dirty/Compressed Memory、内存警告、FOOM 判定与监控工具。"
 date: 2022-07-11 11:04 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS Android Php RSA加密解密通配方案
+description: "一套可在 iOS、Android 与 PHP 间互通的 RSA 加解密方案：openssl 生成 pkcs8 密钥、三端实现代码与 Base64 对齐等踩坑记录。"
 date: 2017-06-26 10:42:47
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

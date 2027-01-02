@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 学习macOS开发的路线
+description: "macOS 开发自学路线清单：raywenderlich 教程、两本 Cocoa 必读书，以及老谭笔记等常用博客推荐。"
 date: 2017-01-13 11:38:30
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: How to Publish a Post with Jekyll
+description: "Adding a hexo-new-like post generator to a Jekyll Chirpy blog by installing jekyll-compose and running bundle exec jekyll post."
 date: 2023-02-02 10:21 +0800
 categories: [系统理论实践]
 tags: [Linux, shell]

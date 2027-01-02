@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SwiftUI第五章学习总结
+description: "SwiftUI 第五章笔记：修复 TabBar 透明遮挡、单位格式化，以及课程后续测试与网络请求章节的要点摘录。"
 date: 2023-09-09 15:55 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS, Objective-C, SwiftUI]

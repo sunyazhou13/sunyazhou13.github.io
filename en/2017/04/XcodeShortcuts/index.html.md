@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Xcode Shortcuts
+description: "A collection of everyday Xcode shortcuts for toggling panels, jumping to lines, folding methods, moving code, searching the project, and undo/redo."
 date: 2017-04-06 10:36:30
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

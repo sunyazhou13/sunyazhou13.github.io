@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 如何使用unsafe Swift指针类型直接访问内存并与C交互
+description: "Unsafe Swift 教程中文整理：Raw/Typed Pointer、内存绑定三条规则与校验和、压缩等示例，说明如何直接访问内存并与 C 交互。"
 date: 2025-02-22 14:15 +0000
 permalink: /:year/:month/:title/
 categories: [iOS, SwiftUI]

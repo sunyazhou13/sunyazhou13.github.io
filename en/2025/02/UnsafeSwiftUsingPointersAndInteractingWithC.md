@@ -1,6 +1,7 @@
 ---
 layout: post
 title: How to Use Unsafe Swift Pointer Types to Access Memory Directly and Interact with C
+description: "A Chinese translation of an Unsafe Swift tutorial: raw and typed pointers, three rules for safe memory binding, and examples like checksums and compression for C interop."
 date: 2025-02-22 14:15 +0000
 permalink: /:year/:month/:title/
 categories: [iOS, SwiftUI]

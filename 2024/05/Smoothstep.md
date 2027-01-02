@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 平滑阶梯函数smoothstep
+description: "从 min/max 夹取到 GLSL 的 smoothstep 埃尔米特平滑插值：结合 Metal by Tutorials 片元着色器示例理解区间平滑过渡。"
 date: 2024-05-15 01:42 +0000
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift]

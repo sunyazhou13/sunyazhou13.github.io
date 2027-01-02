@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Understanding UIView Drawing
+description: "How a UIView reaches the screen within the 16.7ms frame budget: CPU drawing into the backing store, GPU compositing, 60fps stability, and rasterization caching."
 date: 2017-10-16 13:00:30
 categories: [iOS]
 tags: [iOS, Objective-C]

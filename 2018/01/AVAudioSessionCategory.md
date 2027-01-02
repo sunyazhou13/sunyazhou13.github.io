@@ -1,6 +1,7 @@
 ---
 layout: post
 title: AVAudioSession-Category各种姿势
+description: "系统梳理 AVAudioSession 的七大 Category、Category Options 与七大 Mode，以及静音、中断、外设变化等系统事件的响应方式。"
 date: 2018-01-12 10:32:18
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, AVFoundation, 音视频]

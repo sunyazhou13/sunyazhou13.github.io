@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Finding Subsets of a Set in Swift
+description: "Two Swift implementations for enumerating all subsets of a Set — bitmask iteration and a recursive/combinatorial approach — with sample output."
 date: 2021-10-16 08:30:00
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

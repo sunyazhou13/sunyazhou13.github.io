@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Simulating Keyboard Events on macOS
+description: "Simulating macOS keyboard events with CoreGraphics for remote assistance — mapping incoming keys to CGEvent posts, plus a virtual keycode table."
 categories: [macOS]
 tags: [iOS, macOS, Objective-C]
 date: 2017-02-22 16:17:00

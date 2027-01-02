@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS Douyin Like Animation Implementation
+description: "Recreating Douyin's like burst animation: six Bezier triangles drawn with CAShapeLayer, rotated around a circle with timed scale and fade-out phases."
 date: 2018-11-27 11:16:14
 categories: [iOS]
 tags: [iOS, 动画, 抖音动画系列, Objective-C, skills]

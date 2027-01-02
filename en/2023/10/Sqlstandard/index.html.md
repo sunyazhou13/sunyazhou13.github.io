@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The Standard of SQL Statements
+description: "Notes on readable SQL formatting borrowed from a NetEase Cloud Music time-series analysis article, with SELECT / WHERE / GROUP BY and DDL examples."
 date: 2023-10-31 10:01 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS,iPadOS,watchOS, SwiftUI]

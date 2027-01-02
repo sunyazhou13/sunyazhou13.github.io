@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2021年终总结
+description: "2021 年终总结：回哈尔滨生活一年后重返北京、家人生病与工作起伏、专利、学习 Java 与修车记录。"
 date: 2021-12-26 00:00:00
 categories: [生活纪实]
 tags: [年终总结]

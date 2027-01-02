@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Must-Learn Classics for Those Aspiring to Computer Science Majors
+description: "Advice for incoming computer science students: classic textbooks, free resource indexes, reading habits, and three tiers of hardware setups with budgets."
 date: 2017-04-29 09:15:21
 categories: [生活纪实]
 tags: [系统理论实践]

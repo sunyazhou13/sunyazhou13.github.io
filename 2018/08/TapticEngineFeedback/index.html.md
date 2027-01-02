@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Taptic Engine振动反馈
+description: "Taptic Engine 触觉反馈入门：从旧的系统振动接口到 iOS 10 的 UIFeedbackGenerator 及其 Impact、Selection、Notification 三类用法。"
 date: 2018-08-13 14:28:04
 categories: [iOS]
 tags: [iOS, Objective-C, skills]

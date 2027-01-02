@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Linux Terminal Bash Shortcut Keys: Introduction and Experience"
+description: "A cheat sheet of Linux Bash shortcuts: Tab completion, line editing and cursor jumps, process control, and searching command history."
 date: 2018-07-18 09:29:39
 categories: [Linux]
 tags: [系统理论实践, macOS, skills]

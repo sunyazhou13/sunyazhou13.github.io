@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Using Masonry to Handle UIView's safeArea Boundary Layout
+description: "Using Masonry's safeAreaLayoutGuide helpers to pin views inside the iOS 11 safe area, with a fallback to top/bottomLayoutGuide on older systems."
 date: 2020-04-07 11:54:39
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, Masonry]

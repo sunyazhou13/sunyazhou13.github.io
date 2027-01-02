@@ -1,6 +1,7 @@
 ---
 layout: post
 title: AVRoutePickerView
+description: "AVKit 的 AVRoutePickerView 初探：创建 AirPlay 与音频输出路由选择控件，设置 tintColor 并处理 iOS 11 可用性检查。"
 date: 2019-04-17 15:19:52
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, AVFoundation, AVKit, 音视频]

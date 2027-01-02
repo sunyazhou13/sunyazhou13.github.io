@@ -1,6 +1,7 @@
 ---
 layout: post
 title: pod仓库的常用命令
+description: "CocoaPods 私有源常用命令速查：添加私有 specs 仓库、单独更新索引以及 pod repo push 推送 podspec。"
 date: 2023-04-03 17:10 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, Cocoapods, skills]

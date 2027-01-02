@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Solving How to Transfer Files from HarmonyOS Phone to macOS"
+description: "Transferring files from a HarmonyOS NEXT phone to macOS using the hdc CLI — listing devices, pulling recordings and screenshots, plus PATH setup and the IDE file browser."
 date: 2024-01-16 09:49 +0800
 categories: [ArkUI, HarmonyOS]
 tags: [鸿蒙OS开发, HarmonyOS]

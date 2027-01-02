@@ -1,6 +1,7 @@
 ---
 layout: post
 title: String Enums in iOS Development
+description: "Defining type-safe string enums in Objective-C with NS_STRING_ENUM and FOUNDATION_EXPORT, following Apple's CA_EXTERN pattern."
 date: 2022-08-22 19:23 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

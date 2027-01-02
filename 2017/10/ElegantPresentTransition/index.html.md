@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 论一个优雅的模态转场的自我修养
+description: "基于 UIPresentationController 的自定义模态转场 Objective-C 实现，支持带遮盖视图并从上、下、左、右四个方向滑入。"
 date: 2017-10-31 11:32:17
 categories: [iOS]
 tags: [iOS, Objective-C]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: DFS Algorithm for Scanning Uploaded Files/Folders
+description: "Using depth-first traversal to scan and upload nested folder trees, handling empty directories and cutting directory-creation HTTP requests, with a macOS demo and measured savings."
 date: 2017-02-10 10:07:55
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, Swift]

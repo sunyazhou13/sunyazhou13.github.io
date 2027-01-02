@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS中NSDate是否是今天Today
+description: "判断 NSDate 是否为今天的多种实现对比：NSCalendar 系统方法与自定义日期分量计算的耗时实测。"
 date: 2023-02-13 19:39 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

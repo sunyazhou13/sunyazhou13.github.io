@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Using Masonry Advanced Methods to Lay Out Subviews Uniformly
+description: "Laying out dynamically appearing entry views with Masonry: sorting by priority and using mas_distributeViewsAlongAxis to relayout everything in one pass."
 date: 2024-03-22 13:24 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS,iPadOS,watchOS, SwiftUI,Masonry]

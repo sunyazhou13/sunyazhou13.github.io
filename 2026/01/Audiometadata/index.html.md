@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 使用libtag库获取音频metadata元数据
+description: "用 C++ 库 libtag（objc++ 混编）读取 mp3、m4a、flac 等音频元数据的工具类，附支持格式清单与集成方式。"
 date: 2026-01-23 16:06 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS, Objective-C, AVFoundation, 音视频]

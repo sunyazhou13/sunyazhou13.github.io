@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Xcode开启静态分析器
+description: "在 Xcode 中启用 Clang 静态分析器的配置建议：开启全部检查，Release 构建时自动分析，Analyze 用 Deep、Build 用 Shallow。"
 date: 2017-06-20 15:07:33
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

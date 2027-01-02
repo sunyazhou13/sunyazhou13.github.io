@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 自定义NSTableRowView实现鼠标跟踪动态显示选中/非选中颜色
+description: "自定义 NSTableRowView：结合 NSTrackingArea 与鼠标进出事件，在悬停、选中与非选中状态间动态切换行背景色。"
 date: 2017-05-10 15:24:20
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

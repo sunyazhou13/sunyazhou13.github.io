@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Markdown中插入音频文件
+description: "在 Markdown 中通过 iframe 嵌入网易云音乐等外链播放器的方法，说明宽高、自动播放与 src 参数含义。"
 date: 2017-12-27 12:04:07
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

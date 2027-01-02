@@ -1,6 +1,7 @@
 ---
 layout: post
 title: HarmonyOS动画分类
+description: "HarmonyOS 动画分类与入门示例：属性动画 animation、显式 animateTo、关键帧动画与组件内转场 transition 的用法。"
 date: 2024-05-05 11:05 +0000
 categories: [ArkUI, HarmonyOS]
 tags: [鸿蒙OS开发, HarmonyOS, ArkTS, Ark动画]

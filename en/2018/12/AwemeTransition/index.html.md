@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS Douyin Transition Animation
+description: "Douyin-style list-to-player transition using transitioningDelegate and converted cell frames for a zoom animation, with a mask hiding overflow."
 date: 2018-12-21 10:12:07
 categories: [iOS]
 tags: [iOS, 动画, 抖音动画系列, Objective-C, skills]

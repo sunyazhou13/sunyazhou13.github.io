@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Motion Sensor Shake Detection
+description: "Tuning shake-to-skip so it does not fire in a pocket: comparing motionEnded, CMMotionManager and UIAccelerometer, with queue control and false-positive filtering."
 date: 2024-02-21 06:56 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS,iPadOS,watchOS, SwiftUI]

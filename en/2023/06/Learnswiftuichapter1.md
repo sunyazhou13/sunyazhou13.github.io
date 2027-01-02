@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SwiftUI Chapter 1 Learning Summary
+description: "Chapter 1 notes from a SwiftUI beginner course: some View, views and modifiers, @State, default animations, view identity and layout rules, with a FoodPicker demo."
 date: 2023-06-04 13:32 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS, Objective-C, SwiftUI]

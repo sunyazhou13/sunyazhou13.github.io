@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 在Objective-C中多层block嵌套时如何使用weak self和strong self
+description: "Objective-C 多层 block 嵌套中 weakSelf / strongSelf 的正确写法：逐层捕获弱引用，在最内层提升强引用以避免循环引用。"
 date: 2024-08-22 12:32 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

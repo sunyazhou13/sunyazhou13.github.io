@@ -1,6 +1,7 @@
 ---
 layout: post
 title: LLVM `__attribute__` 完全指南.
+description: "LLVM __attribute__ 完全指南：constructor/destructor/cleanup、ObjC 专属属性、Swift 互操作、ARC、警告检查、可见性与内存对齐等。"
 date: 2026-07-01 02:58 +0000
 categories: [iOS, SwiftUI]
 tags: [skills, iOS, Swift, Objective-C, LLVM]

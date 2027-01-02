@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "AVAudioSession-Category: All the Ways to Use It"
+description: "A systematic guide to AVAudioSession's seven categories, options and modes, and how to react to silence switches, interruptions, and route changes."
 date: 2018-01-12 10:32:18
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, AVFoundation, 音视频]

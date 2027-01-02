@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS开发知识点积累
+description: "按音频、相机与照片、图形图像、动画、转场、ASDK、架构等分类整理的 iOS 技术文章与资料导航。"
 date: 2017-01-18 13:44:57
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, 音视频]

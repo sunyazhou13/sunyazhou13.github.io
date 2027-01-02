@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Understanding RunLoop in Depth
+description: "An in-depth look at RunLoop from CFRunLoop source code: its concept, modes and internal logic, and how Apple uses it for autorelease pools, events, UI updates and timers."
 date: 2018-04-02 14:16:34
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

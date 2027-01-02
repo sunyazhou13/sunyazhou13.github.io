@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS Hang Monitor Code
+description: "An iOS hang monitor built on RunLoop observers that measures stalls, captures call stacks, and reports unrecovered hangs as crashes."
 date: 2024-10-22 05:01 +0000
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]
 typora-root-url: ..

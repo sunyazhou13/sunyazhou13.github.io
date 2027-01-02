@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 在 iOS 中使用 UIBezierPath 插值点
+description: "在 iOS 中用 UIBezierPath 对离散点做平滑曲线插值：Hermite 与 Catmull-Rom 样条转三次贝塞尔曲线的思路及参考实现。"
 date: 2025-10-20 22:48 +0000
 permalink: /:year/:month/:title/
 categories: [iOS]

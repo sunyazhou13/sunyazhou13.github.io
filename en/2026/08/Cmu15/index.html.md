@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "CMU 15-462/662 Computer Graphics: Complete Algorithms & Formulas"
+description: "Complete algorithm and formula notes from CMU 15-462/662 Computer Graphics: rasterization, transforms, geometry, ray tracing, Monte Carlo, the rendering equation and simulation."
 date: 2026-08-20 04:16 +0000
 categories: [Graphics]
 tags: [cmu, graphics, algorithm, math, learning]

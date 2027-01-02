@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SwiftUI第一章学习总结
+description: "SwiftUI 入门课程第一章笔记：some View、View 与修饰符、@State、默认动画、视图身份及排版规则，附 FoodPicker 示例。"
 date: 2023-06-04 13:32 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS, Objective-C, SwiftUI]

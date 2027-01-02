@@ -1,6 +1,7 @@
 ---
 layout: post
 title: FB内存检测工具分享
+description: "Facebook 内存检测工具组合介绍：FBMemoryProfiler、FBAllocationTracker 与 FBRetainCycleDetector，及 DFS 查找循环引用的原理。"
 date: 2022-09-16 10:11 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

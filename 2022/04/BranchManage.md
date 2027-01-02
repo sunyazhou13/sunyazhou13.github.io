@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 开发分支管理模型
+description: "适合客户端迭代的 DEV/RB 双分支管理模型：发版分支只收 bug 修复、由 DEV 合并 RB，以及 cherry-pick 同步与发布后清理。"
 date: 2022-04-14 08:50:00.000000000 +08:00
 categories: [iOS, Swift]
 tags: [Swift, AVFoundation, Git]

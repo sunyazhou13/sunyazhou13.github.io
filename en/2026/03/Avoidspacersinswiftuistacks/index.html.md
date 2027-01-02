@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Avoid Using Spacer in SwiftUI Stacks
+description: "A translation explaining why Spacer inside a SwiftUI Stack with spacing doubles the gap, and why .frame(maxWidth: .infinity) is the better fix."
 date: 2026-03-16 03:38 +0000
 categories: [iOS, SwiftUI]
 tags: [skills, iOS, Swift, Objective-C]

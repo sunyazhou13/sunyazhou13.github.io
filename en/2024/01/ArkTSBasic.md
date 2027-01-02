@@ -1,6 +1,7 @@
 ---
 layout: post
 title: ArkTS and ArkUI Basic Syntax
+description: "ArkTS and ArkUI syntax notes: DevEco Studio shortcuts, @Entry/@Component lifecycles, basic types, and decorators such as @Styles, @Prop, @Link, @Provide/@Consume and ForEach."
 date: 2024-01-19 10:19 +0800
 categories: [ArkUI, HarmonyOS]
 tags: [鸿蒙OS开发, HarmonyOS, ArkTS]

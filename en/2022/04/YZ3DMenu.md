@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Open-Source YZ3DMenu Navigation Menu"
+description: "How the open-source YZ3DMenu works: pan gestures on the tab bar, a blurred overlay window, and m34 transforms for the tilting 3D dashboard."
 date: 2022-04-13 09:50:00.000000000 +08:00
 categories: [iOS, Swift]
 tags: [Swift, AVFoundation]

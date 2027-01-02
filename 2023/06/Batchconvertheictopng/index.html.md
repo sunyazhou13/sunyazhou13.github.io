@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Shell脚本批量将heic转png和webp
+description: "用 Shell 脚本批量把 macOS Downloads 目录中的 HEIC 照片转成 PNG 或 WebP：借助 sips 与 cwebp，附完整脚本与安装方式。"
 date: 2023-06-07 10:01 +0800
 categories: [shell]
 tags: [macOS, Xcode, skills]

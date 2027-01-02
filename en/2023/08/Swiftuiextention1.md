@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SwiftUI Availability Checking, Solving the iOS17 Available Issue for Widgets
+description: "Working around an #available compilation error when adopting iOS 17's containerBackground in a SwiftUI widget across older systems."
 date: 2023-08-02 17:13 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS,iPadOS,watchOS, SwiftUI]

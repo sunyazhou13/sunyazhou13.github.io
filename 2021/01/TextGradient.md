@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 滚动文本设置渐变颜色
+description: "给滚动字幕文字加渐变色：避开 mask 离屏渲染，改用 Core Graphics 按文本尺寸直接绘制渐变图片。"
 date: 2021-01-21 20:00:29
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

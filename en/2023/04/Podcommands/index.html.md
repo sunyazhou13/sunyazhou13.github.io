@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Common Commands for Pod Repositories
+description: "A quick reference for private CocoaPods spec repos: adding a private source, updating one repo's index, and pushing a podspec with pod repo push."
 date: 2023-04-03 17:10 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, Cocoapods, skills]

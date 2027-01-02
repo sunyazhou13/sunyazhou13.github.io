@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 开源YZ3DMenu导航菜单
+description: "开源 3D 导航菜单 YZ3DMenu 的实现思路： pan 手势触发、叠加模糊新 window，并通过 m34 变换做出仪表盘倾斜效果。"
 date: 2022-04-13 09:50:00.000000000 +08:00
 categories: [iOS, Swift]
 tags: [Swift, AVFoundation]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: How to Make the QR Code/Barcode Scanning Frame Follow the QR Code on iOS
+description: "Making a QR/barcode scanning frame follow the detected code by converting its metadata object into preview-layer bounds with transformedMetadataObject."
 date: 2017-02-18 19:08:56
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

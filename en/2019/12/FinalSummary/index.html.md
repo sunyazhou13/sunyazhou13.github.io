@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2019 Year-End Summary
+description: "A 2019 year-end summary: switching to Kuaishou Express, home renovation and a trip to Japan, reading, health, and longer-term notes on strategic industries."
 date: 2019-12-30 23:30:00
 categories: [生活纪实]
 tags: [年终总结]

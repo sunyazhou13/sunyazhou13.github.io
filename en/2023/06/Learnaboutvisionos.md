@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Learning How to Develop Apps for visionOS
+description: "A study map for visionOS development: windows, volumes and spaces, SwiftUI with RealityKit and ARKit, Reality Composer Pro, and adapting iPhone/iPad apps."
 date: 2023-06-09 17:08 +0800
 categories: [iOS, visionOS]
 tags: [visionOS, Swift, SwiftUI]

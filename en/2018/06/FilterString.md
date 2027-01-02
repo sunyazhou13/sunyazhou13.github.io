@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Using Regular Expressions in Objective-C to Remove Non-Alphanumeric and Non-Chinese Characters
+description: "Stripping characters other than letters, digits and Chinese characters from an Objective-C text field, comparing predicates with two regex implementations."
 date: 2018-06-25 18:35:17
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

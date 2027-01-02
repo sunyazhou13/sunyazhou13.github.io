@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 在 SwiftUI 的 Stack 中避免使用 Spacer
+description: "译文：在带 spacing 的 SwiftUI Stack 中插入 Spacer 会让间距翻倍，推荐用 .frame(maxWidth: .infinity) 替代。"
 date: 2026-03-16 03:38 +0000
 categories: [iOS, SwiftUI]
 tags: [skills, iOS, Swift, Objective-C]

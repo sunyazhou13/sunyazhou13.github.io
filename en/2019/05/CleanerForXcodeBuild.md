@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Compiling Cleaner For Xcode
+description: "Compiling the open-source Cleaner For Xcode from source on a 128GB MacBook — setting up React Native and working through build issues to reclaim disk space."
 date: 2019-05-17 16:37:43
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

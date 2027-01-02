@@ -1,6 +1,7 @@
 ---
 layout: post
 title: How to Use Git to Manage Code
+description: "A practical Git command reference covering global setup, commits and pushes, branching, squashing commits, Git LFS for large files, and credential helpers."
 date: 2017-02-09 19:35:45
 categories: [Git]
 tags: [iOS, macOS, Git, skills]

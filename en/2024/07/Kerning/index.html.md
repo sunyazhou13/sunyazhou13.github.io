@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Kerning Text Layout Calculation
+description: "Core Text code notes on kerning and text layout using CTRunGetPositions, CTRunGetGlyphs and related APIs."
 date: 2024-07-18 07:01 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS,iPadOS,watchOS, SwiftUI,Masonry]

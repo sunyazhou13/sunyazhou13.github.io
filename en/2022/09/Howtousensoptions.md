@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Using NS_OPTIONS
+description: "How to define NS_OPTIONS bitmask enums and combine, test, add, or remove flags with bitwise OR and AND."
 date: 2022-09-16 17:02 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

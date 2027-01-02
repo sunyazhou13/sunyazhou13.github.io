@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Learning OpenGLES Texture Rendering from Scratch
+description: "A from-scratch OpenGL ES texture rendering demo with GLKit and Objective-C: vertex and fragment GLSL shaders plus vertex/texture coordinate setup."
 date: 2019-09-06 10:19:48
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, OpenGL, 图形图象, 音视频]

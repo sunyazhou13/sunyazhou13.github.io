@@ -1,6 +1,7 @@
 ---
 layout: post
 title: (转)深度理解 NSURLProtocol
+description: "转载的深度长文：NSURLProtocol 的概念、可拦截的请求范围与核心方法，以及如何子类化拦截并修改网络请求。"
 date: 2020-03-20 11:34:22
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

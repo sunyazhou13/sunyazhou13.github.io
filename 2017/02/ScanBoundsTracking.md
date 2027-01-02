@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS如何让二维码/条形码扫描框跟随二维码移动
+description: "通过 AVCaptureMetadataOutputObjectsDelegate 与 transformedMetadataObject 取得二维码在预览层中的 bounds，让扫描框实时跟随识别结果移动。"
 date: 2017-02-18 19:08:56
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

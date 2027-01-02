@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 使用NSAttributeString实现不同颜色大小显示
+description: "用 NSAttributedString 给国际化后的时间字符串局部改颜色和字号：对比 range 匹配、正则、谓词与直接拼接四种实现思路。"
 date: 2018-06-15 10:10:58
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

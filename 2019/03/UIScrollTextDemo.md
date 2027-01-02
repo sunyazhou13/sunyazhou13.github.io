@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS抖音滚动字幕
+description: "仿抖音专辑名滚动字幕：用 CATextLayer 与 CAGradientLayer 组合渐变蒙版，支持可调淡出距离与富文本表情显示。"
 date: 2019-03-21 09:50:20
 categories: [iOS]
 tags: [iOS, 动画, 抖音动画系列, Objective-C, skills]

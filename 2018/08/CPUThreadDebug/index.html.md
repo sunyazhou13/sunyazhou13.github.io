@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS中CPU线程调试高级技巧
+description: "直播开发中定位 CPU 打满与发热的实战记录：借 dyld 图像首地址和符号表还原无符号 C++ 线程调用。"
 date: 2018-08-17 17:19:23
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

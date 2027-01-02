@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Swift 4 中的数组技巧
+description: "Swift 4 数组遍历的实用方法：dropFirst、dropLast 与 enumerated，用 Playground 示例演示跳过元素及带上标迭代。"
 date: 2018-03-14 10:17:56
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

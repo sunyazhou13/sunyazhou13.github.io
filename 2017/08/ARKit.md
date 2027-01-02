@@ -1,6 +1,7 @@
 ---
 layout: post
 title: ARKit
+description: "ARKit 入门到 API 梳理：AR 技术要素、工作原理与流程、ARSCNView / ARSession / ARCamera 及平面捕捉代码示例。"
 date: 2017-08-30 14:50:43
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

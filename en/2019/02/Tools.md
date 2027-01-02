@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Recommended Software for Mac
+description: "A list of useful Mac apps and first-hand notes: Snipaste, CheatSheet, Folx, IINA, Mactracker, PhotoBulk, and Background Music."
 date: 2019-02-15 10:40:15
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

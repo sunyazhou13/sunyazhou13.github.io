@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS呼吸动画
+description: "用 CALayer 与 CAAnimationGroup 组合头像呼吸缩放、背景放大渐变及点击缩放，实现循环呼吸动画。"
 date: 2018-09-29 10:09:30
 categories: [iOS]
 tags: [iOS, 动画, Objective-C, skills]

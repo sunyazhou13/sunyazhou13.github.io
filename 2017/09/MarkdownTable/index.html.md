@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Markdown插入表格语法
+description: "Markdown 表格语法备忘：基本写法、左中右对齐标记与常见空格规则，附渲染示例。"
 date: 2017-09-29 18:01:08
 categories: [系统理论实践]
 tags: [skills]

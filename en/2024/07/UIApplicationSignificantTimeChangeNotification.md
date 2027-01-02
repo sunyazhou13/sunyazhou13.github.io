@@ -1,6 +1,7 @@
 ---
 layout: post
 title: How to Handle Date Changes Across Days in iOS
+description: "Handling midnight rollover, timezone and DST changes in the foreground with UIApplicationSignificantTimeChangeNotification for daily tasks such as check-in."
 date: 2024-07-31 03:17 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

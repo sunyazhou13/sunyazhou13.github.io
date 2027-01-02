@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2023年终总结
+description: "2023 年终总结：父亲离世与家庭琐事、保住工作的一年、台球爱好，以及威联通 NAS、台球杆和 HomePod 等好物记录。"
 date: 2023-12-31 16:02 +0800
 categories: [生活纪实]
 tags: [年终总结]

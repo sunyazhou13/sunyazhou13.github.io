@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Expanding the Tap Area of a UIButton on iOS
+description: "Two ways to enlarge a UIButton's tap target without resizing it: overriding hitTest: or point(inside:withEvent:) with an expanded hit rect."
 date: 2018-09-20 09:40:06
 categories: [iOS]
 tags: [iOS, Objective-C, skills]

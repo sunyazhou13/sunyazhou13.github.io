@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 解决iOS小组件开发中widgetURL问题
+description: "解决 iOS 小组件中多个 widgetURL 只有最后一个生效的问题：改用 Link 分别绑定点击区域，并注意 systemSmall 的限制。"
 date: 2023-09-12 09:54 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS,iPadOS,watchOS, SwiftUI]

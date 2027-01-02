@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 使用Masonry约束实现简单的高级拖拽视图
+description: "用 Masonry 约束实现可四处拖拽的悬浮挂件，并通过 inequality 约束控制 tips 气泡在拖动过程中的左右活动范围。"
 date: 2019-09-26 20:05:20
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, Masonry]

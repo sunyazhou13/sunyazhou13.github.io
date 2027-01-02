@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Adding a Magnification Gesture in SwiftUI
+description: "An introduction to SwiftUI's MagnificationGesture with an example tracking pinch scale in @GestureState and applying scaleEffect to an image."
 date: 2024-07-27 14:29 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

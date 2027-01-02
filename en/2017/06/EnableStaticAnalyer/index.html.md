@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Enable Static Analyzer in Xcode
+description: "How to enable the Clang Static Analyzer in Xcode: turn on all checks, analyze during Release builds, use Deep mode for Analyze and Shallow for Build."
 date: 2017-06-20 15:07:33
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

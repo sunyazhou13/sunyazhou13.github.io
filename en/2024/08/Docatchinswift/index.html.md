@@ -1,6 +1,7 @@
 ---
 layout: post
 title: do-catch in Swift
+description: "Basics of Swift do-catch error handling: do blocks, pattern-matching catch clauses and shorthand catch, with a Metal pipeline-state example."
 date: 2024-08-11 01:55 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

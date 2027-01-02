@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 从零学习OpenGLES的纹理渲染
+description: "从零用 GLKit 与 Objective-C 跑通 OpenGL ES 纹理渲染：顶点/片元着色器 GLSL 代码与顶点坐标、纹理坐标配置。"
 date: 2019-09-06 10:19:48
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, OpenGL, 图形图象, 音视频]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 如何在macOS/MAC OS X上创建替身文件
+description: "macOS 上用 NSFileManager 创建软链接（替身）的方法，并以插件部署到系统插件目录为例说明参数顺序与升级考量。"
 date: 2017-05-09 17:41:17
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

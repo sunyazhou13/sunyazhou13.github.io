@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 如何计算文本中某些单词出现的频率
+description: "Swift 练习题：统计文本中单词出现频率并按降序输出，对比传统命令式与函数式解法，顺带介绍 zip 函数。"
 date: 2021-12-12 08:08:08
 categories: [iOS,Swift]
 tags: [iOS, macOS, Objective-C, skills]

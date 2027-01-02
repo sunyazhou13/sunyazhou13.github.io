@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Windows装机教程
+description: "Windows 重装系统流程备忘：制作 PE 启动 U 盘、下载镜像、BIOS 启动设置、分区安装、激活与华硕主板网卡驱动。"
 date: 2019-04-24 11:26:34
 categories: [系统理论实践]
 tags: [win7]

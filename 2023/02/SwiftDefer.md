@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Swift中的defer关键字
+description: "Swift defer 关键字的用法：在函数返回前执行资源清理，适用于关闭文件与释放手动分配内存，多个 defer 按入栈逆序执行。"
 date: 2023-02-01 10:10:58 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

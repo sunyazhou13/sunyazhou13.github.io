@@ -1,6 +1,7 @@
 ---
 layout: post
 title: A Quick Look at the LLDB Debugging Tool Chisel
+description: "Installing Facebook's Chisel LLDB plugin, fixing .lldbinit import paths, and a tour of commands like bmessage, taplog and slowanim plus the lldb_commands extension."
 date: 2019-12-06 11:09:25
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

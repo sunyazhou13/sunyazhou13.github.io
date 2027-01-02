@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2017 Year-End Summary
+description: "A 2017 year-end review covering starting this blog, audio/video work, buying an apartment, leaving Baidu, calligraphy and reading, plus goals for the next year."
 date: 2017-12-31 10:46:20
 categories: [生活纪实]
 tags: [年终总结]

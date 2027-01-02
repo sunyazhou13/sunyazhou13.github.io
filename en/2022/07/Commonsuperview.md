@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS - Finding the Nearest Common Superclass of Two UIViews
+description: "Finding the nearest common superclass of two UIViews by storing one class hierarchy in an NSSet for O(1) lookups along the other."
 date: 2022-07-05 08:12 +0800
 categories: [系统理论实践]
 tags: [Algorithm, C++]

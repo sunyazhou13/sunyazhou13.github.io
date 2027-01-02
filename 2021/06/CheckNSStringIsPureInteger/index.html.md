@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 如何判断NSString是纯数字类型
+description: "用 NSScanner 的 scanInteger/scanDouble 配合 isAtEnd 判断 NSString 是否为纯整数或纯浮点，并封装成 NSString 分类。"
 date: 2021-06-23 00:30:00
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The Smoothstep Function
+description: "From clamping with min/max to GLSL's smoothstep Hermite interpolation, motivated by a fragment shader snippet from Metal by Tutorials."
 date: 2024-05-15 01:42 +0000
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift]

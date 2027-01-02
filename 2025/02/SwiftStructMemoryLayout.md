@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Swift结构体实例内存布局的基础知识
+description: "Swift 结构体内存布局基础整理：Size、Stride、Alignment 概念，用 MemoryLayout 测量简单类型与复合类型的对齐方式。"
 date: 2025-02-23 12:17 +0000
 permalink: /:year/:month/:title/
 categories: [iOS, SwiftUI]

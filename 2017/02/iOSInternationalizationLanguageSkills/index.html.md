@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS语言本地化/国际化一些技巧
+description: "iOS 本地化常用技巧：读取与切换语言、通过 Scheme 指定启动语言、字符串与图片国际化，以及工程名称本地化。"
 date: 2017-02-17 10:01:19
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

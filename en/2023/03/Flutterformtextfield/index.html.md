@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The Form Widget in Flutter
+description: "A beginner Flutter Form example using GlobalKey<FormState> and TextFormField to build a username/password login screen."
 date: 2023-03-18 14:50 +0800
 categories: [iOS, Flutter]
 tags: [iOS, Dart, Objective-C, skills]

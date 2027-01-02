@@ -1,6 +1,7 @@
 ---
 layout: post
 title: ARKit
+description: "An ARKit walkthrough from AR basics to API details: how ARKit works, its workflow, ARSCNView / ARSession / ARCamera, and a plane-detection code demo."
 date: 2017-08-30 14:50:43
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

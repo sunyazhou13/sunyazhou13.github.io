@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2018 Year-End Summary
+description: "A 2018 year-end review: moving from Kingsoft Cloud to Kuaishou's live-streaming team, a move south to Hangzhou, concerts, and the year's reading list."
 date: 2018-12-28 23:04:41
 categories: [生活纪实]
 tags: [年终总结]

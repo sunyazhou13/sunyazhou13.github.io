@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Jekyll博客支持Tab切换代码块
+description: "给 Jekyll 博客加上 Tab 切换代码块：用 jekyll-tabs gem 与自定义 JS/CSS 实现多语言示例切换、统一复制按钮和窗口化视觉。"
 date: 2026-03-01 08:50 +0000
 categories: [iOS, SwiftUI]
 tags: [skills, iOS, Swift, Objective-C]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: OpenGL编程语言-glsl基础
+description: "OpenGL 着色器语言 GLSL 基础笔记：SIMD 并行模型、数据类型、向量与矩阵、限定符、函数及 discard 等语法要点。"
 date: 2017-05-30 20:32:33
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, OpenGL, 图形图象, 音视频]

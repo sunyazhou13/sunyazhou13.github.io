@@ -1,6 +1,7 @@
 ---
 layout: post
 title: ArkTS和ArkUI基础语法
+description: "ArkTS 与 ArkUI 基础语法速记：DevEco Studio 快捷键、@Entry/@Component 生命周期、基础类型与作用域，以及 @Styles、@Prop/@Link/@Provide/@Consume 与 ForEach。"
 date: 2024-01-19 10:19 +0800
 categories: [ArkUI, HarmonyOS]
 tags: [鸿蒙OS开发, HarmonyOS, ArkTS]

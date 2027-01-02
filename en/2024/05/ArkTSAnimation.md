@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "HarmonyOS Animation Categories"
+description: "An overview of HarmonyOS animation categories with examples of property animation (animation), explicit animateTo, keyframe animation and component transitions."
 date: 2024-05-05 11:05 +0000
 categories: [ArkUI, HarmonyOS]
 tags: [鸿蒙OS开发, HarmonyOS, ArkTS, Ark动画]

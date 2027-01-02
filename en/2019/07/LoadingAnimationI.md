@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Create a Simple Loading Animation
+description: "A simple dot loading animation built with CAReplicatorLayer, wrapped in a UIView with start/stop APIs and AutoLayout support."
 date: 2019-07-26 11:13:44
 categories: [iOS]
 tags: [iOS, 动画, Objective-C, skills]

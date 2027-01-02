@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS Interview Questions Record
+description: "iOS interview questions dissected: calling a class method defined in an NSObject category, Block-captured variable addresses, and GCD sync task ordering."
 date: 2022-07-14 08:58 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

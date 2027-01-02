@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Fixing Xcode Source Editor Not Showing Up in macOS Extensions
+description: "Fixing missing Xcode Source Editor extensions by re-registering Xcode with Launch Services via lsregister -f."
 date: 2020-10-16 16:05:42
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Replicating the QQ Music Radial Gradient Animation
+description: "Exploring CAGradientLayer's axial, radial and conic types, then using a moving radial glow to recreate QQ Music's flowing lyric background."
 date: 2022-12-07 16:00 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

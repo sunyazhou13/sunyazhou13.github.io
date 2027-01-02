@@ -1,6 +1,7 @@
 ---
 layout: post
 title: DFS算法扫描上传文件/文件夹
+description: "用深度优先遍历扫描并上传多级嵌套文件夹，处理空目录与目录创建请求，附 macOS 示例及相对广度优先的请求数对比。"
 date: 2017-02-10 10:07:55
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, Swift]

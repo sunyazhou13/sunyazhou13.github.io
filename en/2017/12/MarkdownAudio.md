@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Inserting Audio Files in Markdown
+description: "Embedding audio players in Markdown with iframe tags, explaining size, autoplay, and the parameters of NetEase Cloud Music's outchain player URL."
 date: 2017-12-27 12:04:07
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

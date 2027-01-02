@@ -1,6 +1,7 @@
 ---
 layout: post
 title: swift中求一个集合中子集
+description: "Swift 中求集合全部子集的两种写法：位掩码枚举与递归/组合实现，附输出示例。"
 date: 2021-10-16 08:30:00
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

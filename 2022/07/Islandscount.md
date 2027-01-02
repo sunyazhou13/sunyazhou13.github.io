@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 岛屿数量
+description: "LeetCode 200 岛屿数量题解：用 DFS 遍历二维网格并原地淹没已访问陆地，给出 C++ 实现。"
 date: 2022-07-04 17:50 +0800
 categories: [系统理论实践]
 tags: [Algorithm, C++]

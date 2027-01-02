@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Type-Safe Casting in Objective-C
+description: "A type-safe casting macro for Objective-C (YZSAFECAST) built on runtime isKindOfClass: checks to avoid verbose manual guards."
 date: 2023-03-06 10:28 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 博客的图片资源优化
+description: "批量把博客历史图片转为 WebP 以减半资源体积：用 libwebp 脚本遍历目录转码、清理原图并统一替换 Markdown 后缀。"
 date: 2023-02-05 17:09 +0800
 categories: [系统理论实践]
 tags: [Linux, shell]

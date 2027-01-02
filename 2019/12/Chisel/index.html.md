@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 简单了解LLDB调试工具chisel
+description: "LLDB 调试插件 Chisel 的安装与 .lldbinit 配置排错，附 bmessage、taplog、slowanim 等常用命令及 lldb_commands 扩展简介。"
 date: 2019-12-06 11:09:25
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

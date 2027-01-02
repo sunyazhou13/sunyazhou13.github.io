@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 使用Masonry处理UIView的safeArea边界布局问题
+description: "用 Masonry 的 mas_safeAreaLayoutGuide 快速把视图布局在 iOS 11 安全区域内，并兼容旧版 top/bottomLayoutGuide 写法。"
 date: 2020-04-07 11:54:39
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, Masonry]

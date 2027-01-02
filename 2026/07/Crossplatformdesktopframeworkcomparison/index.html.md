@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 跨平台桌面框架选型深度对比：一个 iOS 开发者的 Qt6 之旅
+description: "从 iOS 开发者视角量化对比 Qt6、Electron、Tauri 2.0、Flutter 等跨平台桌面框架，围绕 AI Agent 场景评估全端覆盖与能力评分。"
 date: 2026-07-03 02:45 +0000
 categories: [跨平台, AI Agent, 移动开发, 小程序, 鸿蒙]
 tags: [Electron, Tauri, Qt6, Flutter, React Native, uni-app, Taro, Python, LangChain, Deno, 鸿蒙, 微信小程序, AI Agent]

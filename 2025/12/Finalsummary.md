@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2025年终总结
+description: "2025 年终总结：DeepSeek 与开源社区带来的启发、设计模式/音视频/线性代数/Metal 等持续学习、台球与交房的这一年。"
 date: 2025-12-31 01:00 +0000
 categories: [生活纪实]
 tags: [年终总结]

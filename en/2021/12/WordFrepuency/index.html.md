@@ -1,6 +1,7 @@
 ---
 layout: post
 title: How to Calculate the Frequency of Certain Words in a Text
+description: "A Swift exercise: counting word frequencies in a text and sorting them descending, comparing imperative and functional solutions with a note on zip."
 date: 2021-12-12 08:08:08
 categories: [iOS,Swift]
 tags: [iOS, macOS, Objective-C, skills]

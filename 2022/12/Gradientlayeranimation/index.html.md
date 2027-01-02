@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 模仿Q音径向渐变动画
+description: "拆解 CAGradientLayer 的轴向、径向与锥形渐变类型，并用移动的径向柔光复刻 QQ 音乐桌面歌词的流体渐变效果。"
 date: 2022-12-07 16:00 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The Lifecycle of Flutter's Stateful Widgets
+description: "Notes on the Flutter StatefulWidget/State lifecycle, tracing the call order from constructor and createState through didUpdateWidget."
 date: 2023-03-12 14:38 +0800
 categories: [iOS, Flutter]
 tags: [iOS, Dart, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Adding KVO to a UICollectionViewCell
+description: "How to properly add and remove KVO observers on a UICollectionViewCell to sync selection, preview and cover states across cells without reloading the collection view."
 date: 2017-12-15 17:05:10
 categories: [iOS]
 tags: [iOS, Objective-C, skills]

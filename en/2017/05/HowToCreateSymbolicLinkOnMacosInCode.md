@@ -1,6 +1,7 @@
 ---
 layout: post
 title: How to Create Alias Files on macOS/MAC OS X
+description: "Creating symbolic links (aliases) on macOS with NSFileManager, using plugin deployment into the system plug-ins folder as an example."
 date: 2017-05-09 17:41:17
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

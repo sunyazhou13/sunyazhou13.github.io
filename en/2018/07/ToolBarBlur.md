@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Using UIToolbar for a Gaussian Blur Background
+description: "Code snippets for Gaussian blur backgrounds on iOS using UIToolbar, UIBlurEffect, and a Core Image blur filter."
 date: 2018-07-23 18:22:05
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

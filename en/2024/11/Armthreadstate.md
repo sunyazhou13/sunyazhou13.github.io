@@ -1,6 +1,7 @@
 ---
 layout: post
 title: What Registers Are in the ARM Thread State of an iOS dSYM?
+description: "A quick reference to the 64-bit ARM Thread State registers in iOS crash logs, and how to use pc with a dSYM to symbolize the crashing function and line."
 date: 2024-11-04 02:31 +0000
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]
 typora-root-url: ..

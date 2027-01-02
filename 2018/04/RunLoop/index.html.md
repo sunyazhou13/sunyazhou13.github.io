@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 深入理解RunLoop
+description: "从 CFRunLoop 源码深入解析 RunLoop 的概念、Mode 与内部逻辑，并说明它在自动释放池、事件响应、界面更新和定时器中的作用。"
 date: 2018-04-02 14:16:34
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

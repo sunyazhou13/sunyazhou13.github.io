@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Check Whether a Cell Has Scrolled Off Screen
+description: "Checking whether a table cell has scrolled offscreen in scrollViewDidScroll by comparing contentOffset with rectForRowAtIndexPath, e.g. to stop playback."
 date: 2022-08-01 22:08 +0800
 categories: [系统理论实践]
 tags: [Algorithm, C++]

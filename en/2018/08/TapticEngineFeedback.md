@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Taptic Engine Haptic Feedback
+description: "An introduction to Taptic Engine haptics on iOS, moving from the legacy vibrate sound to UIFeedbackGenerator and its Impact, Selection and Notification generators."
 date: 2018-08-13 14:28:04
 categories: [iOS]
 tags: [iOS, Objective-C, skills]

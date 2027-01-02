@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Random Numbers in Swift
+description: "Ways to generate random numbers in Swift: the arc4random family, modulo bias, bounded ranges, and shuffling an array."
 date: 2018-06-01 17:30:56
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

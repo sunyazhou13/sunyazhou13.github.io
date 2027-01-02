@@ -1,6 +1,7 @@
 ---
 layout: post
 title: objc中的类型安全转换
+description: "Objective-C 类型安全转换宏 YZSAFECAST：基于 isKindOfClass: 运行时检查封装，替代冗长的手工类型判断。"
 date: 2023-03-06 10:28 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

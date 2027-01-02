@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Drawing a Circular Slider with SwiftUI
+description: "Drawing a circular slider in SwiftUI with a Binding progress value, rotation gesture and angle conversion."
 date: 2023-03-17 20:38 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

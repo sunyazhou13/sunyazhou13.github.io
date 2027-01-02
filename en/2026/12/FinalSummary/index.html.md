@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2026 Year-End Summary
+description: "A tenth-anniversary and 2026 year-end summary: AI tooling and job changes, moving into a new home, building desktop and blog tools, and a turn toward 3D modeling."
 date: 2026-12-31 10:00 +0000
 categories: [生活纪实]
 tags: [年终总结]

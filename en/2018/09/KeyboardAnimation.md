@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS Keyboard Animation Details
+description: "Matching WeChat-style keyboard animation by reading duration and curve from UIKeyboardWillShowNotification's userInfo and animating a custom view alongside it."
 date: 2018-09-18 09:49:58
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

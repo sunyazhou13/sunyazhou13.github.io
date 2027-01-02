@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Linux 终端 Bash 常用快捷键介绍及经验
+description: "Linux Bash 终端快捷键速查：Tab 补全、行内编辑跳转、进程控制与历史命令搜索，附提升效率的使用经验。"
 date: 2018-07-18 09:29:39
 categories: [Linux]
 tags: [系统理论实践, macOS, skills]

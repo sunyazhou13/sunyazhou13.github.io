@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 如何在iOS/macOS系统中创建文件时创建唯一的文件名
+description: "用 strdup 与 mkstemp 让系统生成唯一文件名，替代「时间戳 + 随机数」拼接，避免 iOS/macOS 创建文件重名。"
 date: 2017-04-20 16:35:42
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

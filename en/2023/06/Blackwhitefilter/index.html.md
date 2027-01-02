@@ -1,6 +1,7 @@
 ---
 layout: post
 title: UIImage Black-and-White Filter
+description: "Applying a black-and-white filter to a UIImage via Core Image's CIPhotoEffectMono, avoiding private APIs, packaged as a UIImage category."
 date: 2023-06-14 09:37 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

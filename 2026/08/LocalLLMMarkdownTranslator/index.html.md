@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 用本地大模型离线翻译博客：Ollama + Qwen2.5 实战
+description: "用 Ollama + Qwen2.5 在 Mac 上离线翻译博客：从安装、LaunchAgent 常驻服务到命令行与工具页两种中译英方式。"
 date: 2026-08-27 23:11 +0000
 categories: [iOS]
 tags: [Ollama, 翻译, 本地大模型]

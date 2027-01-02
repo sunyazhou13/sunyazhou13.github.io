@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Getting Audio Metadata Using the libtag Library
+description: "Reading metadata from mp3, m4a, flac and other audio formats via the C++ libtag library in an Objective-C++ wrapper, with format support and pod integration notes."
 date: 2026-01-23 16:06 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS, Objective-C, AVFoundation, 音视频]

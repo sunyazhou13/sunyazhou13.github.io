@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 解决如何从鸿蒙手机传文件到macOS
+description: "解决 HarmonyOS NEXT 手机向 macOS 传文件的问题：用 hdc 命令行挂载设备、拉取录屏与截图，并补充环境变量与 IDE 文件浏览方式。"
 date: 2024-01-16 09:49 +0800
 categories: [ArkUI, HarmonyOS]
 tags: [鸿蒙OS开发, HarmonyOS]

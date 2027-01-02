@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 解决iOS16 WKWebview无法调试问题
+description: "修复 iOS 16.4 之后 Safari 无法调试 WKWebView 的问题：设置 inspectable = YES 并注意 SDK 版本与可用性检查。"
 date: 2023-06-15 08:24 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

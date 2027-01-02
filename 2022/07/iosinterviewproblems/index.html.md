@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS面试问题记录
+description: "iOS 面试细节问题记录：NSObject Category 的类方法调用、Block 捕获变量地址，以及 GCD 同步任务的输出顺序。"
 date: 2022-07-14 08:58 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

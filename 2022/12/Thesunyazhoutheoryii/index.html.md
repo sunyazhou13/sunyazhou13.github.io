@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 《The Sunyazhou Theory Ⅱ》的诞生
+description: "《孙亚洲第二理论》：从视觉与雷达的物理感知差异出发，论证自动驾驶应融合计算机视觉与激光雷达。"
 date: 2022-12-03 11:32 +0800
 categories: [系统理论实践]
 tags: [理论]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Array Techniques in Swift 4"
+description: "Practical Swift 4 array iteration techniques — dropFirst, dropLast and enumerated — demonstrated in Playground snippets."
 date: 2018-03-14 10:17:56
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS的dSYM中ARM Thread State寄存器有哪些？
+description: "iOS 崩溃日志中 ARM Thread State 64 位寄存器速查，以及如何用 pc 值结合 dSYM 符号表定位崩溃函数与行号。"
 date: 2024-11-04 02:31 +0000
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]
 typora-root-url: ..

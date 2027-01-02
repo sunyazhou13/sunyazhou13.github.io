@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 使用UIViewRepresentable  在SwiftUI中桥接 UIKit 视图
+description: "用 UIViewRepresentable 在 SwiftUI 中桥接 UIKit 视图：makeUIView / updateUIView 的职责，以及 makeCoordinator 的调用时机。"
 date: 2024-07-26 14:28 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SwiftUI第二章学习总结
+description: "SwiftUI 课程第二章笔记：自定义 @propertyWrapper、VStack/HStack/ZStack 排版、颜色与转场扩展、@ViewBuilder、Group 与 Grid。"
 date: 2023-06-18 18:52 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS, Objective-C, SwiftUI]

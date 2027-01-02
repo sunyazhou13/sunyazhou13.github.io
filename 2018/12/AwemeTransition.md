@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS抖音的转场动画
+description: "仿抖音从列表进入播放页的转场实现：借 transitioningDelegate 与 cell 坐标换算完成缩放过渡，并用蒙版遮住超出区域。"
 date: 2018-12-21 10:12:07
 categories: [iOS]
 tags: [iOS, 动画, 抖音动画系列, Objective-C, skills]

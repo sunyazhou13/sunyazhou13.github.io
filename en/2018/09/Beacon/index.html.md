@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The Boat and the Lighthouse
+description: "A fable of a small cargo boat and a mobile lighthouse, retelling a love story adapted from real life."
 date: 2018-09-02 12:12:51
 categories: [生活纪实]
 tags: [系统理论实践]

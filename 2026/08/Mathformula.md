@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 数学公式渲染
+description: "MathJax 3.2.2 公式渲染测试页：行内与块级公式、编号引用、多行对齐、矩阵、求和积分及希腊字母对照表。"
 date: 2026-08-19 13:54 +0000
 categories: [Test]
 tags: [math, test]

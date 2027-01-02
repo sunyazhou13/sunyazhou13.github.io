@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Mac上的一些好软件推荐
+description: "macOS 常用效率软件清单：Snipaste 截图、CheatSheet 快捷键、Folx 下载、IINA 播放器、Mactracker 与 Background Music 等的使用心得。"
 date: 2019-02-15 10:40:15
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

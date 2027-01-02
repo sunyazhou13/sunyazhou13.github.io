@@ -1,6 +1,7 @@
 ---
 layout: post
 title: CentOS7安装iptables防火墙
+description: "CentOS 7 停用 firewalld 并改装 iptables 的完整配置脚本：开放常用端口、保存规则，并解决 vsftpd 被动模式问题。"
 date: 2019-05-28 10:06:24
 categories: [系统理论实践]
 tags: [Linux, shell]

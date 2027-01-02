@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 开发iOS17小组件
+description: "解读 WWDC23 的 iOS 17 WidgetKit 更新：内容边距、可移除背景、动态布局、鲜活渲染，以及 AppIntent 与小组件交互动画。"
 date: 2023-08-04 14:56 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS,iPadOS,watchOS, SwiftUI]

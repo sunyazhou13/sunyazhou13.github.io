@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "UTIs: Apple's Official File Extension Name Collection"
+description: "A cleaned-up list of Apple's official UTI constants from CoreServices' UTCoreTypes.h, useful for classifying file extensions and picking icons."
 date: 2021-02-21 10:40:31
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 什么是符号表?
+description: "iOS 符号表与 dSYM 文件科普：内存地址到函数行号的映射、崩溃堆栈还原、dSYM 定位与 Bitcode 注意事项。"
 date: 2018-03-08 11:14:12
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

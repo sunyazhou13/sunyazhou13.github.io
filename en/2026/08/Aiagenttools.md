@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Free AI Agent Computing Power Tools in China
+description: "A 2026 overview of China's AI office agents: products ranked by traffic, macOS agents, vendor rankings, and daily free credit and token allowances."
 date: 2026-08-24 01:21 +0000
 categories: [iOS]
 tags: []

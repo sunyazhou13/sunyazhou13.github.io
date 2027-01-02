@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SwiftUI可用性检测,解决小组件iOS17 available问题
+description: "解决 SwiftUI 小组件适配 iOS 17 containerBackground 时的 #available 编译报错，给出条件修改视图的可用写法。"
 date: 2023-08-02 17:13 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS,iPadOS,watchOS, SwiftUI]

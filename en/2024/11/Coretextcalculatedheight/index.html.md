@@ -1,6 +1,7 @@
 ---
 layout: post
 title: How to Calculate the Font Height Needed When Rendering with CoreText?
+description: "Calculating multi-line text size for Core Text with CTFramesetterSuggestFrameSizeWithConstraints, including line spacing and wrapping settings."
 date: 2024-11-06 02:25 +0000
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]
 typora-root-url: ..

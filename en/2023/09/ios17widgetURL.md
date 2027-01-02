@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Solving the widgetURL Issue in iOS Widget Development
+description: "Fixing the issue where only the last widgetURL takes effect: using separate Link views per tappable area and noting the systemSmall limitation."
 date: 2023-09-12 09:54 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS,iPadOS,watchOS, SwiftUI]

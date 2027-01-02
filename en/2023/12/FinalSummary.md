@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2023 Year-End Summary
+description: "A 2023 year-end summary: family loss, holding on at work, billiards as a hobby, and gear notes including a QNAP NAS, cue and HomePod."
 date: 2023-12-31 16:02 +0800
 categories: [生活纪实]
 tags: [年终总结]

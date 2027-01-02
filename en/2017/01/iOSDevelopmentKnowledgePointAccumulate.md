@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS Development Knowledge Accumulation
+description: "A categorized navigation of iOS technical articles and reference links covering audio, camera, graphics, animation, transitions, ASDK, and architecture."
 date: 2017-01-18 13:44:57
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, 音视频]

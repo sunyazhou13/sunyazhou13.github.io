@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 如何使用git管理代码
+description: "Git 常用命令笔记：全局配置、仓库初始化与提交推送、分支管理、合并多次提交、大文件 LFS 与访问凭证设置。"
 date: 2017-02-09 19:35:45
 categories: [Git]
 tags: [iOS, macOS, Git, skills]

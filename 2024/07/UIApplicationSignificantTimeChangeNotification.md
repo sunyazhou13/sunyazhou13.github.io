@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS中如何解决跨天日期变化
+description: "用 UIApplicationSignificantTimeChangeNotification 处理前台跨天、时区变化与夏令时更新，解决签到等按日触发逻辑。"
 date: 2024-07-31 03:17 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

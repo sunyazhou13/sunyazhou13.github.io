@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  Solving the iOS16 WKWebView Debugging Issue
+description: "Fixing WKWebView debugging in Safari on iOS 16.4+ by setting inspectable = YES, with SDK and availability-check caveats."
 date: 2023-06-15 08:24 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

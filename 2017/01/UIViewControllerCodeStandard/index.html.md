@@ -1,6 +1,7 @@
 ---
 layout: post
 title: UIViewController代码规范
+description: "UIViewController 的代码组织规范：用 pragma/MARK 划分生命周期、代理、事件响应与访问器，附 Objective-C 和 Swift 示例。"
 date: 2017-01-13 11:18:07
 categories: [iOS]
 tags: [iOS, Swift, macOS]

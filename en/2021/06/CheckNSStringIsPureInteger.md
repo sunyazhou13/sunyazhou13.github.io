@@ -1,6 +1,7 @@
 ---
 layout: post
 title: How to Determine Whether an NSString Is Pure Numeric
+description: "Checking whether an NSString contains only an integer or double using NSScanner plus isAtEnd, wrapped in an NSString category."
 date: 2021-06-23 00:30:00
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

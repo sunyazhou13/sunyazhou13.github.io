@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 深入理解CVPixelBufferRef
+description: "深入梳理 CVPixelBufferRef：它在相机采集与硬解码中的角色、CoreVideo 的 C 接口、宽高与像素格式等属性，以及 YUV 相关延伸。"
 date: 2022-04-06 09:50:00.000000000 +08:00
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, AVFoundation, 音视频]

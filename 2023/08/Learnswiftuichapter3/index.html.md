@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SwiftUI第三章学习总结
+description: "SwiftUI 第三章笔记：弹出详情视图、用 enum 管理系统图标、注释中写 Markdown 及 extension 文件命名约定。"
 date: 2023-08-05 14:13 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS, Objective-C, SwiftUI]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Windows Installation Tutorial
+description: "A Windows reinstall checklist: creating a PE boot USB, downloading images, configuring BIOS boot, partitioning and installing, activation, and network drivers."
 date: 2019-04-24 11:26:34
 categories: [系统理论实践]
 tags: [win7]

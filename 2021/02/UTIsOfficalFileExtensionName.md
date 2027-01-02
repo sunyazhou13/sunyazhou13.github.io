@@ -1,6 +1,7 @@
 ---
 layout: post
 title: UTIs苹果官方的文件扩展名全集
+description: "从 CoreServices 的 UTCoreTypes.h 整理苹果官方 UTI 文件类型常量全集，用于按扩展名区分文件与匹配图标。"
 date: 2021-02-21 10:40:31
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

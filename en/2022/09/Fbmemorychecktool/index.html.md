@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Sharing the FB Memory Detection Tool
+description: "An overview of Facebook's memory debugging toolkit — FBMemoryProfiler, FBAllocationTracker and FBRetainCycleDetector — and how DFS finds retain cycles."
 date: 2022-09-16 10:11 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

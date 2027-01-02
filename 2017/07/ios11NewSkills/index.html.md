@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS 11 新技能
+description: "Xcode 9 / iOS 11 的新特性速记：API_AVAILABLE 可用性检查、静态分析变化、增量 LTO 与 GCD 队列标识。"
 date: 2017-07-13 10:55:15
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

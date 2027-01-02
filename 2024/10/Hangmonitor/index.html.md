@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS卡顿监控代码
+description: "iOS 卡顿/卡死监控实现：注册 RunLoop 观察者记录耗时与调用栈，超时未恢复即判定为卡死并上报。"
 date: 2024-10-22 05:01 +0000
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]
 typora-root-url: ..

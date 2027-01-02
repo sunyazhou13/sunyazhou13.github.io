@@ -1,6 +1,7 @@
 ---
 layout: post
 title: UIViewController Code Standards
+description: "Code organization standards for UIViewController, using pragma/MARK sections for lifecycle, delegates, event handlers and accessors, with Objective-C and Swift examples."
 date: 2017-01-13 11:18:07
 categories: [iOS]
 tags: [iOS, Swift, macOS]

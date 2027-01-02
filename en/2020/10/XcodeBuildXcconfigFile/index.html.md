@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Using Xcode Configuration Files to Manage Different Environment Settings
+description: "Managing Xcode build settings across environments with .xcconfig files, resolving CocoaPods base configuration warnings, inheritance, and build-log output."
 date: 2020-10-04 11:58:03
 categories: [iOS, 系统理论实践]
 tags: [Algorithm, Objective-C]

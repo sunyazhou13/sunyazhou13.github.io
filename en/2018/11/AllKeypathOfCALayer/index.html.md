@@ -1,6 +1,7 @@
 ---
 layout: post
 title: All Animatable Keypaths in iOS
+description: "A reference list of animatable keypaths in Core Animation across CALayer and its subclasses, including KVC extensions and why they are strings."
 date: 2018-11-13 11:46:45
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

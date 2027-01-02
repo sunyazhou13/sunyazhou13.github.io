@@ -1,6 +1,7 @@
 ---
 layout: post
 title: What Is a Symbol Table?
+description: "What iOS symbol tables and dSYM files are: mapping addresses to functions and line numbers, symbolizing crash stacks, locating dSYM files, and Bitcode caveats."
 date: 2018-03-08 11:14:12
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

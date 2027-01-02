@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Solving the Problem of the iOS System Time Being Modified
+description: "Handling user-changed iOS system clocks: GMT/UT/UTC background, comparisons of NSDate, CFAbsoluteTime, mach_absolute_time and friends, plus server-time synchronization."
 date: 2020-12-05 21:12:31
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

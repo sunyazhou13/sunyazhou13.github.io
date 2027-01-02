@@ -1,6 +1,7 @@
 ---
 layout: post
 title: OOM in iOS
+description: "Understanding iOS OOM and the Jetsam mechanism: memory limits, clean/dirty/compressed memory, memory warnings, FOOM detection and monitoring tools."
 date: 2022-07-11 11:04 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

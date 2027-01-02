@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2024 Year-End Summary
+description: "A 2024 year-end summary: tighter spending and job uncertainty, continued study of C++ and Metal, billiards, and thoughts on buying a home."
 date: 2024-12-31 23:53 +0000
 categories: [生活纪实]
 tags: [年终总结]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The Complete CocoaPods Usage Guide
+description: "An advanced CocoaPods guide covering install vs. update, Podfile syntax, version constraints, subspecs, local path dependencies and modular headers."
 date: 2023-04-26 11:22 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, Cocoapods, skills]

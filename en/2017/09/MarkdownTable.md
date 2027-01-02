@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Markdown Table Syntax
+description: "A cheat sheet for Markdown tables: basic syntax, left/center/right alignment markers, whitespace rules, and rendered examples."
 date: 2017-09-29 18:01:08
 categories: [系统理论实践]
 tags: [skills]

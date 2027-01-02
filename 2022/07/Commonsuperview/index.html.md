@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS寻找两个UIView的最近的公共父类
+description: "寻找两个 UIView 类最近公共父类：把父类链放入 NSSet 后沿另一条链查询，将查找优化到 O(N)。"
 date: 2022-07-05 08:12 +0800
 categories: [系统理论实践]
 tags: [Algorithm, C++]

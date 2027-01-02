@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Some Tips for iOS Language Localization/Internationalization
+description: "Practical iOS localization tips: reading and switching languages, setting the launch language via Scheme, and localizing strings, images, and the app name."
 date: 2017-02-17 10:01:19
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

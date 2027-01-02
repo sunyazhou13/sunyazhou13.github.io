@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The Birth of "The Sunyazhou Theory II"
+description: "The Sunyazhou Theory II: arguing from the physical limits of vision that autonomous driving must combine computer vision with lidar."
 date: 2022-12-03 11:32 +0800
 categories: [系统理论实践]
 tags: [理论]

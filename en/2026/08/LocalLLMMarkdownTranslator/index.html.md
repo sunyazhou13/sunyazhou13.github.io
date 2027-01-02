@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Offline Blog Translation with a Local LLM: Ollama + Qwen2.5"
+description: "Offline blog translation on Mac with Ollama and Qwen2.5: installation, a LaunchAgent service, and command-line or browser-tool workflows for Chinese-to-English Markdown."
 date: 2026-08-27 23:11 +0000
 categories: [iOS]
 tags: [Ollama, Translation, Local LLM]

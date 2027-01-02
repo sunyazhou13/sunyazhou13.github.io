@@ -1,6 +1,7 @@
 ---
 layout: post
 title: NS-OPTIONS的用法
+description: "NS_OPTIONS 位掩码枚举的定义与位运算用法：按位或组合选项、按位与判断包含，以及增删选项的示例。"
 date: 2022-09-16 17:02 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

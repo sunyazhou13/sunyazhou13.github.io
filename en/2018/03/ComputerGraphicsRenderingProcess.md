@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The Computer Graphics Rendering Process
+description: "An overview of the graphics rendering pipeline — coordinate generation, shading and framebuffer output — plus the distinction between pixels, points, dots, DPI and Retina displays."
 date: 2018-03-05 12:11:41
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, OpenGL, 图形图象, 音视频]

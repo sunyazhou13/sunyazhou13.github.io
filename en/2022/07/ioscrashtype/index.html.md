@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Crash Types in iOS
+description: "A guide to common iOS crash types — EXC_BAD_ACCESS, SIGSEGV, SIGBUS, SIGTRAP, SIGABRT and watchdog timeouts — including NSZombieEnabled debugging."
 date: 2022-07-11 09:53 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

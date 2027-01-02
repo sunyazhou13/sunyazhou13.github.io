@@ -1,6 +1,7 @@
 ---
 layout: post
 title: NSIntegerMax Integer Overflow Issue Record
+description: "Why a badge vanished instantly: NSIntegerMax * NSEC_PER_SEC overflows to a negative value, making dispatch_after fire immediately."
 date: 2024-08-19 01:50 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

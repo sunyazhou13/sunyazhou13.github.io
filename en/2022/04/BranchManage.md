@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Development Branch Management Model"
+description: "A DEV/RB branching model for client releases: release branches accept only bug fixes, merge one-way into DEV, and use cherry-pick to sync fixes."
 date: 2022-04-14 08:50:00.000000000 +08:00
 categories: [iOS, Swift]
 tags: [Swift, AVFoundation, Git]

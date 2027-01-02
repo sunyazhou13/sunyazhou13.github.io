@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Adding Gradient Colors to Scrolling Text
+description: "Adding gradient color to scrolling text without an offscreen-rendering mask, by drawing a gradient image with Core Graphics at the text size."
 date: 2021-01-21 20:00:29
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

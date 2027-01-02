@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The Standard Way to Write hitTest
+description: "A standard hitTest:withEvent: implementation noted from a code review: visibility guards, reverse subview iteration and coordinate conversion."
 date: 2024-07-02 08:01 +0000
 categories: [iOS]
 tags: [Objective-C]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Demystifying AI Coding Agents: Build Your Own Agent with Swift"
+description: "A translated guide to building an AI coding agent in Swift from scratch: context windows, tool definitions and execution, and the five-step agent loop for file and code editing."
 date: 2025-11-17 05:09 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C]

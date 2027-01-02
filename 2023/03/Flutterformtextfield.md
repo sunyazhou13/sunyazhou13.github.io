@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Flutter中的Form表单
+description: "Flutter Form 表单入门：用 GlobalKey<FormState> 与 TextFormField 实现用户名和密码输入的登录示例。"
 date: 2023-03-18 14:50 +0800
 categories: [iOS, Flutter]
 tags: [iOS, Dart, Objective-C, skills]

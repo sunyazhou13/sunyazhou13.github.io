@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Understanding CVPixelBufferRef in Depth"
+description: "A deep look at CVPixelBufferRef: its role in camera capture and hardware decoding, CoreVideo's C API, key properties like width and pixel format, and YUV follow-ups."
 date: 2022-04-06 09:50:00.000000000 +08:00
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, AVFoundation, 音视频]

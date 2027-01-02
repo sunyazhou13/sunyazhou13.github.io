@@ -1,6 +1,7 @@
 ---
 layout: post
 title: HarmonyOS Launch Page Development
+description: "A first HarmonyOS 4.1 / ArkUI example: building a splash screen with Flex layout and a timed router.pushUrl transition."
 date: 2024-01-15 20:55 +0800
 categories: [ArkUI, HarmonyOS]
 tags: [鸿蒙OS开发, HarmonyOS]

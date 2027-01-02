@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Number of Islands
+description: "A DFS solution to LeetCode 200 (Number of Islands), marking visited land in place on the grid, with C++ code."
 date: 2022-07-04 17:50 +0800
 categories: [系统理论实践]
 tags: [Algorithm, C++]

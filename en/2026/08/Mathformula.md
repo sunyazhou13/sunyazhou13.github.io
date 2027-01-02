@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Math Formula Render
+description: "A MathJax 3.2.2 rendering test page covering inline and display math, equation labels, alignment, matrices, sums and integrals, plus a Greek-letter reference."
 date: 2026-08-19 13:54 +0000
 categories: [Test]
 tags: [math, test]

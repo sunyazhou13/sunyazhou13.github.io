@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Cross-Platform Desktop Framework Selection Deep Dive: An iOS Developer's Qt6 Journey"
+description: "A quantitative comparison of Qt6, Electron, Tauri 2.0, Flutter and other cross-platform desktop frameworks from an iOS developer's perspective, focused on AI Agent capabilities."
 date: 2026-07-03 02:45 +0000
 categories: [跨平台, AI Agent, 移动开发, 小程序, 鸿蒙]
 tags: [Electron, Tauri, Qt6, Flutter, React Native, uni-app, Taro, Python, LangChain, Deno, 鸿蒙, 微信小程序, AI Agent]

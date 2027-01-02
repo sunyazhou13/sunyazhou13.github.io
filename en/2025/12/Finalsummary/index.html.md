@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2025 Year-End Summary
+description: "A 2025 year-end summary: reflections on DeepSeek and open source, studying design patterns, AV, linear algebra and Metal, plus billiards and taking delivery of a home."
 date: 2025-12-31 01:00 +0000
 categories: [生活纪实]
 tags: [年终总结]

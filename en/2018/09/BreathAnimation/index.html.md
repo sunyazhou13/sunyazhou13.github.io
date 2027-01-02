@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS Breath Animation
+description: "Building a looping breathing animation with CALayer and CAAnimationGroup: pulsing avatar scale, fading background expansion, and a tap-to-scale effect."
 date: 2018-09-29 10:09:30
 categories: [iOS]
 tags: [iOS, 动画, Objective-C, skills]

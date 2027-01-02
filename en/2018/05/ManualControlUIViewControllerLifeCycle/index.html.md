@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Manually Managing the Life Cycle of UIViewController
+description: "Manually managing childViewController life cycles with addChildViewController, didMoveToParentViewController and transitionFrom, including common pitfalls."
 date: 2018-05-08 12:01:27
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

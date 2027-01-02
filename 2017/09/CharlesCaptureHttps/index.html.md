@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 如何使用Charles截获https请求
+description: "用 Charles 抓取 iOS 设备 HTTPS 请求的完整步骤：配置 HTTP 代理、开启 SSL Proxying、安装并信任电脑与手机根证书。"
 date: 2017-09-01 23:17:09
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

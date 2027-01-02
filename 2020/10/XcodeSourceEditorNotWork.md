@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 修复Xcode Source Editor在masOS的扩展中不显示
+description: "Xcode Source Editor 扩展在 macOS 设置中消失的修复：用 lsregister -f 重新向 Launch Services 注册 Xcode。"
 date: 2020-10-16 16:05:42
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

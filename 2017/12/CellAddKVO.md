@@ -1,6 +1,7 @@
 ---
 layout: post
 title: UICollectionViewCell添加KVO
+description: "在 UICollectionViewCell 上正确添加与移除 KVO 的实践，用于在多 cell 录制场景中同步选中、预览和封面状态而不触发 reload。"
 date: 2017-12-15 17:05:10
 categories: [iOS]
 tags: [iOS, Objective-C, skills]

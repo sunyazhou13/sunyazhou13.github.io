@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Generating Random UIColor Colors in iOS
+description: "Generating random UIColor values with arc4random in the HSV color space, with a short explanation of hue, saturation and brightness ranges."
 date: 2017-07-04 17:45:28
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

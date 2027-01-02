@@ -1,6 +1,7 @@
 ---
 layout: post
 title: What's New in iOS 11
+description: "A quick look at Xcode 9 and iOS 11 features: API_AVAILABLE checks, static analyzer changes, incremental LTO, and GCD queue identifiers."
 date: 2017-07-13 10:55:15
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

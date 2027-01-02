@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 获取UIWindow的边界距离
+description: "获取 UIWindow safeAreaInsets 的工具类代码：优先取 keyWindow 并做屏幕尺寸校验，处理刘海屏边界距离。"
 date: 2021-01-18 13:43:41
 categories: [iOS,Swift]
 tags: [iOS, Swift, Objective-C]

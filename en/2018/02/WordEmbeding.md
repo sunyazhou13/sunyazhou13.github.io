@@ -1,6 +1,7 @@
 ---
 layout: post
 title: NLP Tokenization Word Embedding
+description: "Python snippets for training Chinese word vectors with gensim Word2Vec, finding related words and computing similarity, with links to common tokenizers."
 date: 2018-02-04 12:24:30
 categories: [系统理论实践]
 tags: [python]

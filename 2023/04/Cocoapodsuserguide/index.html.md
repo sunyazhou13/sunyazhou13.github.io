@@ -1,6 +1,7 @@
 ---
 layout: post
 title: CocoaPods完全使用指南
+description: "CocoaPods 使用进阶指南：pod install 与 pod update 的区别、Podfile 语法、版本控制、Subspec、本地路径依赖与模块化头文件。"
 date: 2023-04-26 11:22 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, Cocoapods, skills]

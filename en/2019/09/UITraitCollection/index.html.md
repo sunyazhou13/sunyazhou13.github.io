@@ -1,6 +1,7 @@
 ---
 layout: post
 title: UITraitCollection in Detail
+description: "A detailed guide to UITraitCollection: idiom, size classes, image scale, Force Touch, dynamic type, color gamut, contrast, and Dark Mode traits."
 date: 2019-09-16 18:49:05
 categories: [iOS, Swift]
 tags: [iOS, macOS, Objective-C, Swift, skills]

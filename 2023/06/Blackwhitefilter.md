@@ -1,6 +1,7 @@
 ---
 layout: post
 title: UIImage黑白滤镜
+description: "用 Core Image 的 CIPhotoEffectMono 给 UIImage 加黑白滤镜，避免调用私有 API，附 UIImage 分类实现。"
 date: 2023-06-14 09:37 +0800
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

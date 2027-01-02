@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Objective-C中使用正则去除非数字字母汉字
+description: "在 Objective-C 输入框中过滤掉非字母、数字与汉字的字符，比较谓词与两种正则写法的实现代码。"
 date: 2018-06-25 18:35:17
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

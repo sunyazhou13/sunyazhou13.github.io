@@ -1,6 +1,7 @@
 ---
 layout: post
 title: CFNotification进程间通讯
+description: "用 Darwin 通知（CFNotificationCenterGetDarwinNotifyCenter）实现主 App 与扩展间的进程间通信，附管理器封装及 UIKit/SwiftUI 监听示例。"
 date: 2024-09-02 12:08 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: A Calculation Method to Keep the Original UIImage Scale Ratio
+description: "A short Objective-C snippet that scales a UIImage down to a 2048px longest side while preserving its aspect ratio."
 date: 2024-04-02 09:16 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS,iPadOS,watchOS, SwiftUI,Masonry]

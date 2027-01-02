@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 使用Xcode配置文件来管理不同的环境设置
+description: "用 .xcconfig 管理 Xcode 多环境构建设置，解决与 CocoaPods 集成时的 base configuration 警告、继承与编译打印问题。"
 date: 2020-10-04 11:58:03
 categories: [iOS, 系统理论实践]
 tags: [Algorithm, Objective-C]

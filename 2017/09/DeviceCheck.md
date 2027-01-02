@@ -1,6 +1,7 @@
 ---
 layout: post
 title: DeviceCheck
+description: "iOS 11 的 DeviceCheck 与 DCDevice 初探：generateToken 生成设备 token 的用法，以及删除重装 App 后标识延续的适配思路。"
 date: 2017-09-30 09:45:25
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

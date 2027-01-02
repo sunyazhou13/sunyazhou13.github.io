@@ -1,6 +1,7 @@
 ---
 layout: post
 title: hitTest标准写法
+description: "记录代码评审中整理的 hitTest:withEvent: 标准写法：先判交互与可见性，再逆序子视图命中并做坐标转换。"
 date: 2024-07-02 08:01 +0000
 categories: [iOS]
 tags: [Objective-C]

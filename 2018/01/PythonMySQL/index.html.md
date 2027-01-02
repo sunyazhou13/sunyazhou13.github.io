@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 使用Python操作MySQL数据库
+description: "Python 操作 MySQL 入门笔记：用 MAMP 搭建本地 Web 环境、MySQL 基本使用与 Navicat 导入导出，再到 Python 读写数据。"
 date: 2018-01-13 22:27:18
 categories: [系统理论实践]
 tags: [python]

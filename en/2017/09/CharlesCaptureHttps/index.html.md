@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How to Use Charles to Intercept HTTPS Requests"
+description: "Step-by-step setup for intercepting HTTPS traffic from an iOS device with Charles: HTTP proxy, SSL Proxying, and installing and trusting the root certificate on both Mac and iPhone."
 date: 2017-09-01 23:17:09
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

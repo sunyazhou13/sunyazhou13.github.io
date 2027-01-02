@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 鸿蒙启动页面开发
+description: "HarmonyOS 4.1 / ArkUI 入门第一个示例：用 Flex 布局与 router.pushUrl 实现一个延时跳转的启动闪屏页。"
 date: 2024-01-15 20:55 +0800
 categories: [ArkUI, HarmonyOS]
 tags: [鸿蒙OS开发, HarmonyOS]

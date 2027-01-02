@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS键盘动画细节
+description: "仿微信键盘弹出动画的细节实现：从 UIKeyboardWillShowNotification 的 userInfo 读取时长与曲线，同步自定义视图并移除通知。"
 date: 2018-09-18 09:49:58
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

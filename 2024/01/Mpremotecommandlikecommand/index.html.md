@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS控制中心收藏按钮likeCommand动画
+description: "给音频播放控制中心加收藏按钮并让动画生效的关键：启用 MPRemoteCommandCenter 的 likeCommand 并设置 MPFeedbackCommand.active，附踩坑记录。"
 date: 2024-01-25 13:03 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS,iPadOS,watchOS, SwiftUI]

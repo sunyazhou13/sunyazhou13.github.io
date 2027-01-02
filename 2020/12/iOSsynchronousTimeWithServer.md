@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 解决iOS系统时间被修改的问题
+description: "解决用户修改 iOS 系统时间导致页面异常：梳理 GMT/UT/UTC 概念与 NSDate、mach_absolute_time 等取时方式，给出服务端时间同步思路。"
 date: 2020-12-05 21:12:31
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

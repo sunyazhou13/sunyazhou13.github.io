@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 音频声像Pan值电平左右声道平衡
+description: "音频声像（pan）与左右声道音量平衡：解释 -1 到 1 的 pan 值含义，给出等功率计算的公式与 Objective-C 实现。"
 date: 2017-12-19 11:40:13
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, AVFoundation, 音视频]

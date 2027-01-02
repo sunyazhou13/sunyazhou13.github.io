@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 做一个简单的Loading动画
+description: "用 CAReplicatorLayer 复制小圆点实现简洁的 Loading 动画，封装 startLoading/stopLoading 接口并兼容 AutoLayout。"
 date: 2019-07-26 11:13:44
 categories: [iOS]
 tags: [iOS, 动画, Objective-C, skills]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 计算机图形渲染的流程
+description: "计算机图形渲染流水线概览：坐标生成、着色与帧缓存输出，并辨析像素、point、dot、DPI 与 Retina 屏的关系。"
 date: 2018-03-05 12:11:41
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, OpenGL, 图形图象, 音视频]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 保持原UIImage缩放比的计算方法
+description: "保持 UIImage 原始宽高比并将最长边限制在 2048 以内的尺寸计算代码片段。"
 date: 2024-04-02 09:16 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS,iPadOS,watchOS, SwiftUI,Masonry]

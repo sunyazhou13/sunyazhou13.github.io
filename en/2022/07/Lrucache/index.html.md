@@ -1,6 +1,7 @@
 ---
 layout: post
 title: LRU Cache
+description: "A solution to LeetCode 146 (LRU Cache) using a hash map plus doubly linked list for O(1) get/put, with C++ code and examples."
 date: 2022-07-01 14:35 +0800
 categories: [系统理论实践]
 tags: [Algorithm, C++]

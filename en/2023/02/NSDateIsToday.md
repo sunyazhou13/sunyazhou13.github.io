@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Checking Whether an NSDate Is Today in iOS
+description: "Comparing ways to check whether an NSDate falls on today, with timing measurements for NSCalendar's built-in check versus manual date-component math."
 date: 2023-02-13 19:39 +0800
 categories: [iOS, Swift]
 tags: [iOS, Swift, Objective-C, skills]

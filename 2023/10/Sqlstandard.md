@@ -1,6 +1,7 @@
 ---
 layout: post
 title: SQL语句的标准
+description: "从网易云音乐时序分析文章摘录 SQL 书写规范：SELECT / WHERE / GROUP BY 分行缩进的整齐写法与建表示例。"
 date: 2023-10-31 10:01 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS,iPadOS,watchOS, SwiftUI]

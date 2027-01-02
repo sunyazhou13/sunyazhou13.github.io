@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS所有Animation相关可用的Keypath
+description: "Core Animation 可动画 keypath 总表，覆盖 CALayer 及各派生层的属性与 KVC 扩展路径，并解释为何以字符串描述。"
 date: 2018-11-13 11:46:45
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

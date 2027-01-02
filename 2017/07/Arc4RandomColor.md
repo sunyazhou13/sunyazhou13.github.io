@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS生成随机UIColor颜色代码
+description: "用 arc4random 在 HSV 色彩空间生成随机 UIColor 的代码，并解释色相、饱和度与明度的取值范围。"
 date: 2017-07-04 17:45:28
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

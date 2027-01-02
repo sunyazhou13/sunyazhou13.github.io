@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Access privacy-sensitive data  
+description: "Why Info.plist usage descriptions are mandatory before accessing privacy-sensitive APIs, with a list of common permission keys and sample explanation strings."
 date: 2017-03-29 10:54:40
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, AVFoundation, 音视频]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Learning macOS Development Path
+description: "A self-study path for macOS development: raywenderlich tutorials, two must-read Cocoa books, and recommended blogs such as Lao Tan's Notes."
 date: 2017-01-13 11:38:30
 categories: [iOS]
 tags: [iOS, macOS, Objective-C, skills]

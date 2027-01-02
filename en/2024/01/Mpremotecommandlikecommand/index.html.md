@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The likeCommand Animation for the iOS Control Center Favorite Button
+description: "Making the lock-screen/Control Center Like button animate by enabling likeCommand and setting MPFeedbackCommand.active on iOS 17.1+, with debugging notes."
 date: 2024-01-25 13:03 +0800
 categories: [iOS, SwiftUI]
 tags: [iOS, macOS,iPadOS,watchOS, SwiftUI]

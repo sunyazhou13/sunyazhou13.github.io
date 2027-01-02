@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iOS视频加载动画
+description: "复刻抖音/快手视频加载动画：让极窄的 UIView 沿 transform.scale.y 缩放，形成从中心展开的加载效果。"
 date: 2018-11-14 14:14:39
 categories: [iOS]
 tags: [iOS, 动画, 抖音动画系列, Objective-C, skills]

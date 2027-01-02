@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Kerning文字排版计算
+description: "用 Core Text 的 CTRunGetPositions、CTRunGetGlyphs 等接口处理字距调整（Kerning）与文字排版计算的代码摘录。"
 date: 2024-07-18 07:01 +0000
 categories: [iOS, SwiftUI]
 tags: [iOS,iPadOS,watchOS, SwiftUI,Masonry]

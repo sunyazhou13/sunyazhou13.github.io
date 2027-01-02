@@ -1,6 +1,7 @@
 ---
 layout: post
 title: DeviceCheck
+description: "An early look at iOS 11 DeviceCheck and DCDevice: requesting a device token via generateToken, and how to deal with app deletion and reinstallation."
 date: 2017-09-30 09:45:25
 categories: [iOS]
 tags: [iOS, macOS, Objective-C]

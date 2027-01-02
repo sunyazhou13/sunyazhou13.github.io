@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Jekyll博客支持类Hexo的文章模板与多语言创建
+description: "给 Jekyll 博客补齐类 Hexo 的文章模板与多语言一键创建：包装脚本自动注入正文模板并同步生成中英双语文章。"
 date: 2026-08-22 06:06 +0000
 categories: [iOS, Jekyll]
 tags: [Jekyll, Blog, hexo, polyglot, skills]

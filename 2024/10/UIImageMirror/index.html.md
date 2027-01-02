@@ -1,6 +1,7 @@
 ---
 layout: post
 title: UIImage镜像
+description: "用 Core Graphics 位图上下文与 CTM 变换实现 UIImage 水平镜像的 Objective-C 分类代码。"
 date: 2024-10-16 01:46 +0000
 tags: [iOS, SwiftUI, Swift, Objective-C, skills]
 typora-root-url: ..
